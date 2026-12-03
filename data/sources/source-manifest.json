@@ -8,7 +8,7 @@
     "comment": "A question whose newest supporting source has not been verified within verificationMaxAgeDays fails `pnpm content:validate`."
   },
   "precedenceLevels": {
-    "1": "Statute in force (Motor Vehicle Act)",
+    "1": "Statute in force",
     "2": "Regulation in force under a statute in force",
     "3": "Current official RMV / Government of Nova Scotia guidance, including printed handbook amendments",
     "4": "Driver's Handbook chapter body text (may be older than the amendments above)",
@@ -49,7 +49,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 3,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -71,7 +71,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 3,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "effectiveFrom": "2017-01-01",
@@ -96,7 +96,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -122,7 +122,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -153,7 +153,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -179,7 +179,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -206,7 +206,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -232,7 +232,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -258,7 +258,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-19",
       "verifiedAt": "2026-08-19",
       "sections": [
@@ -283,7 +283,7 @@
       "jurisdiction": "NS",
       "authority": "Registry of Motor Vehicles",
       "precedence": 4,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-19",
       "verifiedAt": "2026-08-19",
       "sections": [
@@ -308,7 +308,7 @@
       "jurisdiction": "NS",
       "authority": "Nova Scotia Legislature — Office of the Legislative Counsel",
       "precedence": 1,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "consolidatedTo": "2026-05-01",
@@ -350,7 +350,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "sections": [
@@ -372,7 +372,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "citation": "N.S. Reg. 165/2012, amended to N.S. Reg. 178/2023",
@@ -399,7 +399,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "citation": "N.S. Reg. 164/2012",
@@ -424,7 +424,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-08-17",
       "citation": "N.S. Reg. 163/2011",
@@ -449,7 +449,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-19",
       "verifiedAt": "2026-08-19",
       "citation": "N.S. Reg. 221/2005 amended to N.S. Reg. 188/2020",
@@ -478,7 +478,7 @@
       "jurisdiction": "NS",
       "authority": "Office of the Registrar of Regulations",
       "precedence": 2,
-      "status": "current",
+      "status": "superseded",
       "retrievedAt": "2026-08-19",
       "verifiedAt": "2026-08-19",
       "citation": "N.S. Reg. 45/79 amended to N.S. Reg. 73/2014",
@@ -663,6 +663,139 @@
       },
       "retrievedAt": "2026-08-19",
       "verifiedAt": "2026-08-19"
+    },
+    {
+      "id": "ns-handbook-tsa",
+      "title": "Nova Scotia Driver’s Handbook (Traffic Safety Act edition)",
+      "url": "https://www.novascotia.ca/sites/default/files/documents/1-4388/nova-scotia-drivers-handbook-en.pdf",
+      "type": "handbook-chapter",
+      "jurisdiction": "NS",
+      "authority": "Registry of Motor Vehicles",
+      "precedence": 4,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-tsa-act-2025",
+      "title": "Traffic Safety Act, S.N.S. 2025, c. 20",
+      "url": "https://www.nslegislature.ca/sites/default/files/legc/PDFs/annual%20statutes/2025%20Fall/c020.pdf",
+      "type": "statute",
+      "jurisdiction": "NS",
+      "authority": "Nova Scotia Legislature",
+      "precedence": 1,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-reg-using-road-tsa",
+      "title": "Using the Road Regulations, N.S. Reg. 230/2026",
+      "url": "https://novascotia.ca/just/regulations/regs/2026-230.pdf",
+      "type": "regulation",
+      "jurisdiction": "NS",
+      "authority": "Government of Nova Scotia",
+      "precedence": 2,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-reg-equipment-tsa",
+      "title": "Vehicle Equipment, Safety and Inspection Regulations, N.S. Reg. 245/2026",
+      "url": "https://novascotia.ca/just/regulations/regs/2026-245.pdf",
+      "type": "regulation",
+      "jurisdiction": "NS",
+      "authority": "Government of Nova Scotia",
+      "precedence": 2,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-reg-licence-tsa",
+      "title": "Driver’s Licence Regulations, N.S. Reg. 226/2026",
+      "url": "https://novascotia.ca/just/regulations/regs/2026-226.pdf",
+      "type": "regulation",
+      "jurisdiction": "NS",
+      "authority": "Government of Nova Scotia",
+      "precedence": 2,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-tsa-commencement-2026",
+      "title": "Traffic Safety Act proclamation, N.S. Reg. 220/2026",
+      "url": "https://novascotia.ca/just/regulations/rg2/2026/RG2-2026-10-30.pdf",
+      "type": "regulation",
+      "jurisdiction": "NS",
+      "authority": "Government of Nova Scotia",
+      "precedence": 2,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
+    },
+    {
+      "id": "ns-reg-licensing-requirements-tsa",
+      "title": "Driver Licensing Requirements Regulations, N.S. Reg. 236/2026",
+      "url": "https://novascotia.ca/just/regulations/regs/2026-236.pdf",
+      "type": "regulation",
+      "jurisdiction": "NS",
+      "authority": "Government of Nova Scotia",
+      "precedence": 2,
+      "status": "current",
+      "retrievedAt": "2026-12-03",
+      "verifiedAt": "2026-12-03",
+      "effectiveFrom": "2026-10-19",
+      "contentHash": null,
+      "previousHash": null,
+      "http": {
+        "lastModified": null,
+        "etag": null
+      }
     }
   ]
 }

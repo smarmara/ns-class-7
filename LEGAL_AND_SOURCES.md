@@ -27,7 +27,7 @@ in full on the Sources page.
 - It does **not** reproduce, and does not claim to reproduce, any official test.
 - The "readiness" score is a study-progress measure, explained openly in the UI. It is **not** a
   prediction of whether a learner will pass, and the app says so.
-- It is not legal advice. The Motor Vehicle Act and its regulations are the law; this app is a
+- It is not legal advice. The Traffic Safety Act and its regulations are the law; this app is a
   study aid pointing at them.
 
 ---
@@ -37,43 +37,27 @@ in full on the Sources page.
 All are Government of Nova Scotia or Nova Scotia Legislature publications. The machine-readable
 registry, including retrieval dates and content hashes, is `data/sources/source-manifest.json`.
 
-### Statute
+The Traffic Safety Act came into force on October 19, 2026. The current question
+pool cites the [new Driver’s Handbook](https://www.novascotia.ca/documents/drivers-handbook),
+the [Traffic Safety Act](https://www.nslegislature.ca/sites/default/files/legc/PDFs/annual%20statutes/2025%20Fall/c020.pdf),
+the [Using the Road Regulations](https://novascotia.ca/just/regulations/regs/2026-230.pdf),
+the [Driver’s Licence Regulations](https://novascotia.ca/just/regulations/regs/2026-226.pdf),
+and the [Vehicle Equipment, Safety and Inspection Regulations](https://novascotia.ca/just/regulations/regs/2026-245.pdf),
+as applicable. The [official knowledge test page](https://www.novascotia.ca/take-driver-knowledge-test-learners-licence-class-7)
+remains the source for the exam format.
 
-| Source | Use |
-| --- | --- |
-| [Motor Vehicle Act, R.S.N.S. 1989, c. 293](https://nslegislature.ca/legislative-business/bills-statutes/consolidated-public-statutes/motor-vehicle-act) (consolidated to 2026-05-01) | The authority for every numeric legal fact. Sections relied on include s.100A (novice zero BAC), s.100D (hand-held devices), s.101–103 (speed, school areas), s.106D–106F (emergency vehicles), s.124A (transit buses), s.125–125A (pedestrians, crossing guards), s.135–136 (roundabouts, driveways), s.138–143 (parking), s.279 (point system table). |
-
-### Regulations
-
-| Source | Citation | Use |
-| --- | --- | --- |
-| [Traffic Signs Regulations](https://novascotia.ca/just/regulations/regs/mvtrafficsigns.htm) | N.S. Reg. 165/2012, am. to 178/2023 | Shapes, colours and legends the original sign artwork is drawn from |
-| [School Areas Regulations](https://novascotia.ca/just/regulations/regs/mvschoolareas.htm) | N.S. Reg. 164/2012 | Definition of a school area and of a child being "present" |
-| [Yield to Transit Buses Regulations](https://novascotia.ca/just/regulations/regs/mvyield.htm) | N.S. Reg. 163/2011 | Prescribed transit operators (incl. Halifax Regional Municipality) and rear signage |
-| [Classification of Drivers' Licenses Regulations](https://novascotia.ca/just/regulations/regs/mvclasdl.htm) | — | What a Class 7 licence permits, and its minimum age |
-| [Regulations by Act index](https://novascotia.ca/just/regulations/regsbyact.htm) | — | Monitored so a **new** Motor Vehicle Act regulation is noticed |
-
-### Registry of Motor Vehicles guidance
-
-| Source | Use |
-| --- | --- |
-| [Take a driver knowledge test: Learner's Licence (class 7)](https://www.novascotia.ca/take-driver-knowledge-test-learners-licence-class-7) | The exam configuration: two 20-question parts, 16/20 to pass each, 30 minutes per part, parts retaken independently, eligibility, fee |
-| [Driver's Handbook landing page](https://novascotia.ca/sns/rmv/licence/handbook.asp) | **Amendments that supersede the chapter PDFs** — school-zone speeds, the $2,000 collision-reporting threshold, yield-to-transit-bus, and the Restricted Individual GDL stage |
-
-### Driver's Handbook chapters
-
-Chapters 1–6 of the Nova Scotia Driver's Handbook (© Crown copyright, Province of Nova Scotia;
-reprinted with revisions 2017). Used as a factual research layer for rules of the road, signs,
-pavement markings, work zones, safety, adverse conditions and impairment.
-
-The front matter (pp. V–VIII of the introduction PDF) carries **official amendment pages** and is
-treated at a higher precedence than the chapter bodies.
+The former Motor Vehicle Act, its regulations and the old handbook remain in the
+manifest for the historical question bank only. Review the complete stem, choices
+and feedback before promoting an entry; use an exact section or printed handbook
+page. Treat conflicts between the handbook and regulations as an editorial hold.
+The reviewed pool supports both exam sections, but is not a certification of the
+full bank or an exhaustive inventory of the official test.
 
 ### Legislative status monitoring
 
 | Source | Use |
 | --- | --- |
-| [Proclamations of Nova Scotia Statutes](https://www.nslegislature.ca/legislation/proclamations-nova-scotia-statutes) | **The commencement gate.** Records that the Traffic Safety Act is not proclaimed in force |
+| [Proclamations of Nova Scotia Statutes](https://www.nslegislature.ca/legislation/proclamations-nova-scotia-statutes) | **The commencement gate.** See also Order in Council 2026-342, N.S. Reg. 220/2026, confirming the October 19, 2026 commencement |
 | [Changes to traffic safety legislation](https://novascotia.ca/changes-to-traffic-safety-legislation/) | Department of Public Works guidance on the transition |
 | [Bill 130 — Traffic Safety Act](https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1/bill-130) | The enacted text (S.N.S. 2025, c. 20) |
 | [Royal Gazette Part II](https://novascotia.ca/just/regulations/rg2issues.htm) | Early-warning feed: newly filed regulations appear here before consolidated pages are rebuilt |
@@ -86,7 +70,7 @@ treated at a higher precedence than the chapter bodies.
 
 Everything shipped in the application is original work created for it:
 
-- **All 243 practice questions** — stems, answer choices and distractors. Written from the facts in
+- **The practice questions** — stems, answer choices and distractors. Written from the facts in
   the official sources, not copied from any exam, workbook or third-party site.
 - **All explanations**, including the per-distractor "why this is wrong" notes.
 - **All UI text**, headings, labels, empty states and help copy.
@@ -208,7 +192,7 @@ amendment sticker printed over the original figure. The handbook landing page st
 
 Handbook Chapter 1 (pp. 28–29) lists "Blood Alcohol Content (BAC) exceeds .00 (Zero)" — 6 points
 and "Failing to comply with demand" — 6 points. Those entries (items 5A and 5B) were **repealed by
-2014, c. 53, s. 12** and do not appear in the current Motor Vehicle Act point table at s.279.
+2014, c. 53, s. 12** and do not appear in the historical Motor Vehicle Act point table at s.279.
 
 **Resolution:** the app teaches **no** demerit-point value for a novice BAC offence. It does teach
 the zero-BAC requirement itself (s.100A, `rules-gdl-003`) and the suspension thresholds stated in

@@ -20,21 +20,14 @@
       "Green with white lettering is used for guidance signs."
     ],
     "difficulty": "easy",
-    "tags": [
-      "work zone",
-      "sign design",
-      "colours"
-    ],
+    "tags": ["work zone", "sign design", "colours"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 94"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-002",
@@ -58,20 +51,14 @@
       "Survey work has its own human activity sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "workers"
-    ],
+    "tags": ["work zone", "workers"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 97, 101"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-003",
@@ -95,20 +82,14 @@
       "School crossing guards are associated with school-area signs, not orange work-zone signs."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "traffic control person"
-    ],
+    "tags": ["work zone", "traffic control person"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 94, 98, 101"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-004",
@@ -132,20 +113,14 @@
       "The distance is to the start of the work, not its length."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "advance warning"
-    ],
+    "tags": ["work zone", "advance warning"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 98"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-005",
@@ -169,19 +144,14 @@
       "The sign marks the physical end of the work zone, not a schedule."
     ],
     "difficulty": "easy",
-    "tags": [
-      "work zone"
-    ],
+    "tags": ["work zone"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 97"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-006",
@@ -205,20 +175,14 @@
       "The stepped profile shows a height difference between lanes, not a gradient."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "road surface"
-    ],
+    "tags": ["work zone", "road surface"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 99"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-007",
@@ -242,20 +206,14 @@
       "Caution mode is shown by lamps in a straight line or bar — and even then, it does not indicate that it is safe to pass."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "lane closure"
-    ],
+    "tags": ["work zone", "lane closure"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 102-103"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-008",
@@ -278,20 +236,14 @@
       "The end of the work zone is signed END CONSTRUCTION."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "lane closure"
-    ],
+    "tags": ["work zone", "lane closure"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 103"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-009",
@@ -314,21 +266,14 @@
       "It applies to all drivers."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "passing",
-      "regulatory"
-    ],
+    "tags": ["work zone", "passing", "regulatory"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 100"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-010",
@@ -352,19 +297,14 @@
       "Survey work has its own specific human activity sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone"
-    ],
+    "tags": ["work zone"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 97, 101"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-011",
@@ -388,20 +328,14 @@
       "Lane closures are shown by lane-control and arrow devices."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "road surface"
-    ],
+    "tags": ["work zone", "road surface"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 99"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-012",
@@ -425,20 +359,14 @@
       "Merging drivers fit into gaps in the through lane; the other lane is not obliged to yield."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "merging"
-    ],
+    "tags": ["work zone", "merging"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 99"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-013",
@@ -462,20 +390,14 @@
       null
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "traffic control person"
-    ],
+    "tags": ["work zone", "traffic control person"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 98"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-014",
@@ -499,20 +421,14 @@
       "A narrowing that keeps the same lane count has its own sign."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "road surface"
-    ],
+    "tags": ["work zone", "road surface"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 99"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-015",
@@ -536,20 +452,14 @@
       "Two-way traffic on one carriageway has its own sign."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "lane width"
-    ],
+    "tags": ["work zone", "lane width"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 99"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-016",
@@ -573,20 +483,14 @@
       "Lane closures are signed separately."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "construction traffic"
-    ],
+    "tags": ["work zone", "construction traffic"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 100"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-017",
@@ -610,20 +514,14 @@
       "Equipment crossing is signed separately where it applies."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "blasting"
-    ],
+    "tags": ["work zone", "blasting"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 100"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-018",
@@ -647,20 +545,14 @@
       null
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "human activity"
-    ],
+    "tags": ["work zone", "human activity"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 101"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-019",
@@ -684,20 +576,14 @@
       "The sign covers cable work rather than lifting operations."
     ],
     "difficulty": "medium",
-    "tags": [
-      "work zone",
-      "human activity"
-    ],
+    "tags": ["work zone", "human activity"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 102"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-wz-020",
@@ -721,20 +607,14 @@
       "The unit is only used when the lane ahead is closed or obstructed."
     ],
     "difficulty": "hard",
-    "tags": [
-      "work zone",
-      "flashing light unit"
-    ],
+    "tags": ["work zone", "flashing light unit"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 102-103"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–107" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-guide-001",
@@ -758,21 +638,14 @@
       "Orange marks work zones."
     ],
     "difficulty": "easy",
-    "tags": [
-      "guide",
-      "sign design",
-      "colours"
-    ],
+    "tags": ["guide", "sign design", "colours"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–67, 89" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-guide-002",
@@ -796,26 +669,14 @@
       "100-series highways are public provincial roads."
     ],
     "difficulty": "easy",
-    "tags": [
-      "guide",
-      "highways",
-      "halifax"
-    ],
+    "tags": ["guide", "highways", "halifax"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 94"
-      },
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 66"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–67, 89" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-guide-003",
@@ -838,21 +699,14 @@
       "Work zones use orange signs."
     ],
     "difficulty": "medium",
-    "tags": [
-      "guide",
-      "sign design",
-      "colours"
-    ],
+    "tags": ["guide", "sign design", "colours"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–67, 89" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-guide-004",
@@ -876,21 +730,14 @@
       "Route numbers appear inside a shield-shaped route marker."
     ],
     "difficulty": "easy",
-    "tags": [
-      "guide",
-      "distances",
-      "halifax"
-    ],
+    "tags": ["guide", "distances", "halifax"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 83, 94"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–67, 89" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-guide-005",
@@ -913,21 +760,14 @@
       "Interchanges are extensively signed precisely because two groups of drivers are changing speed at once."
     ],
     "difficulty": "medium",
-    "tags": [
-      "guide",
-      "highways",
-      "merging"
-    ],
+    "tags": ["guide", "highways", "merging"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 66"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–67, 89" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-lane-001",
@@ -951,20 +791,14 @@
       "The sign governs your movement at the intersection, not a lane change before it."
     ],
     "difficulty": "easy",
-    "tags": [
-      "lane use",
-      "turning"
-    ],
+    "tags": ["lane use", "turning"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-lane-002",
@@ -988,20 +822,14 @@
       "A right turn is not among the permitted movements."
     ],
     "difficulty": "easy",
-    "tags": [
-      "lane use",
-      "turning"
-    ],
+    "tags": ["lane use", "turning"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-lane-003",
@@ -1025,20 +853,14 @@
       "It is not an emergency lane."
     ],
     "difficulty": "medium",
-    "tags": [
-      "lane use",
-      "turning"
-    ],
+    "tags": ["lane use", "turning"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 87, 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-001",
@@ -1061,57 +883,46 @@
       "The colours carry specific, distinct meanings."
     ],
     "difficulty": "easy",
-    "tags": [
-      "pavement markings",
-      "lane use"
-    ],
+    "tags": ["pavement markings", "lane use"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 84-85"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-002",
     "type": "sign",
     "topic": "pavement-markings",
     "subtopic": "double solid yellow",
-    "question": "What do these pavement markings mean?",
+    "question": "What is the general passing rule indicated by these centre lines?",
     "signId": "pm-double-solid-yellow",
     "choices": [
-      "You cannot cross them to pass in either direction",
-      "Passing with care is permitted in both directions",
-      "Passing is permitted only from the right-hand lane",
-      "The lanes travel in the same direction"
+      "Do not cross to pass, except in narrowly specified circumstances",
+      "Both directions may cross to pass whenever clear",
+      "Only traffic travelling uphill may cross to pass",
+      "Either direction may cross whenever the vehicle ahead slows"
     ],
     "correctChoice": 0,
-    "explanation": "When the centre line consists of continuous double solid yellow lines, you cannot cross them to pass in either direction.",
+    "explanation": "Double solid lines normally prohibit crossing to pass. Limited exceptions apply to certain bicycle or slow-vehicle passes if the other legal and safety conditions are met.",
     "incorrectChoiceExplanations": [
       null,
-      "That is the meaning of a broken yellow centre line.",
-      "Passing permission depends on which side has the broken line, and here neither does.",
-      "Yellow lines separate traffic moving in opposite directions."
+      "Good visibility alone does not override the lines.",
+      "Direction on a slope does not create an exception.",
+      "A vehicle merely slowing down does not create an exception."
     ],
     "difficulty": "easy",
-    "tags": [
-      "pavement markings",
-      "passing"
-    ],
+    "tags": ["pavement markings", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 84"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–90" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 32(6)–(8)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-003",
@@ -1135,20 +946,14 @@
       "Turning lanes are marked with arrows and signs."
     ],
     "difficulty": "easy",
-    "tags": [
-      "pavement markings",
-      "passing"
-    ],
+    "tags": ["pavement markings", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 84"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-004",
@@ -1172,25 +977,14 @@
       "Distance does not override the marking."
     ],
     "difficulty": "medium",
-    "tags": [
-      "pavement markings",
-      "passing"
-    ],
+    "tags": ["pavement markings", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 84-85"
-      },
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 59"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-005",
@@ -1214,20 +1008,14 @@
       "A two-way left turn lane is marked with double lines and signed with opposing left arrows."
     ],
     "difficulty": "medium",
-    "tags": [
-      "pavement markings",
-      "lane use"
-    ],
+    "tags": ["pavement markings", "lane use"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 84-85"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-006",
@@ -1250,21 +1038,14 @@
       "Divided highways carry one-way traffic on each roadway."
     ],
     "difficulty": "hard",
-    "tags": [
-      "pavement markings",
-      "divided highway",
-      "wrong way"
-    ],
+    "tags": ["pavement markings", "divided highway", "wrong way"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 85"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-007",
@@ -1287,20 +1068,14 @@
       "Parking spaces are marked separately and are not continuity lines."
     ],
     "difficulty": "hard",
-    "tags": [
-      "pavement markings",
-      "highways"
-    ],
+    "tags": ["pavement markings", "highways"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 86"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-pm-008",
@@ -1323,20 +1098,14 @@
       "A slow vehicle ahead does not create a right to cross a solid line."
     ],
     "difficulty": "hard",
-    "tags": [
-      "pavement markings",
-      "passing"
-    ],
+    "tags": ["pavement markings", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 85"
-      }
+      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 85" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Verify the exact scope of the exceptions when crossing pavement markings."
   },
   {
     "id": "signs-pm-009",
@@ -1359,20 +1128,14 @@
       "Pavement markings do not authorise parking."
     ],
     "difficulty": "hard",
-    "tags": [
-      "pavement markings",
-      "passing"
-    ],
+    "tags": ["pavement markings", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 85"
-      }
+      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 85" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Reconcile the wording and image with the current regulation and handbook."
   },
   {
     "id": "signs-pm-010",
@@ -1401,20 +1164,13 @@
       "White lines separate traffic moving in the same direction, so they are not centre-line markings at all."
     ],
     "difficulty": "medium",
-    "tags": [
-      "pavement markings",
-      "passing",
-      "sign recognition"
-    ],
+    "tags": ["pavement markings", "passing", "sign recognition"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 84-85"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 89–92, 99" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

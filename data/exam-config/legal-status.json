@@ -1,33 +1,33 @@
 {
-  "description": "The commencement gate for the Motor Vehicle Act -> Traffic Safety Act transition. The quiz engine reads `activeLawVersion` and will only serve questions whose lawVersion matches an entry marked inForce. Promoting Traffic Safety Act content is a deliberate, reviewed edit to this file — never an automatic consequence of a crawler noticing a source change or of the calendar year advancing.",
-  "activeLawVersion": "mva",
-  "lastReviewedAt": "2026-08-17",
-  "reviewedBy": "initial build",
-
+  "description": "Only reviewed current questions tied to an in-force law version are served. Historical entries are retained for review and progress compatibility.",
+  "activeLawVersion": "tsa-2025",
+  "lastReviewedAt": "2026-12-03",
+  "reviewedBy": "Traffic Safety Act targeted question review",
   "lawVersions": [
     {
       "id": "mva",
       "title": "Motor Vehicle Act, R.S.N.S. 1989, c. 293",
-      "inForce": true,
+      "inForce": false,
       "inForceSince": "1989-01-01",
       "consolidatedTo": "2026-05-01",
       "evidence": {
-        "sourceId": "ns-mva",
-        "observation": "Consolidated statute published by the Office of the Legislative Counsel, consolidation footer dated MAY 1, 2026."
+        "sourceId": "ns-tsa-commencement-2026",
+        "observedAt": "2026-12-03",
+        "observation": "Replaced by the Traffic Safety Act and its regulations on October 19, 2026."
       },
-      "note": "The operative traffic statute in Nova Scotia. All `current` questions are written against this."
+      "note": "Historical source only. Questions citing the former law must be reviewed before promotion."
     },
     {
       "id": "tsa-2025",
       "title": "Traffic Safety Act, S.N.S. 2025, c. 20",
-      "inForce": false,
-      "inForceSince": null,
+      "inForce": true,
+      "inForceSince": "2026-10-19",
       "evidence": {
-        "sourceId": "ns-tsa-proclamations",
-        "observedAt": "2026-08-17",
-        "observation": "Proclamations of Nova Scotia Statutes lists: \"Traffic Safety Act / 2025, c. 20 -- NOT PROCLAIMED IN FORCE\". The Department of Public Works page (ns-tsa-changes-page) separately instructs readers to \"Continue to follow the Motor Vehicle Act until then.\""
+        "sourceId": "ns-tsa-commencement-2026",
+        "observedAt": "2026-12-03",
+        "observation": "Order in Council 2026-342 proclaimed the Traffic Safety Act in force October 19, 2026 (N.S. Reg. 220/2026, Royal Gazette Part II)."
       },
-      "note": "Royal Assent in October 2025 does NOT bring the Act into force. Questions carrying lawVersion \"tsa-2025\" must have legalStatus \"future\" and are excluded from every practice and mock-test pool."
+      "note": "Only questions reviewed against the new handbook and relevant legislation are promoted."
     },
     {
       "id": "tsa-2018",
@@ -42,7 +42,6 @@
       "note": "An earlier Traffic Safety Act that was never proclaimed. Recorded so that its existence is not mistaken for commencement of the 2025 Act."
     }
   ],
-
   "promotionChecklist": [
     "Confirm on the Proclamations of Nova Scotia Statutes page that the Act (or the specific sections) are proclaimed in force, with a date.",
     "Confirm the Order in Council / Royal Gazette Part II entry that effects the proclamation.",

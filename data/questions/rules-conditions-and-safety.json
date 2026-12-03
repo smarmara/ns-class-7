@@ -4,7 +4,7 @@
     "type": "rules",
     "topic": "adverse-conditions",
     "subtopic": "headlight hours",
-    "question": "During which period must headlights be used?",
+    "question": "What nighttime period does the Driver’s Handbook give for using headlights?",
     "choices": [
       "From half an hour after sunset to half an hour before sunrise",
       "From sunset to sunrise",
@@ -12,7 +12,7 @@
       "Only when street lighting is absent"
     ],
     "correctChoice": 0,
-    "explanation": "Headlights must be used during the period beginning half an hour after sunset to half an hour before sunrise. Lights are also required any time visibility is limited by fog, rain, snow or other atmospheric conditions, and whenever there is not enough light to see a person 300 metres ahead.",
+    "explanation": "The handbook says to use headlights from half an hour after sunset until half an hour before sunrise. Low beams and tail lamps are also required at other times of reduced visibility.",
     "incorrectChoiceExplanations": [
       null,
       "The legal period starts half an hour after sunset, not at sunset.",
@@ -20,29 +20,15 @@
       "The requirement is based on time and visibility, not on whether street lights are present."
     ],
     "difficulty": "medium",
-    "tags": [
-      "headlights",
-      "night driving"
-    ],
+    "tags": ["headlights", "night driving"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 112"
-      },
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 136"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 178"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 136" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 2, 72" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-002",
@@ -65,32 +51,22 @@
       "The rule is province-wide."
     ],
     "difficulty": "medium",
-    "tags": [
-      "headlights",
-      "night driving"
-    ],
+    "tags": ["headlights", "night driving"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 112"
-      },
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 137"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 112" },
+      { "sourceId": "ns-handbook-ch5", "chapter": "Chapter 5", "page": "p. 137" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-adverse-003",
     "type": "rules",
     "topic": "adverse-conditions",
     "subtopic": "dimming high beams",
-    "question": "By law, at what distance must you dim your high beams for an approaching vehicle and for a vehicle you are following?",
+    "question": "On an undivided highway, how far from another vehicle must you switch off your high beams?",
     "choices": [
       "Within 150 metres of an approaching vehicle and 60 metres when following",
       "Within 60 metres of an approaching vehicle and 150 metres when following",
@@ -98,32 +74,23 @@
       "Within 300 metres in both cases"
     ],
     "correctChoice": 0,
-    "explanation": "By law headlights must be dimmed within 150 metres of an approaching vehicle and within 60 metres when following a vehicle on any highway. You need a greater distance for oncoming traffic because the light shines directly into the other driver's eyes.",
+    "explanation": "Dim them within 150 metres of oncoming traffic and within 60 metres behind another vehicle. A different rule applies to oncoming vehicles on a divided highway if the light cannot interfere with their safe operation.",
     "incorrectChoiceExplanations": [
       null,
       "The two distances are the other way round.",
-      "The Motor Vehicle Act distinguishes between approaching and following.",
-      "300 metres is the visibility threshold that requires headlights to be switched on."
+      "The regulation distinguishes oncoming and preceding vehicles.",
+      "The handbook’s 300-metre advice concerns when to turn headlights on, not high-beam dimming."
     ],
     "difficulty": "hard",
-    "tags": [
-      "headlights",
-      "night driving"
-    ],
+    "tags": ["headlights", "night driving"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 136"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 178"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 136" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 76" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-004",
@@ -146,21 +113,14 @@
       "Lights are required any time visibility is limited by fog, whatever the hour."
     ],
     "difficulty": "easy",
-    "tags": [
-      "fog",
-      "headlights",
-      "conditions"
-    ],
+    "tags": ["fog", "headlights", "conditions"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 117"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-005",
@@ -183,20 +143,14 @@
       "Following distance is measured in time, not vehicle lengths."
     ],
     "difficulty": "medium",
-    "tags": [
-      "rain",
-      "following distance"
-    ],
+    "tags": ["rain", "following distance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 139"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-006",
@@ -219,20 +173,14 @@
       "Standing water is a hydroplaning hazard, but the handbook identifies the first minutes of rain as the most dangerous period."
     ],
     "difficulty": "medium",
-    "tags": [
-      "rain",
-      "traction"
-    ],
+    "tags": ["rain", "traction"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 139"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-007",
@@ -255,21 +203,14 @@
       "40 km/h is below the speed at which hydroplaning starts in a standard passenger car."
     ],
     "difficulty": "hard",
-    "tags": [
-      "rain",
-      "hydroplaning",
-      "traction"
-    ],
+    "tags": ["rain", "hydroplaning", "traction"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 139"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-008",
@@ -292,21 +233,14 @@
       "100 metres overstates the handbook's figure for 30 km/h."
     ],
     "difficulty": "hard",
-    "tags": [
-      "winter",
-      "ice",
-      "stopping distance"
-    ],
+    "tags": ["winter", "ice", "stopping distance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 140"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-009",
@@ -329,21 +263,14 @@
       "Bridge decks ice more readily than ordinary road, not less."
     ],
     "difficulty": "medium",
-    "tags": [
-      "winter",
-      "ice",
-      "halifax"
-    ],
+    "tags": ["winter", "ice", "halifax"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "pp. 140, 146"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-010",
@@ -366,21 +293,14 @@
       "Temperature has a large effect on how much grip ice offers."
     ],
     "difficulty": "hard",
-    "tags": [
-      "winter",
-      "ice",
-      "traction"
-    ],
+    "tags": ["winter", "ice", "traction"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 141"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-011",
@@ -403,21 +323,14 @@
       "The handbook recommends snow or all-season tyres on all four wheels for winter traction."
     ],
     "difficulty": "medium",
-    "tags": [
-      "winter",
-      "traction",
-      "four-wheel drive"
-    ],
+    "tags": ["winter", "traction", "four-wheel drive"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 141"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-012",
@@ -440,21 +353,14 @@
       "Plow operators cannot simply move over; they are clearing the road as a team."
     ],
     "difficulty": "medium",
-    "tags": [
-      "winter",
-      "snow plows",
-      "passing"
-    ],
+    "tags": ["winter", "snow plows", "passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 148"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-013",
@@ -469,7 +375,7 @@
       "Only when a winter storm warning is in effect"
     ],
     "correctChoice": 0,
-    "explanation": "Studded tyres are legal in Nova Scotia between 15 October and 31 May only. Outside that window they damage bare pavement. The Studded Tires Regulations (N.S. Reg. 45/79, amended by N.S. Reg. 73/2014) set this permitted period.",
+    "explanation": "Studded tires may be used from October 15 to May 31 of the following year. Use the dates in the current Using the Road Regulations.",
     "incorrectChoiceExplanations": [
       null,
       "The permitted window is wider than November to March.",
@@ -477,25 +383,15 @@
       "The permission is defined by calendar dates, not by weather warnings."
     ],
     "difficulty": "medium",
-    "tags": [
-      "winter",
-      "tyres"
-    ],
+    "tags": ["winter", "tyres"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 141"
-      },
-      {
-        "sourceId": "ns-reg-studded-tires",
-        "citation": "N.S. Reg. 45/79 amended to N.S. Reg. 73/2014",
-        "section": "s.1"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 112" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 71(3)(a)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-014",
@@ -518,20 +414,14 @@
       "A sudden steering movement is the third cause the Handbook names."
     ],
     "difficulty": "hard",
-    "tags": [
-      "skids",
-      "traction"
-    ],
+    "tags": ["skids", "traction"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 146"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-015",
@@ -554,20 +444,14 @@
       "Sharp steering asks more of the tyres than a slippery surface can give."
     ],
     "difficulty": "medium",
-    "tags": [
-      "traction",
-      "vehicle control"
-    ],
+    "tags": ["traction", "vehicle control"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 141"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-016",
@@ -590,20 +474,14 @@
       null
     ],
     "difficulty": "medium",
-    "tags": [
-      "speed",
-      "winter driving"
-    ],
+    "tags": ["speed", "winter driving"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 140"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-017",
@@ -626,20 +504,14 @@
       "Waiting leaves you stopped with brakes you have not confirmed; drying them takes seconds while moving."
     ],
     "difficulty": "medium",
-    "tags": [
-      "rain",
-      "braking"
-    ],
+    "tags": ["rain", "braking"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 139"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-018",
@@ -662,20 +534,14 @@
       "Speed is the cause, not the cure — the tyres ride higher on the water as speed rises."
     ],
     "difficulty": "medium",
-    "tags": [
-      "rain",
-      "hydroplaning"
-    ],
+    "tags": ["rain", "hydroplaning"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 139"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-019",
@@ -698,20 +564,14 @@
       null
     ],
     "difficulty": "medium",
-    "tags": [
-      "night driving",
-      "glare"
-    ],
+    "tags": ["night driving", "glare"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "pp. 136–137"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-020",
@@ -734,60 +594,45 @@
       "Walking along the shoulder in fog puts you on the roadway where you cannot be seen."
     ],
     "difficulty": "medium",
-    "tags": [
-      "fog",
-      "reduced visibility"
-    ],
+    "tags": ["fog", "reduced visibility"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 138"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 135–145" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-adverse-021",
     "type": "rules",
     "topic": "adverse-conditions",
     "subtopic": "lighting",
-    "question": "Apart from the night-time period, when does the law require you to switch on your headlights?",
+    "question": "Outside nighttime, when are low-beam headlights and tail lamps required on a vehicle fitted with them?",
     "choices": [
-      "When you cannot clearly see a person on the highway 300 metres ahead",
-      "When you cannot clearly see a person 150 metres ahead",
-      "Whenever your windscreen wipers are running",
-      "Only once other drivers have switched theirs on"
+      "When fog, rain, snow or insufficient light reduces visibility",
+      "Only if you cannot see a person 30 metres ahead",
+      "Only if the temperature drops below freezing",
+      "Only when a sign specifically tells you to turn them on"
     ],
     "correctChoice": 0,
-    "explanation": "Headlights and rear lamps are required from half an hour after sunset to half an hour before sunrise, and at any other time when fog, rain, snow or another atmospheric condition — or insufficient light — makes a person on the highway not clearly discernible at 300 metres. This is a legal requirement under the Motor Vehicle Act, not a recommendation.",
+    "explanation": "Low beams and tail lamps are required at times of reduced visibility. The handbook also advises using headlights if you cannot see at least 300 metres ahead; that is guidance, not a minimum distance stated in the current regulation.",
     "incorrectChoiceExplanations": [
       null,
-      "150 metres is the distance for dimming your high beams for an approaching vehicle, not the lighting trigger.",
-      "Rain heavy enough for wipers often triggers the rule, but the wipers are not the legal test.",
-      "The duty is yours and does not depend on what other drivers do."
+      "The regulation does not set a 30-metre threshold.",
+      "Reduced visibility, not temperature, triggers the duty.",
+      "The duty applies without a sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "lighting",
-      "reduced visibility"
-    ],
+    "tags": ["lighting", "reduced visibility"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 136"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 178"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 136" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 2, 72" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-001",
@@ -810,20 +655,14 @@
       "Sharp steering inputs with a deflated tyre can flip or spin the car."
     ],
     "difficulty": "medium",
-    "tags": [
-      "emergencies",
-      "tyres"
-    ],
+    "tags": ["emergencies", "tyres"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 144"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-002",
@@ -846,20 +685,14 @@
       "Deliberately striking the curb at speed risks losing control entirely."
     ],
     "difficulty": "hard",
-    "tags": [
-      "emergencies",
-      "brakes"
-    ],
+    "tags": ["emergencies", "brakes"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 144"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-003",
@@ -882,20 +715,14 @@
       "Extra speed makes the return to the pavement more violent, not less."
     ],
     "difficulty": "medium",
-    "tags": [
-      "emergencies",
-      "recovery"
-    ],
+    "tags": ["emergencies", "recovery"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 146"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-004",
@@ -918,97 +745,77 @@
       "The period is 24 hours."
     ],
     "difficulty": "medium",
-    "tags": [
-      "collisions",
-      "reporting"
-    ],
+    "tags": ["collisions", "reporting"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-landing",
-        "note": "Amendment: property damage of $2,000 or more must be reported"
-      },
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 149"
-      }
+      { "sourceId": "ns-handbook-landing", "note": "Amendment: property damage of $2,000 or more must be reported" },
+      { "sourceId": "ns-handbook-ch5", "chapter": "Chapter 5", "page": "p. 149" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Verify the prescribed criteria and distinguish reports to an officer on scene from the 24-hour requirement."
   },
   {
     "id": "rules-emergencies-005",
     "type": "rules",
     "topic": "collisions-and-emergencies",
     "subtopic": "duties after a collision",
-    "question": "You are involved in a collision. What must you provide, and to whom?",
+    "question": "After a highway collision, what documents must a driver normally show if a person who suffered loss or injury asks?",
     "choices": [
-      "Your name, address and vehicle permit to the person struck, the other driver or occupant, or a witness — and give all reasonable assistance to anyone injured",
-      "Only your insurance policy number, and only to the police",
-      "Your driver's licence number, and only if asked",
-      "Nothing, until your insurer has been contacted"
+      "Their driver’s licence, required vehicle documents, and proof of insurance",
+      "A vehicle permit only",
+      "Proof of insurance only",
+      "Nothing unless a peace officer asks"
     ],
     "correctChoice": 0,
-    "explanation": "If you are involved in a collision you must provide your name, address and the vehicle permit for the vehicle you are driving to the person struck, to the driver or occupant of the other vehicle, or to a witness. You must also give all reasonable assistance to any injured person. It is an offence to leave the scene of a collision.",
+    "explanation": "Stop and provide reasonable help to anyone involved. When asked by a person who suffered loss or injury, or by a peace officer, show the licence, required vehicle documents and proof of insurance, plus any other prescribed documents.",
     "incorrectChoiceExplanations": [
       null,
-      "The obligation runs to the other people involved, not only to the police.",
-      "The duty is not conditional on being asked.",
-      "You cannot wait for your insurer; the duty to exchange information and assist is immediate."
+      "The vehicle permit alone is not enough.",
+      "Proof of insurance alone is not enough.",
+      "A person who suffered loss or injury can also ask."
     ],
     "difficulty": "medium",
-    "tags": [
-      "collisions",
-      "reporting"
-    ],
+    "tags": ["collisions", "reporting"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 149"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 148" },
+      { "sourceId": "ns-tsa-act-2025", "section": "s. 221(1)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-006",
     "type": "rules",
     "topic": "collisions-and-emergencies",
     "subtopic": "unattended vehicle",
-    "question": "You back into an unattended parked car and cannot find the owner. What must you do?",
+    "question": "You damage an unattended parked car on a highway and cannot locate its owner. What must you do?",
     "choices": [
-      "Take reasonable steps to locate and notify the owner, and if you cannot, notify the police within 24 hours",
-      "Leave a note; nothing further is required",
-      "Nothing, if the damage looks minor",
-      "Report it to your insurer within 30 days"
+      "Leave a conspicuous written notice if practicable and report to local police within 24 hours",
+      "Leave a note and do not report it to police",
+      "Report to police within seven days",
+      "Leave without taking any further action if the damage seems minor"
     ],
     "correctChoice": 0,
-    "explanation": "If you are involved in a collision that damages an unattended vehicle or property, you and every driver involved must take reasonable steps to locate and notify the owner. If you are unable to locate and notify the owner, you must notify the police within 24 hours.",
+    "explanation": "Take reasonable steps to find the owner promptly. If unsuccessful, leave a written notice saying how they can obtain the required information unless it is impracticable, and report to the police department for the area within 24 hours.",
     "incorrectChoiceExplanations": [
       null,
-      "A note is a reasonable step, but if you cannot notify the owner you must still tell the police within 24 hours.",
-      "The obligation does not depend on how the damage looks.",
-      "Notifying your insurer does not discharge the duty to notify the owner or the police."
+      "Notice does not replace the police report.",
+      "The reporting window is 24 hours.",
+      "Damage to an unattended vehicle triggers duties even when you cannot find the owner."
     ],
     "difficulty": "medium",
-    "tags": [
-      "collisions",
-      "reporting",
-      "parking"
-    ],
+    "tags": ["collisions", "reporting", "parking"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 150"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 148" },
+      { "sourceId": "ns-tsa-act-2025", "section": "s. 221(3)–(5)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-007",
@@ -1031,21 +838,14 @@
       "Nothing you have in the car can be relied on to insulate you from a live line."
     ],
     "difficulty": "hard",
-    "tags": [
-      "emergencies",
-      "power lines",
-      "winter"
-    ],
+    "tags": ["emergencies", "power lines", "winter"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 147"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-008",
@@ -1068,20 +868,14 @@
       "Attempting to free the vehicle comes after everyone is clear and a lookout is posted."
     ],
     "difficulty": "medium",
-    "tags": [
-      "emergencies",
-      "railway"
-    ],
+    "tags": ["emergencies", "railway"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 82"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emergencies-009",
@@ -1104,20 +898,14 @@
       "The horn does nothing to move you off the tracks."
     ],
     "difficulty": "medium",
-    "tags": [
-      "emergencies",
-      "railway"
-    ],
+    "tags": ["emergencies", "railway"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 82"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 145–148" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-001",
@@ -1140,169 +928,137 @@
       "Rear-seat occupants must be belted too."
     ],
     "difficulty": "easy",
-    "tags": [
-      "seat belts",
-      "child safety"
-    ],
+    "tags": ["seat belts", "child safety"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 117"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 117" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-002",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "airbags and child restraints",
-    "question": "Where must a rear-facing child restraint never be placed?",
+    "question": "Which seat must never be used for a rear-facing child restraint?",
     "choices": [
-      "In a seating position where there is an airbag",
-      "In the rear seat of a two-door car",
-      "Behind the driver's seat",
-      "In any seat with a lap-and-shoulder belt"
+      "A seat with an active frontal airbag",
+      "Every rear seat that has a seat belt",
+      "Any seat with an adjustable head restraint",
+      "Every seat beside a window"
     ],
     "correctChoice": 0,
-    "explanation": "A rear-facing child restraint must never be used in a seating position where there is an airbag — too much force is exerted on the restraint by the deploying airbag. Children under 12 years of age should not be located in a seating position where there is an airbag.",
+    "explanation": "Never use a rear-facing restraint in a seat with an active frontal airbag. An inflating airbag can strike the restraint.",
     "incorrectChoiceExplanations": [
       null,
-      "The rear seat is the recommended location for child restraints.",
-      "Behind the driver is a normal, safe position for a child restraint.",
-      "Lap-and-shoulder belts are how child restraints are secured."
+      "A belt is often needed to secure the restraint.",
+      "An adjustable head restraint is not the hazard described here.",
+      "A window does not determine whether a restraint can be used."
     ],
     "difficulty": "easy",
-    "tags": [
-      "child safety",
-      "airbags"
-    ],
+    "tags": ["child safety", "airbags"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 120"
-      },
-      {
-        "sourceId": "ns-reg-seat-belt-child-restraint",
-        "citation": "N.S. Reg. 221/2005 amended to N.S. Reg. 188/2020",
-        "section": "s.5(2)"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 122" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 98(2)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-003",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "child restraints",
-    "question": "A child weighs more than 18 kg (40 lb) but is under 145 cm (4'9\") tall. When must the child ride in a booster seat?",
+    "question": "Which combination puts a child in the booster-seat category under Nova Scotia’s road rules?",
     "choices": [
-      "If they are younger than 9 years of age, unless they have reached 145 cm in height",
-      "Only until their fifth birthday",
-      "Only if they weigh less than 25 kg",
-      "Booster seats are recommended but never required"
+      "Aged 4 to 8, weighing at least 18 kg, and under 145 cm tall",
+      "Any child weighing at least 18 kg, regardless of age or height",
+      "Aged 2 to 3, weighing at least 10 kg",
+      "Aged 4 to 8 and weighing less than 18 kg"
     ],
     "correctChoice": 0,
-    "explanation": "Children who weigh more than 18 kg (40 lb) but are under 145 cm (4'9\") tall must ride in a booster seat meeting Canadian Motor Vehicle Safety Standard 213.2 if they are younger than 9 years of age, unless they have reached 145 cm in height. A booster helps position the seat belt correctly across the child's body.",
+    "explanation": "All three criteria must be met: at least 4 and under 9 years old, at least 18 kg, and standing height under 145 cm. Use the child restraint appropriate to the child’s category and follow the manufacturer’s instructions.",
     "incorrectChoiceExplanations": [
       null,
-      "The age threshold in the handbook is 9, not 5.",
-      "The weight thresholds govern which restraint type applies, not whether a booster is required.",
-      "Boosters are a legal requirement in the circumstances described."
+      "Weight alone does not put a child in the booster category.",
+      "A child in this age and weight group needs the appropriate child restraint, not a booster on these facts.",
+      "A child weighing less than 18 kg does not meet the booster threshold."
     ],
     "difficulty": "hard",
-    "tags": [
-      "child safety",
-      "booster seats"
-    ],
+    "tags": ["child safety", "booster seats"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 117"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–120" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 96–102" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-004",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "tyres",
-    "question": "What is the minimum tread depth your tyres should have?",
+    "question": "What minimum tire tread depth does the Nova Scotia Driver’s Handbook recommend checking for?",
     "choices": [
-      "1.5 millimetres",
+      "1.6 millimetres",
       "0.8 millimetres",
       "3 millimetres",
       "5 millimetres"
     ],
     "correctChoice": 0,
-    "explanation": "Have a qualified person check your tyres for a tread depth of at least 1.5 millimetres, as well as for bumps, bulges, knots, exposed cords or deep cuts in the tread or sidewall.",
+    "explanation": "The handbook recommends checking for at least 1.6 mm of tread, as well as damage such as bulges, cuts or exposed cords.",
     "incorrectChoiceExplanations": [
       null,
-      "0.8 mm is below the figure the handbook gives.",
-      "3 mm is a good tread depth, but not the minimum stated.",
-      "5 mm is close to the depth of a new tyre, not a minimum."
+      "0.8 mm is below the guidance.",
+      "3 mm is above the figure given in the handbook.",
+      "5 mm is above the figure given in the handbook."
     ],
     "difficulty": "medium",
-    "tags": [
-      "tyres",
-      "vehicle maintenance"
-    ],
+    "tags": ["tyres", "vehicle maintenance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 109"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 112" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-005",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "special lights",
-    "question": "Which vehicles may display a flashing blue light?",
+    "question": "Which vehicle can be equipped with flashing blue lights for law enforcement?",
     "choices": [
-      "Only a police vehicle or a vehicle being used by a conservation officer",
-      "Any emergency vehicle",
-      "Snow plows and service vehicles",
-      "Volunteer fire chiefs' vehicles"
+      "A police vehicle or other law enforcement vehicle",
+      "Any vehicle stopped on the shoulder",
+      "An ordinary vehicle towing a wide trailer",
+      "A private car simply because visibility is poor"
     ],
     "correctChoice": 0,
-    "explanation": "A flashing blue light can be used only on a police vehicle or a vehicle being used by a conservation officer. Flashing amber is required on school buses and may be used on service vehicles; flashing red visible from the front is limited to ambulances, police and fire vehicles, school buses taking on or unloading passengers, and vehicles used by the chief or deputy chief of a volunteer fire department.",
+    "explanation": "Law enforcement vehicles may have flashing blue lights. Other vehicles are not entitled to use them simply because they are stopped, towing a wide trailer or operating in poor visibility.",
     "incorrectChoiceExplanations": [
       null,
-      "Ambulances and fire vehicles use flashing red, not blue.",
-      "Service vehicles such as snow plows use flashing amber.",
-      "A volunteer fire chief's vehicle may display a flashing red light."
+      "Being stopped does not authorize flashing blue lights.",
+      "A wide trailer does not make the vehicle a law enforcement vehicle.",
+      "Poor visibility does not authorize flashing blue lights."
     ],
     "difficulty": "hard",
-    "tags": [
-      "vehicle lights",
-      "emergency vehicles"
-    ],
+    "tags": ["vehicle lights", "emergency vehicles"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 114"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 116–117" },
+      { "sourceId": "ns-reg-equipment-tsa", "section": "s. 25" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-006",
@@ -1325,20 +1081,14 @@
       "The inspection sticker is specifically permitted there."
     ],
     "difficulty": "medium",
-    "tags": [
-      "vehicle safety",
-      "visibility"
-    ],
+    "tags": ["vehicle safety", "visibility"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "pp. 114, 124"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "pp. 114, 124" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-007",
@@ -1361,20 +1111,14 @@
       "Adjustment is what makes the restraint effective."
     ],
     "difficulty": "medium",
-    "tags": [
-      "vehicle safety",
-      "driving position"
-    ],
+    "tags": ["vehicle safety", "driving position"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 122"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 122" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-008",
@@ -1397,20 +1141,14 @@
       "A single hand at the bottom of the wheel gives almost no control."
     ],
     "difficulty": "easy",
-    "tags": [
-      "driving position",
-      "steering"
-    ],
+    "tags": ["driving position", "steering"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 122"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 122" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-009",
@@ -1433,20 +1171,14 @@
       "Weather contributes, but the listed cause is operating too fast for the conditions — a driver decision."
     ],
     "difficulty": "medium",
-    "tags": [
-      "safety",
-      "collisions"
-    ],
+    "tags": ["safety", "collisions"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 126"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 126" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-010",
@@ -1469,20 +1201,14 @@
       "No mirror adjustment removes the need for a shoulder check."
     ],
     "difficulty": "easy",
-    "tags": [
-      "blind spots",
-      "lane change"
-    ],
+    "tags": ["blind spots", "lane change"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 48"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-011",
@@ -1505,55 +1231,45 @@
       "A marker is required whenever the load projects more than a metre."
     ],
     "difficulty": "hard",
-    "tags": [
-      "loads",
-      "vehicle safety"
-    ],
+    "tags": ["loads", "vehicle safety"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 130"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 130" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-012",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "vehicle inspection",
-    "question": "How often must a motor vehicle registered in Nova Scotia be inspected?",
+    "question": "What is the usual periodic inspection interval for a used passenger car registered in Nova Scotia?",
     "choices": [
-      "Every year, at an official inspection station by an authorized inspection mechanic",
-      "Every two years, at any garage",
-      "Only when it is sold",
-      "Only if it is more than ten years old"
+      "Every two years",
+      "Every year",
+      "Every three years",
+      "Only when it is sold"
     ],
     "correctChoice": 0,
-    "explanation": "All motor vehicles registered in Nova Scotia must be inspected every year to make sure they meet safety standards, and the same is true for trailers towed on provincial roads. Inspections must be performed at an official inspection station by an authorized inspection mechanic.",
+    "explanation": "A typical Type 1 passenger car needs a periodic inspection every two years. A new Type 1 vehicle is due for its first periodic inspection three years after the applicable initial inspection; Type 2 vehicles are generally inspected annually.",
     "incorrectChoiceExplanations": [
       null,
-      "Inspections are annual and must be done at an official station.",
-      "Inspection is a continuing requirement of registration, not a sale formality.",
-      "Vehicle age does not exempt a vehicle from annual inspection."
+      "Annual inspection is the usual Type 2 interval, not the typical used passenger-car interval.",
+      "Three years is the initial interval for a qualifying new Type 1 vehicle.",
+      "Vehicle transfers have separate rules; the normal periodic requirement still applies."
     ],
     "difficulty": "easy",
-    "tags": [
-      "vehicle inspection"
-    ],
+    "tags": ["vehicle inspection"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 107"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 110, 170" },
+      { "sourceId": "ns-reg-equipment-tsa", "section": "ss. 90, 96–97" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-013",
@@ -1576,20 +1292,14 @@
       "Defensive driving is about acting before the hazard develops, not reacting after."
     ],
     "difficulty": "easy",
-    "tags": [
-      "defensive driving",
-      "safety"
-    ],
+    "tags": ["defensive driving", "safety"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 127"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-014",
@@ -1604,7 +1314,7 @@
       "Only when driving below 50 km/h"
     ],
     "correctChoice": 0,
-    "explanation": "A motor vehicle must not have any ornaments or decorations, inside or outside, that obstruct the vision or distract the attention of the driver. This is both a handbook safety rule and a requirement of the Motor Vehicle Act.",
+    "explanation": "Do not hang anything that obstructs your view or distracts your attention. An ornament inside or outside the vehicle can be a hazard.",
     "incorrectChoiceExplanations": [
       null,
       "The rule is about vision and attention, not windshield coverage — a dangling ornament can draw your eye at a critical moment.",
@@ -1612,32 +1322,21 @@
       "The rule applies at every speed."
     ],
     "difficulty": "easy",
-    "tags": [
-      "vehicle equipment",
-      "driver distraction",
-      "visibility"
-    ],
+    "tags": ["vehicle equipment", "driver distraction", "visibility"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 114"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.184(5)"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 117" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-015",
     "type": "rules",
     "topic": "vehicle-and-driver-safety",
     "subtopic": "vehicle condition",
-    "question": "Your vehicle passed its annual inspection eight months ago but has since developed a serious fault. What does the Handbook say about driving it?",
+    "question": "Your vehicle passed its safety inspection eight months ago but has since developed a serious fault. What does the handbook say about driving it?",
     "choices": [
       "It is illegal to operate a vehicle in an unfit or dangerous condition",
       "It may be driven until the next annual inspection falls due",
@@ -1645,7 +1344,7 @@
       "It may be driven if the fault does not affect the brakes"
     ],
     "correctChoice": 0,
-    "explanation": "Operating a vehicle in an unfit or dangerous condition is illegal. Passing the annual inspection is not a guarantee that the vehicle will stay roadworthy for the year, which is why the Handbook asks you to check it regularly. A police officer or an inspector appointed by the Minister may inspect your vehicle at any time and order an unsafe one off the road until it is fixed.",
+    "explanation": "An unsafe vehicle must not be driven even if its inspection has not expired. Repair the fault before driving it.",
     "incorrectChoiceExplanations": [
       null,
       "The inspection certifies the vehicle on the day it was tested, not for the year ahead.",
@@ -1653,20 +1352,14 @@
       "The rule covers the condition of the whole vehicle, not the brakes alone."
     ],
     "difficulty": "medium",
-    "tags": [
-      "vehicle safety",
-      "inspection"
-    ],
+    "tags": ["vehicle safety", "inspection"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 108"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 110–111" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-016",
@@ -1689,20 +1382,14 @@
       "Ground clearance is unrelated to holes in the exhaust or floor."
     ],
     "difficulty": "medium",
-    "tags": [
-      "vehicle safety",
-      "exhaust"
-    ],
+    "tags": ["vehicle safety", "exhaust"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 111"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 111–118" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-017",
@@ -1725,20 +1412,14 @@
       "Being overtaken is a normal manoeuvre and needs no flashers."
     ],
     "difficulty": "medium",
-    "tags": [
-      "vehicle safety",
-      "lighting"
-    ],
+    "tags": ["vehicle safety", "lighting"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 113"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 111–118" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-018",
@@ -1761,20 +1442,14 @@
       null
     ],
     "difficulty": "medium",
-    "tags": [
-      "passenger safety",
-      "seat belts"
-    ],
+    "tags": ["passenger safety", "seat belts"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 119"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-019",
@@ -1797,20 +1472,14 @@
       "The Handbook is explicit that airbags do not replace seat belts."
     ],
     "difficulty": "hard",
-    "tags": [
-      "passenger safety",
-      "seat belts"
-    ],
+    "tags": ["passenger safety", "seat belts"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 116"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-020",
@@ -1833,20 +1502,14 @@
       "Stopping at the curb is the correct way to let someone out."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passenger safety",
-      "carrying passengers"
-    ],
+    "tags": ["passenger safety", "carrying passengers"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 120"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-021",
@@ -1869,20 +1532,14 @@
       "Seeing the hood is not the reference the Handbook uses."
     ],
     "difficulty": "medium",
-    "tags": [
-      "driving position",
-      "vehicle control"
-    ],
+    "tags": ["driving position", "vehicle control"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 121"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-safety-022",
@@ -1905,20 +1562,14 @@
       "The Handbook asks you not to shuffle your grip around the wheel."
     ],
     "difficulty": "medium",
-    "tags": [
-      "steering",
-      "vehicle control"
-    ],
+    "tags": ["steering", "vehicle control"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 123"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 123" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-023",
@@ -1941,20 +1592,14 @@
       "Warning signals or flashers should be displayed, not switched off."
     ],
     "difficulty": "medium",
-    "tags": [
-      "towing",
-      "breakdowns"
-    ],
+    "tags": ["towing", "breakdowns"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 131"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 131" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-safety-024",
@@ -1977,20 +1622,14 @@
       "Blocked vents are a comfort issue, not the hazard the Handbook names."
     ],
     "difficulty": "easy",
-    "tags": [
-      "vehicle safety",
-      "interior"
-    ],
+    "tags": ["vehicle safety", "interior"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 110"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 119–125" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-reg-001",
@@ -2013,24 +1652,14 @@
       "Missing the vehicle permit and safety inspection report. Both must be in the vehicle."
     ],
     "difficulty": "easy",
-    "tags": [
-      "vehicle documents",
-      "insurance",
-      "inspection"
-    ],
+    "tags": ["vehicle documents", "insurance", "inspection"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch7",
-        "chapter": "Chapter 7",
-        "page": "p. 176"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.18, s.204"
-      }
+      { "sourceId": "ns-handbook-ch7", "chapter": "Chapter 7", "page": "p. 176" },
+      { "sourceId": "ns-mva", "section": "s.18, s.204" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Verify current carry and production duties under the Act and Vehicle Documents Regulations."
   }
 ]

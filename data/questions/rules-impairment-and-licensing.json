@@ -20,24 +20,15 @@
       ".10 is above the legal threshold."
     ],
     "difficulty": "easy",
-    "tags": [
-      "impairment",
-      "alcohol"
-    ],
+    "tags": ["impairment", "alcohol"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 154"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.279C"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "p. 154" },
+      { "sourceId": "ns-mva", "section": "s.279C" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Distinguish impairment from the separate prohibited blood alcohol concentration offence."
   },
   {
     "id": "rules-impair-002",
@@ -60,21 +51,14 @@
       "'Warn' is a valid result, not a malfunction."
     ],
     "difficulty": "hard",
-    "tags": [
-      "impairment",
-      "alcohol",
-      "suspension"
-    ],
+    "tags": ["impairment", "alcohol", "suspension"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 154"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "p. 154" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-impair-003",
@@ -97,25 +81,15 @@
       "A lawful demand does not require a warrant."
     ],
     "difficulty": "medium",
-    "tags": [
-      "impairment",
-      "alcohol",
-      "enforcement"
-    ],
+    "tags": ["impairment", "alcohol", "enforcement"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "pp. 154, 156"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.279A"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "pp. 154, 156" },
+      { "sourceId": "ns-mva", "section": "s.279A" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-impair-004",
@@ -138,20 +112,14 @@
       "Exercise does not speed the liver's processing of alcohol."
     ],
     "difficulty": "easy",
-    "tags": [
-      "impairment",
-      "alcohol"
-    ],
+    "tags": ["impairment", "alcohol"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 154"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 149–158" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-impair-005",
@@ -174,20 +142,14 @@
       "The alcohol content of a standard serving is the same for all three."
     ],
     "difficulty": "medium",
-    "tags": [
-      "impairment",
-      "alcohol"
-    ],
+    "tags": ["impairment", "alcohol"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 154"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "p. 154" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-impair-006",
@@ -210,21 +172,14 @@
       "Paying the fine does not restore driving privileges."
     ],
     "difficulty": "medium",
-    "tags": [
-      "impairment",
-      "alcohol",
-      "penalties"
-    ],
+    "tags": ["impairment", "alcohol", "penalties"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 157"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "p. 157" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-impair-007",
@@ -247,20 +202,14 @@
       "The absence of a warning label does not mean a substance is safe to drive on — ask your pharmacist when in doubt."
     ],
     "difficulty": "easy",
-    "tags": [
-      "impairment",
-      "drugs"
-    ],
+    "tags": ["impairment", "drugs"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "pp. 155-156"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 149–158" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-impair-008",
@@ -283,20 +232,14 @@
       "Holding the device is the problem, whatever method you use to compose the message."
     ],
     "difficulty": "medium",
-    "tags": [
-      "distracted driving",
-      "cell phones"
-    ],
+    "tags": ["distracted driving", "cell phones"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-mva",
-        "section": "s.100D(1), s.100D(2)",
-        "note": "Point table s.279 item 15 assigns 4 demerit points"
-      }
+      { "sourceId": "ns-mva", "section": "s.100D(1), s.100D(2)", "note": "Point table s.279 item 15 assigns 4 demerit points" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-impair-010",
@@ -319,21 +262,14 @@
       "A familiar road does not make an impaired driver safe."
     ],
     "difficulty": "medium",
-    "tags": [
-      "driver distraction",
-      "inattention",
-      "crash causes"
-    ],
+    "tags": ["driver distraction", "inattention", "crash causes"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 126"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 126" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Verify the original common-collision-causes list against the new handbook."
   },
   {
     "id": "rules-impair-011",
@@ -356,26 +292,15 @@
       "Attention cannot be shared — if your attention is not on the road you are no longer driving safely."
     ],
     "difficulty": "medium",
-    "tags": [
-      "driver distraction",
-      "safety",
-      "cell phones"
-    ],
+    "tags": ["driver distraction", "safety", "cell phones"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 126"
-      },
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "p. 11"
-      }
+      { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 126" },
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "p. 11" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Verify the original quote against the new handbook."
   },
   {
     "id": "rules-impair-009",
@@ -398,25 +323,14 @@
       "Keeping the vehicle cool is recommended — a warm cabin makes you drowsy."
     ],
     "difficulty": "medium",
-    "tags": [
-      "fatigue",
-      "highway hypnosis"
-    ],
+    "tags": ["fatigue", "highway hypnosis"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 163"
-      },
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 128"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 149–158" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-001",
@@ -439,66 +353,45 @@
       "The qualification is two years of licensed experience and no longer being in the GDL program — not an age."
     ],
     "difficulty": "easy",
-    "tags": [
-      "GDL",
-      "learner",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 10, 20"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-002",
     "type": "rules",
     "topic": "graduated-licensing",
     "subtopic": "supervising driver",
-    "question": "Who is qualified to supervise you while you drive on a Class 7 learner's licence?",
+    "question": "Who can supervise a Class 7 learner in an ordinary passenger car?",
     "choices": [
-      "Someone who has held a valid driver's licence for two years and is no longer in the GDL program",
-      "Anyone who holds a full driver's licence, regardless of how long they have held it",
-      "Anyone aged 21 or over with a licence",
-      "A newly licensed (Class 5N) driver with two years' experience"
+      "A fully licensed driver whose valid licence and any required endorsements authorize that vehicle",
+      "Another Class 7 learner",
+      "A newly licensed Class 5N driver",
+      "A novice driver with a restricted licence"
     ],
     "correctChoice": 0,
-    "explanation": "An experienced licensed driver who has had at least two years of driving experience and is not currently in the GDL program can teach you to drive. They must hold a valid Class 1, 2, 3, 4 or 5 licence for the type of vehicle being operated, and must be seated in the front passenger seat.",
+    "explanation": "The supervising driver must have the appropriate valid licence and endorsements, be free of applicable restrictions, and sit in the front passenger seat. A learner, newly licensed driver or other novice driver cannot supervise.",
     "incorrectChoiceExplanations": [
       null,
-      "Two years of licensed experience is required.",
-      "Age alone does not qualify a supervising driver.",
-      "A Class 5N holder is still in the GDL program and cannot supervise. Nor can a driver in the restricted individual stage."
+      "A licensed learner may not supervise.",
+      "Newly licensed drivers may not supervise.",
+      "Other novice drivers may not supervise."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "learner",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 10, 20, 35"
-      },
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 70A(1)"
-      }
+      { "sourceId": "ns-reg-licence-tsa", "section": "s. 8" },
+      { "sourceId": "ns-handbook-tsa", "page": "p. 10" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-003",
@@ -521,26 +414,14 @@
       "Novice drivers are held to a stricter standard than fully licensed ones."
     ],
     "difficulty": "easy",
-    "tags": [
-      "GDL",
-      "learner",
-      "alcohol"
-    ],
+    "tags": ["GDL", "learner", "alcohol"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "p. 10"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.100A(1)",
-        "note": "Consumption of alcohol by novice drivers — concentration exceeding zero"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-004",
@@ -563,21 +444,15 @@
       "The validity period does not depend on your age."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "learner",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. VI",
-        "note": "Learner's Licence Expiry — 2 years (previously 1 year)"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 10, 14, 17–20" },
+      { "sourceId": "ns-reg-licensing-requirements-tsa", "section": "s. 21(1)(b)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-005",
@@ -600,60 +475,46 @@
       "The practice period is a minimum set by the Registry, not a judgement call."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "learner",
-      "road test"
-    ],
+    "tags": ["GDL", "learner", "road test"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-rmv-gdl-system",
-        "section": "Learner's Licence phase — minimum practice period"
-      },
-      {
-        "sourceId": "ns-rmv-who-takes-exam",
-        "section": "Exceptions to the 12 month waiting period"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 10, 14, 17–20" },
+      { "sourceId": "ns-reg-licensing-requirements-tsa", "section": "s. 9(1)(c)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-006",
     "type": "rules",
     "topic": "graduated-licensing",
     "subtopic": "demerit points",
-    "question": "You hold a Class 7 learner's licence and reach four demerit points. What happens?",
+    "question": "What happens when a Class 7 learner reaches four demerit points?",
     "choices": [
-      "Your licence is suspended for six months automatically",
-      "You must attend an interview with a Driver Enhancement Officer, including a re-examination",
-      "You are sent a warning letter and nothing more",
-      "Nothing — points only count once you hold a full licence"
+      "A six-month driving suspension",
+      "A warning only, with no suspension",
+      "An interview in place of a suspension",
+      "No action until the learner reaches ten points"
     ],
-    "correctChoice": 1,
-    "explanation": "On the Registry's point table, four points at the learner stage brings an interview with a Driver Enhancement Officer, and that interview includes a complete driver's re-examination. The thresholds are stage-specific: a newly licensed driver is also interviewed at four points but is suspended for six months at six, while other drivers are interviewed at six and suspended at ten. Points stay on your record for two years from the date of the conviction.",
+    "correctChoice": 0,
+    "explanation": "For a Class 7 learner, four points trigger a six-month driving suspension. The thresholds differ for other licence stages.",
     "incorrectChoiceExplanations": [
-      "Six points suspends a newly licensed driver; the learner row of the table sets no suspension figure.",
       null,
-      "The current point table has no warning-letter step.",
-      "Points are assigned to your record from the learner stage onwards."
+      "The learner has reached the suspension threshold.",
+      "The Class 7 threshold is for suspension, not an interview instead.",
+      "Ten points is not the Class 7 threshold."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "learner",
-      "demerit points"
-    ],
+    "tags": ["GDL", "learner", "demerit points"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-rmv-point-system",
-        "section": "This table shows how the assignment of points would affect you"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 10–11, 24" },
+      { "sourceId": "ns-reg-licence-tsa", "section": "ss. 20–21" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-007",
@@ -676,21 +537,14 @@
       "A Nova Scotia licence is valid throughout the province."
     ],
     "difficulty": "hard",
-    "tags": [
-      "GDL",
-      "learner",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 10, 20"
-      }
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "pp. 10, 20" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-008",
@@ -713,21 +567,14 @@
       "There are narrow exemptions, listed in the handbook."
     ],
     "difficulty": "hard",
-    "tags": [
-      "GDL",
-      "learner",
-      "driving school"
-    ],
+    "tags": ["GDL", "learner", "driving school"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "p. 20"
-      }
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "p. 20" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-009",
@@ -750,25 +597,14 @@
       "The curfew is one of the three main Class 5N restrictions."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "newly licensed",
-      "curfew"
-    ],
+    "tags": ["GDL", "newly licensed", "curfew"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 16-17, 21-22"
-      },
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-010",
@@ -791,21 +627,14 @@
       "The no-passengers rule applies to the learner stage, not the newly licensed stage."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "newly licensed",
-      "passengers"
-    ],
+    "tags": ["GDL", "newly licensed", "passengers"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 16, 20-21"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-011",
@@ -828,20 +657,14 @@
       "There is no daylight-only restriction tied to highway type."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "highways"
-    ],
+    "tags": ["GDL", "highways"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "p. 20"
-      }
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "p. 20" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-012",
@@ -864,24 +687,14 @@
       "The GDL program applies to all new drivers, whatever their age."
     ],
     "difficulty": "medium",
-    "tags": [
-      "GDL",
-      "restricted individual"
-    ],
+    "tags": ["GDL", "restricted individual"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V",
-        "note": "Third stage added effective 2015-04-01"
-      },
-      {
-        "sourceId": "ns-handbook-landing",
-        "note": "Amendment: Restricted Individual stage"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-013",
@@ -904,19 +717,15 @@
       "The stage carries two real restrictions and lasts two full years."
     ],
     "difficulty": "hard",
-    "tags": [
-      "GDL",
-      "restricted individual"
-    ],
+    "tags": ["GDL", "restricted individual"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 19" },
+      { "sourceId": "ns-reg-licence-tsa", "section": "s. 8(3)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-014",
@@ -939,31 +748,14 @@
       "The minimum age is 16, not 17."
     ],
     "difficulty": "easy",
-    "tags": [
-      "GDL",
-      "learner",
-      "eligibility",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "eligibility", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 6-7"
-      },
-      {
-        "sourceId": "ns-class7-test-page",
-        "note": "Eligibility: you're 16 or older; written consent if 16 or 17"
-      },
-      {
-        "sourceId": "ns-reg-classification-drivers-licences",
-        "section": "Class 7",
-        "note": "Age 18 (16 with parental or guardian consent)"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-015",
@@ -986,26 +778,15 @@
       "You must complete and pass a vision test to get your learner's licence."
     ],
     "difficulty": "hard",
-    "tags": [
-      "GDL",
-      "vision",
-      "class 7"
-    ],
+    "tags": ["GDL", "vision", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 162"
-      },
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 8-9"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "p. 162" },
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "pp. 8-9" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-016",
@@ -1028,21 +809,14 @@
       "A valid out-of-jurisdiction licence lets you drive for the first 90 days."
     ],
     "difficulty": "medium",
-    "tags": [
-      "licensing",
-      "new residents",
-      "halifax"
-    ],
+    "tags": ["licensing", "new residents", "halifax"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "p. 4"
-      }
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "p. 4" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-017",
@@ -1065,21 +839,14 @@
       "A photocopy is not the licence."
     ],
     "difficulty": "easy",
-    "tags": [
-      "GDL",
-      "learner",
-      "class 7"
-    ],
+    "tags": ["GDL", "learner", "class 7"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 9, 21"
-      }
+      { "sourceId": "ns-handbook-ch1", "chapter": "Chapter 1", "page": "pp. 9, 21" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-018",
@@ -1102,21 +869,14 @@
       "The amendment specifically permits upgrading during the restricted individual stage, before you exit the program."
     ],
     "difficulty": "hard",
-    "tags": [
-      "GDL",
-      "restricted individual",
-      "licence classes"
-    ],
+    "tags": ["GDL", "restricted individual", "licence classes"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V",
-        "note": "No upgrade while a learner or Newly Licensed Driver"
-      }
+      { "sourceId": "ns-handbook-intro-amendments", "page": "p. V", "note": "No upgrade while a learner or Newly Licensed Driver" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-gdl-019",
@@ -1131,7 +891,7 @@
       "Until you turn 21"
     ],
     "correctChoice": 2,
-    "explanation": "A newly licensed driver holds Class 5N for at least two full years. The Motor Vehicle Act defines a newly licensed driver as someone with less than two years of experience as a licensed driver, not counting time held on a Class 7 or Class 8 licence — so practice as a learner does not count towards it. If your licence is suspended during this stage, the two-year period starts again from the date it is restored.",
+    "explanation": "The handbook describes a minimum of two years at the newly licensed stage. The licensing requirements measure qualifying time and also require approved training for the usual progression route.",
     "incorrectChoiceExplanations": [
       "Six months is roughly the learner-stage waiting period, not the newly licensed stage.",
       "One year is shorter than the Act allows.",
@@ -1139,24 +899,15 @@
       "The stage is defined by driving experience, not by your age."
     ],
     "difficulty": "medium",
-    "tags": [
-      "gdl",
-      "licence stages"
-    ],
+    "tags": ["gdl", "licence stages"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 16, 21"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 70A"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 10, 14, 17–20" },
+      { "sourceId": "ns-reg-licensing-requirements-tsa", "section": "ss. 8(1)(c), 15" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-020",
@@ -1171,7 +922,7 @@
       "Nothing — the full licence is issued automatically"
     ],
     "correctChoice": 1,
-    "explanation": "Since April 2015 the program has had three stages. You must hold Class 5N for at least two years, complete an approved driver-training program and register the certificate with the Registry, and then complete the two-year restricted individual stage (Class 5R with condition 47). The Motor Vehicle Act sets the same two conditions for removing newly licensed status: two years of experience and a recognised driver improvement program. If you do not complete these steps you stay in the GDL program indefinitely, with its restrictions still applying.",
+    "explanation": "Since April 2015 the program has had three stages. You must hold Class 5N for at least two years, complete an approved driver-training program and register the certificate with the Registry, and then complete the two-year restricted individual stage (Class 5R with condition 47). If you do not complete these steps you stay in the GDL program indefinitely, with its restrictions still applying.",
     "incorrectChoiceExplanations": [
       "Time alone does not remove the restrictions; the training and the restricted stage are required.",
       null,
@@ -1179,23 +930,15 @@
       "Nothing is automatic — you must complete the steps or remain in the program."
     ],
     "difficulty": "hard",
-    "tags": [
-      "gdl",
-      "licence stages"
-    ],
+    "tags": ["gdl", "licence stages"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "pp. V–VI"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s. 70A(3)"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 10, 14, 17–20" },
+      { "sourceId": "ns-reg-licensing-requirements-tsa", "section": "s. 8(1)(c)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-gdl-021",
@@ -1218,24 +961,14 @@
       "The one-passenger front-seat limit is a newly licensed restriction."
     ],
     "difficulty": "medium",
-    "tags": [
-      "gdl",
-      "alcohol"
-    ],
+    "tags": ["gdl", "alcohol"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch1",
-        "chapter": "Chapter 1",
-        "page": "pp. 10, 16, 21"
-      },
-      {
-        "sourceId": "ns-handbook-intro-amendments",
-        "page": "p. V"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 7–17" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-impair-012",
@@ -1258,21 +991,14 @@
       "Rushing home while angry increases risk; the Handbook says to stay off the road until you can focus."
     ],
     "difficulty": "medium",
-    "tags": [
-      "impairment",
-      "emotional stress",
-      "fatigue"
-    ],
+    "tags": ["impairment", "emotional stress", "fatigue"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "p. 161"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 149–158" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-impair-013",
@@ -1295,20 +1021,13 @@
       "Medical conditions that affect safe operation are exactly what the licensing program reviews."
     ],
     "difficulty": "medium",
-    "tags": [
-      "impairment",
-      "medical fitness",
-      "licensing"
-    ],
+    "tags": ["impairment", "medical fitness", "licensing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch6",
-        "chapter": "Chapter 6",
-        "page": "pp. 159-160"
-      }
+      { "sourceId": "ns-handbook-ch6", "chapter": "Chapter 6", "page": "pp. 159-160" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   }
 ]

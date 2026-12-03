@@ -22,11 +22,12 @@
     "difficulty": "easy",
     "tags": ["signals", "yellow", "stopping"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 39-40", "note": "Traffic signal lights; Tips" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-002",
@@ -51,11 +52,12 @@
     "difficulty": "easy",
     "tags": ["signals", "red", "turning"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 40", "note": "Tips on turning at a red signal" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-003",
@@ -80,11 +82,12 @@
     "difficulty": "medium",
     "tags": ["signals", "red", "left turn", "one-way"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 40" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-004",
@@ -111,9 +114,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 39" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-signals-005",
@@ -138,11 +142,12 @@
     "difficulty": "easy",
     "tags": ["signals", "flashing"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 40" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-006",
@@ -167,11 +172,12 @@
     "difficulty": "easy",
     "tags": ["signals", "flashing"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 40" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-007",
@@ -196,11 +202,12 @@
     "difficulty": "medium",
     "tags": ["signals", "flashing", "left turn"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 41" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-008",
@@ -225,11 +232,12 @@
     "difficulty": "medium",
     "tags": ["signals", "lane control"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 41" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-009",
@@ -254,11 +262,12 @@
     "difficulty": "medium",
     "tags": ["signals", "green", "right of way", "pedestrians"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 39" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-signals-010",
@@ -283,11 +292,12 @@
     "difficulty": "medium",
     "tags": ["signals", "arrows", "left turn"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 40" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 36–39" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-row-001",
@@ -312,11 +322,12 @@
     "difficulty": "easy",
     "tags": ["right of way", "intersections"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 44" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-row-002",
@@ -341,11 +352,12 @@
     "difficulty": "easy",
     "tags": ["right of way", "left turn", "intersections"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 44" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-row-003",
@@ -370,11 +382,12 @@
     "difficulty": "easy",
     "tags": ["right of way", "intersections"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 44" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-row-004",
@@ -399,12 +412,12 @@
     "difficulty": "easy",
     "tags": ["right of way", "driveways", "pedestrians"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 45, 65" },
-      { "sourceId": "ns-mva", "section": "s.136", "note": "Driver emerging from an alley, driveway or building shall stop and shall yield to pedestrians" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-row-005",
@@ -429,12 +442,12 @@
     "difficulty": "easy",
     "tags": ["right of way", "yield"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" },
-      { "sourceId": "ns-mva", "section": "s.134(3)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-intersections-001",
@@ -461,9 +474,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 44" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-intersections-002",
@@ -490,9 +504,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 44, 54" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-intersections-003",
@@ -519,9 +534,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 42-43" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-intersections-004",
@@ -548,9 +564,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-intersections-005",
@@ -577,9 +594,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 42" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-intersections-006",
@@ -598,17 +616,17 @@
     "incorrectChoiceExplanations": [
       null,
       "The guard steps out before the children do, precisely so the roadway is clear first.",
-      "A crossing guard's direction is binding, and the Motor Vehicle Act point table treats failing to obey one as a serious offence.",
+      "Obey the crossing guard’s stop paddle. Ignoring a crossing guard’s direction can result in demerit points.",
       "The guard's paddle is the instruction; it does not depend on other lights."
     ],
     "difficulty": "medium",
     "tags": ["intersections", "school", "crossing guard", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 42" },
-      { "sourceId": "ns-mva", "section": "s.125A", "note": "Crossing guard; point table s.279 item 6 (6 points)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

@@ -74,6 +74,14 @@ function PracticeExamIntro({
         A full simulation of the official Class 7 knowledge test format
       </PageHead>
 
+      <Banner tone="warn" icon="⚠️">
+        <p>
+          This practice exam uses the reviewed Traffic Safety Act question pool. Some questions are
+          still being checked. If you started an exam before the content update, start a fresh one;
+          your saved progress and recorded exam results are kept.
+        </p>
+      </Banner>
+
       <Card title="How this test is set up">
         <dl className="definition-list">
           {examConfig.sections.map((s) => (

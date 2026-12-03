@@ -20,23 +20,14 @@
       "70 km/h is not the default; it is the speed below which four-way flashers may be required on a posted climbing lane."
     ],
     "difficulty": "easy",
-    "tags": [
-      "speed limits"
-    ],
+    "tags": ["speed limits"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 50"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.102"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 50–51" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-speed-002",
@@ -59,24 +50,14 @@
       "30 km/h is the school-area limit where the approaching limit is 50 km/h."
     ],
     "difficulty": "easy",
-    "tags": [
-      "speed limits",
-      "urban"
-    ],
+    "tags": ["speed limits", "urban"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 50"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.102"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 50–51" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-speed-003",
@@ -99,60 +80,45 @@
       "100 metres is the distance from which brake lights must be visible in normal sunlight."
     ],
     "difficulty": "hard",
-    "tags": [
-      "speed limits",
-      "railway"
-    ],
+    "tags": ["speed limits", "railway"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 51"
-      }
+      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 51" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "The handbook and section 64 prescribe different lists. Verify the railway-specific legal basis."
   },
   {
     "id": "rules-speed-004",
     "type": "rules",
     "topic": "speed-limits",
     "subtopic": "obstructed intersections",
-    "question": "In which of these situations is the maximum speed limit set at 50 km/h?",
+    "question": "What is the default speed limit on a road in a public park when no speed limit is posted?",
     "choices": [
-      "Within 15 metres of an intersection where your view is reduced to less than 60 metres along the intersecting highway",
-      "Within 15 metres of any intersection, without exception",
-      "Within 60 metres of any intersection",
-      "Whenever you are within sight of an intersection"
+      "50 km/h",
+      "30 km/h",
+      "70 km/h",
+      "80 km/h"
     ],
     "correctChoice": 0,
-    "explanation": "The 50 km/h limit applies within 15 metres of an intersection where your view is reduced to less than 60 metres in either direction along any intersecting highway. The exception is when travelling on a through street or highway, or at traffic-controlled intersections.",
+    "explanation": "The prescribed limit on an unsigned highway in a public park is 50 km/h. Drivers still need to slow down for conditions or comply with applicable posted limits.",
     "incorrectChoiceExplanations": [
       null,
-      "The rule is about restricted sight lines, and it does not apply on through streets or at controlled intersections.",
-      "The 60-metre figure is the sight distance, not the distance from the intersection.",
-      "Merely seeing an intersection ahead does not trigger the limit."
+      "A lower posted limit can apply, but this is not the public-park default.",
+      "70 km/h is not the prescribed unsigned public-park limit.",
+      "80 km/h is the general default subject to exceptions, including public parks."
     ],
     "difficulty": "hard",
-    "tags": [
-      "speed limits",
-      "intersections"
-    ],
+    "tags": ["speed limits", "intersections"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 51"
-      },
-      {
-        "sourceId": "ns-mva",
-        "section": "s.102"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 50–51" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 64" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-speed-005",
@@ -175,20 +141,14 @@
       "Four-way flashers are for specific situations such as a stalled vehicle or a posted climbing lane, not a licence to obstruct traffic."
     ],
     "difficulty": "medium",
-    "tags": [
-      "speed limits",
-      "safety"
-    ],
+    "tags": ["speed limits", "safety"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "pp. 47-48"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-speed-006",
@@ -211,26 +171,14 @@
       "Speed limits apply at every moment, not on average."
     ],
     "difficulty": "easy",
-    "tags": [
-      "speed limits",
-      "signs",
-      "conditions"
-    ],
+    "tags": ["speed limits", "signs", "conditions"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 90"
-      },
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 50"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-001",
@@ -253,19 +201,14 @@
       "The rule is measured in time, not vehicle lengths, because a safe gap grows with speed."
     ],
     "difficulty": "easy",
-    "tags": [
-      "following distance"
-    ],
+    "tags": ["following distance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 49"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-002",
@@ -288,20 +231,14 @@
       "Following distance matters on every road."
     ],
     "difficulty": "medium",
-    "tags": [
-      "following distance",
-      "conditions"
-    ],
+    "tags": ["following distance", "conditions"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 49"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-003",
@@ -324,20 +261,14 @@
       "250 metres overstates the figure for 80 km/h."
     ],
     "difficulty": "medium",
-    "tags": [
-      "stopping distance",
-      "speed"
-    ],
+    "tags": ["stopping distance", "speed"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 47"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-004",
@@ -360,26 +291,14 @@
       "Pumping is specifically wrong on a vehicle with ABS — press steadily and firmly instead."
     ],
     "difficulty": "hard",
-    "tags": [
-      "braking",
-      "emergency",
-      "steering"
-    ],
+    "tags": ["braking", "emergency", "steering"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 125"
-      },
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 143"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 128–130" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-005",
@@ -402,20 +321,14 @@
       "The vibration is the system working; releasing the brake lengthens your stop."
     ],
     "difficulty": "medium",
-    "tags": [
-      "braking",
-      "ABS"
-    ],
+    "tags": ["braking", "ABS"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 125"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 128–130" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-follow-006",
@@ -438,20 +351,14 @@
       null
     ],
     "difficulty": "hard",
-    "tags": [
-      "braking",
-      "vehicle control"
-    ],
+    "tags": ["braking", "vehicle control"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 125"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 128–130" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-lane-001",
@@ -474,20 +381,14 @@
       "This reverses the rule — slower traffic belongs in the right lane."
     ],
     "difficulty": "medium",
-    "tags": [
-      "lane use",
-      "highways"
-    ],
+    "tags": ["lane use", "highways"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "pp. 46, 59"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–60" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-lane-002",
@@ -510,19 +411,14 @@
       "Exceeding the speed limit is never a lawful reason for anything."
     ],
     "difficulty": "easy",
-    "tags": [
-      "lane use"
-    ],
+    "tags": ["lane use"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 46"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 45–50" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-lane-003",
@@ -545,21 +441,14 @@
       "Mirrors do not cover your blind spots; a shoulder check is required."
     ],
     "difficulty": "medium",
-    "tags": [
-      "lane change",
-      "blind spots",
-      "halifax"
-    ],
+    "tags": ["lane change", "blind spots", "halifax"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 56"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53–57" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-lane-004",
@@ -582,21 +471,14 @@
       "It is not a through lane at any time of day."
     ],
     "difficulty": "medium",
-    "tags": [
-      "lane use",
-      "turning",
-      "pavement markings"
-    ],
+    "tags": ["lane use", "turning", "pavement markings"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 87"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53–57" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-lane-005",
@@ -619,21 +501,14 @@
       "This reverses the arrangement; slower traffic stays right."
     ],
     "difficulty": "hard",
-    "tags": [
-      "lane use",
-      "climbing lane",
-      "rural"
-    ],
+    "tags": ["lane use", "climbing lane", "rural"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 86"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53–57" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-turn-001",
@@ -656,21 +531,14 @@
       "A right turn should finish in the right-hand lane of the new road."
     ],
     "difficulty": "medium",
-    "tags": [
-      "turning",
-      "lane position",
-      "bicycles"
-    ],
+    "tags": ["turning", "lane position", "bicycles"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 54"
-      }
+      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 54" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-turn-002",
@@ -693,20 +561,14 @@
       "Turns have defined lane paths so that other drivers can predict where you will end up."
     ],
     "difficulty": "hard",
-    "tags": [
-      "turning",
-      "lane position"
-    ],
+    "tags": ["turning", "lane position"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 55"
-      }
+      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 55" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-turn-003",
@@ -729,20 +591,14 @@
       "Change lanes after completing the turn, not during it."
     ],
     "difficulty": "medium",
-    "tags": [
-      "turning",
-      "lane position"
-    ],
+    "tags": ["turning", "lane position"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 55"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53–57" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-turn-004",
@@ -765,98 +621,76 @@
       "Hand signals may be used but cautiously, since they may not be seen as readily as vehicle signals."
     ],
     "difficulty": "easy",
-    "tags": [
-      "turning",
-      "signalling"
-    ],
+    "tags": ["turning", "signalling"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 53"
-      },
-      {
-        "sourceId": "ns-handbook-ch4",
-        "chapter": "Chapter 4",
-        "page": "p. 113"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53–57" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-001",
     "type": "rules",
     "topic": "passing",
     "subtopic": "signal and horn",
-    "question": "What must you do before overtaking and passing another vehicle on a two-way road?",
+    "question": "When it is safe to overtake another vehicle on the left, what must you do before pulling out?",
     "choices": [
-      "Signal your intention to pass and sound your horn",
-      "Flash your high beams at the vehicle ahead",
-      "Signal only — the horn is for emergencies",
-      "Move left first, then signal"
+      "Signal your intention to pass",
+      "Sound your horn on every pass instead of signalling",
+      "Flash your high beams instead of signalling",
+      "Move out first and signal only when returning"
     ],
     "correctChoice": 0,
-    "explanation": "You must signal your intention to pass and sound your horn before overtaking and passing another vehicle. The horn signal places the driver of the vehicle you are passing under a legal obligation to help you to pass: they must give way and must not increase speed until you have completely passed.",
+    "explanation": "Signal your intention before overtaking on the left. A horn is for a reasonably necessary warning, not a routine substitute for signalling.",
     "incorrectChoiceExplanations": [
       null,
-      "High beams are not the prescribed signal; at night you should use low beams until the pass is complete.",
-      "In Nova Scotia sounding the horn before passing is required, not optional.",
-      "Signal before you move, so that drivers around you know what you intend."
+      "The horn does not substitute for a turn signal.",
+      "High beams do not substitute for a turn signal.",
+      "Signal before beginning the manoeuvre."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passing",
-      "horn",
-      "signalling"
-    ],
+    "tags": ["passing", "horn", "signalling"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "pp. 57-58"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 53, 57–59" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 31, 32(5), 80" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-002",
     "type": "rules",
     "topic": "passing",
     "subtopic": "sight distance",
-    "question": "On a curve or hill, how far must you be able to see ahead before passing is considered safe?",
+    "question": "How do you decide whether you can use the oncoming lane to pass near a hill or curve?",
     "choices": [
-      "At least 150 metres",
-      "At least 60 metres",
-      "At least 100 metres",
-      "At least 300 metres"
+      "Only pass if you can see far enough and have room to complete the manoeuvre without affecting other traffic",
+      "Pass whenever you can see exactly 150 metres ahead",
+      "Pass if the other driver signals that you should go",
+      "Follow another vehicle into the oncoming lane without checking for yourself"
     ],
     "correctChoice": 0,
-    "explanation": "Passing is always unsafe and usually illegal on any curve or hill where you cannot see at least 150 metres ahead. Since curves and hills obstruct the view of the road, do not pass or back up within a curve.",
+    "explanation": "Do not pass when a hill, curve, weather or other obstruction makes visibility insufficient. You need a clear view and enough space to finish safely; the road markings and other passing restrictions still apply.",
     "incorrectChoiceExplanations": [
       null,
-      "60 metres is the commercial-vehicle following distance and the distance for dimming high beams when following.",
-      "100 metres is the distance from which brake lights must be visible.",
-      "300 metres is the visibility threshold that requires headlights."
+      "A fixed distance is not a guarantee that passing is safe.",
+      "You must make your own observation and decision.",
+      "Wait for the first pass to finish and reassess."
     ],
     "difficulty": "hard",
-    "tags": [
-      "passing",
-      "sight distance"
-    ],
+    "tags": ["passing", "sight distance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 59"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–59" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 32(6)–(8)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-003",
@@ -879,20 +713,14 @@
       "Sitting in the oncoming lane waiting is exactly the position that produces head-on collisions."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passing",
-      "rural"
-    ],
+    "tags": ["passing", "rural"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 57"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–60" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-004",
@@ -915,54 +743,45 @@
       "Signalling your return is correct procedure."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passing"
-    ],
+    "tags": ["passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 58"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–60" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-005",
     "type": "rules",
     "topic": "passing",
     "subtopic": "being passed",
-    "question": "Another driver sounds their horn and begins to pass you. What are you required to do?",
+    "question": "What should you do when another driver is overtaking you on the left?",
     "choices": [
-      "Give way — move to the right edge of the pavement and never increase your speed",
-      "Maintain your position so the other driver can judge the gap",
-      "Speed up so the pass takes less time",
-      "Move left to block the manoeuvre until it is safe"
+      "Give way to the right if practicable and do not increase speed",
+      "Accelerate so the other driver cannot pass",
+      "Move left to make yourself easier to see",
+      "Give way only if the other driver sounds the horn"
     ],
     "correctChoice": 0,
-    "explanation": "When you are being passed you must help the other driver to pass. If the driver of the passing car sounds the horn, move to the right edge of the pavement. Never increase your speed — the vehicle being passed must not increase speed until it has been completely passed.",
+    "explanation": "Give way to the right if practicable, and do not speed up until the passing manoeuvre is complete or abandoned. The duty does not depend on a horn.",
     "incorrectChoiceExplanations": [
       null,
-      "The law places a positive obligation on you to give way, not merely to hold your line.",
-      "Speeding up strands the passing driver in the oncoming lane.",
-      "Blocking a pass is dangerous and is the opposite of the legal duty."
+      "Do not speed up during the pass.",
+      "Moving left can interfere with the pass.",
+      "A horn is not a condition of this duty."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passing"
-    ],
+    "tags": ["passing"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "pp. 57, 59"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 60" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 35" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-006",
@@ -985,102 +804,75 @@
       "Four-way flashers are for emergency situations such as a stalled vehicle."
     ],
     "difficulty": "medium",
-    "tags": [
-      "passing",
-      "night driving",
-      "headlights"
-    ],
+    "tags": ["passing", "night driving", "headlights"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 57"
-      },
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 136"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–60" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-007",
     "type": "rules",
     "topic": "passing",
     "subtopic": "where passing is prohibited",
-    "question": "Which of these is a place where passing is always unsafe and usually illegal?",
+    "question": "What do double solid yellow centre lines ordinarily mean for passing other traffic?",
     "choices": [
-      "Wherever there is a double solid yellow line",
-      "Wherever there is a broken yellow line on your side",
-      "Wherever there is a broken white line",
-      "On any multi-lane highway"
+      "Do not cross the lines to pass, subject to narrow exceptions such as certain bicycle or slow-vehicle passes",
+      "Pass whenever the road ahead looks empty",
+      "Cross them only to pass a vehicle driving at the speed limit",
+      "They mean the same thing as a broken line"
     ],
     "correctChoice": 0,
-    "explanation": "Passing is always unsafe and usually illegal wherever there is a double solid yellow line, and wherever there is a solid yellow line in your lane combined with a broken line in the approaching lane. Other prohibited places include intersections in cities and towns, railway crossings, marked rural intersections, and any curve or hill without 150 metres of visibility.",
+    "explanation": "These markings generally prohibit crossing the centre line to pass. Limited exceptions apply for certain bicycle or slow-vehicle passes, and only where the other safety and overtaking conditions are satisfied.",
     "incorrectChoiceExplanations": [
       null,
-      "A broken yellow line on your side of the centre markings is where passing with care is permitted.",
-      "Broken white lines separate lanes travelling in the same direction and permit lane changes.",
-      "Multi-lane highways are where passing is normally done."
+      "An empty-looking roadway does not override the restriction.",
+      "The leading vehicle’s speed does not create that exception.",
+      "Broken and double solid lines have different meanings."
     ],
     "difficulty": "easy",
-    "tags": [
-      "passing",
-      "pavement markings"
-    ],
+    "tags": ["passing", "pavement markings"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 59"
-      },
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 84"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 59" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 32(6)–(8)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-pass-008",
     "type": "rules",
     "topic": "passing",
     "subtopic": "passing on the right",
-    "question": "On a highway with two or more substantially continuous lanes in your direction, when may you pass another vehicle on the right?",
+    "question": "Which situation is an example of when passing another vehicle on the right may be permitted?",
     "choices": [
-      "When that vehicle is making a left turn",
-      "Whenever the right lane is moving faster",
-      "Never — passing on the right is always prohibited",
-      "Only when the vehicle ahead signals you past"
+      "The vehicle ahead is preparing to turn left, and the pass can be made safely and lawfully",
+      "You can use a sidewalk to pass",
+      "You are in an unmarked lane on a one-way street",
+      "You can only complete the pass by forcing another driver to take evasive action"
     ],
     "correctChoice": 0,
-    "explanation": "On highways with two or more substantially continuous lanes you may pass another vehicle from the right or left, and in particular you may pass on the right if that vehicle is making a left turn. Be aware that passing on the right places your vehicle on the blind side of the car you are passing.",
+    "explanation": "Passing on the right may be allowed if the vehicle ahead is preparing to turn left or turning left, or in qualifying substantially continuous lines of traffic. The other passing restrictions still apply.",
     "incorrectChoiceExplanations": [
       null,
-      "Relative lane speed is not by itself a licence to undertake, and it is less safe than passing on the left.",
-      "It is permitted in the circumstances described in the handbook, though it carries extra risk.",
-      "No driver can authorise another to pass; the rules do."
+      "A sidewalk is not a passing lane.",
+      "Overtaking on an unmarked one-way street is prohibited.",
+      "Do not complete a pass that endangers other traffic."
     ],
     "difficulty": "hard",
-    "tags": [
-      "passing",
-      "lane use"
-    ],
+    "tags": ["passing", "lane use"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "p. 59"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 60" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 32(2)–(5)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

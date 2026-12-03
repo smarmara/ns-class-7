@@ -22,12 +22,12 @@
     "difficulty": "medium",
     "tags": ["pedestrians", "crosswalks", "passing", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 44" },
-      { "sourceId": "ns-mva", "section": "s.125(2)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-ped-002",
@@ -52,11 +52,12 @@
     "difficulty": "easy",
     "tags": ["pedestrians", "crosswalks", "signals"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 43" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-ped-003",
@@ -81,11 +82,12 @@
     "difficulty": "easy",
     "tags": ["pedestrians", "crosswalks", "turning", "right of way"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 43, 54" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-ped-004",
@@ -110,11 +112,12 @@
     "difficulty": "medium",
     "tags": ["pedestrians", "signals"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 43" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-ped-005",
@@ -139,11 +142,12 @@
     "difficulty": "hard",
     "tags": ["pedestrians", "right of way", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-mva", "section": "s.125(5), s.125(6)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-ped-006",
@@ -168,47 +172,58 @@
     "difficulty": "hard",
     "tags": ["pedestrians", "crosswalks", "divided highway"],
     "sourceRefs": [
-      { "sourceId": "ns-mva", "section": "s.125(1)(b)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 39–43" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-001",
     "type": "rules",
     "topic": "school-zones-and-buses",
     "subtopic": "school zone speed",
-    "question": "You are driving on a street where the posted limit is 50 km/h and you enter a marked school zone while children are present. What is the maximum speed permitted?",
-    "choices": ["30 km/h", "40 km/h", "50 km/h", "25 km/h"],
+    "question": "You are driving on a street where the posted limit is 50 km/h and you enter a school zone signed for 30 km/h while children are present. What is the maximum speed permitted?",
+    "choices": [
+      "30 km/h",
+      "40 km/h",
+      "50 km/h",
+      "25 km/h"
+    ],
     "correctChoice": 0,
-    "explanation": "When children are present in a school zone it is an offence to drive in excess of 30 km/h where the approaching speed limit is 50 km/h, or 50 km/h where the approaching speed limit is higher than 50 km/h — whatever the time of day.",
+    "explanation": "In this scenario the posted school-area limit is 30 km/h. Obey the posted school-area limit when children are present, regardless of the time or day.",
     "incorrectChoiceExplanations": [
       null,
-      "40 km/h is not one of the school-area limits set by the Motor Vehicle Act.",
+      "The sign in this scenario sets the school-area limit at 30 km/h.",
       "50 km/h is the school-area limit only where the approaching limit was higher than 50 km/h.",
       "25 km/h is not a Nova Scotia school-area limit."
     ],
     "difficulty": "easy",
     "tags": ["school zone", "speed limits"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-landing", "note": "Amendment: school zone speeds" },
-      { "sourceId": "ns-mva", "section": "s.103(2)(a)(i)" },
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 51" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 51" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 66" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-002",
     "type": "rules",
     "topic": "school-zones-and-buses",
     "subtopic": "school zone speed",
-    "question": "A school zone begins on a road where the approaching speed limit is 70 km/h. Children are present. What is the maximum speed in the school zone?",
-    "choices": ["50 km/h", "30 km/h", "70 km/h", "60 km/h"],
+    "question": "A school zone signed for 50 km/h begins on a road where the approaching speed limit is 70 km/h. Children are present. What is the maximum speed in the school zone?",
+    "choices": [
+      "50 km/h",
+      "30 km/h",
+      "70 km/h",
+      "60 km/h"
+    ],
     "correctChoice": 0,
-    "explanation": "Where the speed limit in effect immediately before the start of the school area is greater than 50 km/h, the school-area limit is 50 km/h. The 30 km/h limit applies only where the approaching limit was 50 km/h.",
+    "explanation": "In this scenario the posted school-area limit is 50 km/h. Obey the posted school-area limit when children are present, regardless of the time or day.",
     "incorrectChoiceExplanations": [
       null,
       "30 km/h applies only where the approaching limit was 50 km/h.",
@@ -218,12 +233,13 @@
     "difficulty": "medium",
     "tags": ["school zone", "speed limits"],
     "sourceRefs": [
-      { "sourceId": "ns-mva", "section": "s.103(2)(a)(ii)" },
-      { "sourceId": "ns-handbook-landing", "note": "Amendment: school zone speeds" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 51" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 66" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-003",
@@ -248,41 +264,43 @@
     "difficulty": "hard",
     "tags": ["school zone", "speed limits", "regulations"],
     "sourceRefs": [
-      { "sourceId": "ns-reg-school-areas", "citation": "N.S. Reg. 164/2012", "note": "Definition of a child being present" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 50–51" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-004",
     "type": "rules",
     "topic": "school-zones-and-buses",
     "subtopic": "school bus red lights",
-    "question": "A school bus ahead of you stops and switches on alternately flashing red lights with its mechanical STOP sign extended. What must you do?",
+    "question": "A stopped school bus on your roadway is flashing its red warning lights. What must you do?",
     "choices": [
-      "Stop — from behind or in front, on any road, including a road with a divided boulevard",
-      "Stop only if you are approaching from behind the bus",
-      "Slow to 30 km/h and pass carefully",
-      "Stop unless the road has a median separating the directions"
+      "Stop before passing any part of it and wait until the red lights stop flashing",
+      "Pass slowly if no children are visible",
+      "Stop only when approaching from behind",
+      "Stop briefly and then proceed while the lights are flashing"
     ],
     "correctChoice": 0,
-    "explanation": "Red flashing lights are used when a school bus is stopped to pick up or discharge students. All drivers must halt from behind or in front of the bus. Do not pass a school bus with alternating flashing red lights at any time or place or from either direction, including a divided boulevard.",
+    "explanation": "Stop for the flashing red lights from either direction on the same roadway. The rule does not apply to drivers on the opposite roadway of a highway divided by a physical median.",
     "incorrectChoiceExplanations": [
       null,
-      "Drivers approaching from the front must stop too — children cross in front of the bus.",
-      "There is no reduced-speed alternative; you must stop.",
-      "The handbook makes the point explicitly: the rule applies including a divided boulevard."
+      "You must stop even if no children are visible.",
+      "Drivers in both directions on the same roadway must stop.",
+      "Remain stopped until the red warning lights are off."
     ],
     "difficulty": "easy",
     "tags": ["school bus", "stopping"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 68" },
-      { "sourceId": "ns-mva", "section": "s.103(3)", "note": "Point table item 6 — 6 demerit points" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 91" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-005",
@@ -307,11 +325,12 @@
     "difficulty": "medium",
     "tags": ["school bus"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 68" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-school-006",
@@ -336,11 +355,12 @@
     "difficulty": "easy",
     "tags": ["school bus"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 68" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-001",
@@ -365,11 +385,12 @@
     "difficulty": "easy",
     "tags": ["emergency vehicles", "right of way"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 45" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-002",
@@ -384,22 +405,23 @@
       "40 km/h"
     ],
     "correctChoice": 0,
-    "explanation": "You must not pass a stopped emergency vehicle that is exhibiting a flashing light at more than the posted speed limit or 60 km/h, whichever is less. On a 100 km/h highway that means slowing to 60 km/h.",
+    "explanation": "For a stopped vehicle covered by the regulation with the prescribed lights operating, slow to no more than the lower of the speed limit and 60 km/h. Move away from the stopped vehicle where required and safe.",
     "incorrectChoiceExplanations": [
       null,
       "The slow-down rule overrides the posted limit when it is higher than 60 km/h.",
       "80 km/h is the default provincial limit but is not the slow-down figure.",
-      "40 km/h is not the figure set by the Motor Vehicle Act; 60 km/h is."
+      "On this 100 km/h highway, the lower of the limit and 60 km/h is 60 km/h."
     ],
     "difficulty": "medium",
     "tags": ["emergency vehicles", "speed limits", "move over"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VII", "note": "Slow down and move over amendment" },
-      { "sourceId": "ns-mva", "section": "s.106E(1)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 92" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-003",
@@ -414,7 +436,7 @@
       "Nothing more — slowing down is the whole requirement"
     ],
     "correctChoice": 0,
-    "explanation": "If you are on a road with two or more lanes in your direction, you must also move into another lane farther away from the stopped vehicle if you can do so safely. A tow truck stopped at the scene of a fire or collision, or assisting a vehicle, is covered by this rule.",
+    "explanation": "Slow down as required for the stopped recovery vehicle displaying the prescribed warning lights, and move into a lane farther from it where required and where you can safely do so.",
     "incorrectChoiceExplanations": [
       null,
       "The rule requires slowing and moving over, not stopping — stopping in a live lane creates a new hazard.",
@@ -424,12 +446,13 @@
     "difficulty": "medium",
     "tags": ["emergency vehicles", "move over", "lane use"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VII" },
-      { "sourceId": "ns-mva", "section": "s.106F(1)", "note": "s.106D(1)(bb) includes tow trucks at the scene of a fire or accident" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 92" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-004",
@@ -454,12 +477,12 @@
     "difficulty": "hard",
     "tags": ["emergency vehicles", "move over", "divided highway"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VII" },
-      { "sourceId": "ns-mva", "section": "s.106F(2)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-005",
@@ -484,11 +507,12 @@
     "difficulty": "medium",
     "tags": ["emergency vehicles", "following distance"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 45" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-emerg-006",
@@ -513,11 +537,12 @@
     "difficulty": "easy",
     "tags": ["emergency vehicles"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 45" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 43–45" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-transit-001",
@@ -542,13 +567,12 @@
     "difficulty": "medium",
     "tags": ["transit bus", "right of way", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VIII" },
-      { "sourceId": "ns-mva", "section": "s.124A(2)" },
-      { "sourceId": "ns-reg-yield-transit-buses", "citation": "N.S. Reg. 163/2011", "note": "Halifax Regional Municipality is a prescribed transit operator" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-transit-002",
@@ -573,12 +597,12 @@
     "difficulty": "medium",
     "tags": ["transit bus", "speed limits"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VIII" },
-      { "sourceId": "ns-mva", "section": "s.124A(2)" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-transit-003",
@@ -593,7 +617,7 @@
       "Only during school hours"
     ],
     "correctChoice": 0,
-    "explanation": "The yield-to-transit-bus rule does not apply to school buses. School buses are governed by their own rules — you must stop for alternately flashing red lights and an extended STOP sign, from either direction.",
+    "explanation": "The duty to yield to a transit bus pulling away from a stop does not apply to school buses. When a school bus is stopped with red lights flashing, drivers on the same roadway must stop, but drivers on the opposite roadway of a divided highway do not have to.",
     "incorrectChoiceExplanations": [
       null,
       "The rule is limited to prescribed classes of transit bus.",
@@ -603,11 +627,13 @@
     "difficulty": "medium",
     "tags": ["transit bus", "school bus"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-intro-amendments", "page": "p. VIII", "note": "This rule does not apply to school buses" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 69" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 91, 95" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-001",
@@ -632,18 +658,19 @@
     "difficulty": "easy",
     "tags": ["motorcycles", "lane use"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 69" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 70–73" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-002",
     "type": "rules",
     "topic": "sharing-the-road",
     "subtopic": "cyclists",
-    "question": "Under the Motor Vehicle Act, what is a cyclist's status on the road?",
+    "question": "What rights and responsibilities do cyclists generally have when using the road?",
     "choices": [
       "Cyclists have the same rights and responsibilities as motorists",
       "Cyclists must always ride on the sidewalk where one exists",
@@ -651,7 +678,7 @@
       "Cyclists are not bound by traffic signs or signals"
     ],
     "correctChoice": 0,
-    "explanation": "According to the Nova Scotia Motor Vehicle Act, cyclists have the same rights and responsibilities as motorists. Riders of bicycles must obey the same traffic rules and regulations that apply to all road users, and motorists must respect a cyclist's right to share the road.",
+    "explanation": "Cyclists generally have road rights and duties like other drivers, and there are additional rules specific to cycling. Drivers must respect cyclists’ right to use the road.",
     "incorrectChoiceExplanations": [
       null,
       "Bicycles are treated as road vehicles, not sidewalk traffic.",
@@ -661,11 +688,12 @@
     "difficulty": "easy",
     "tags": ["bicycles", "sharing the road"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 69-70" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 71–76" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-003",
@@ -680,7 +708,7 @@
       "Sound your horn so the cyclist stops and lets you turn"
     ],
     "correctChoice": 0,
-    "explanation": "This is the 'right hook' collision. Motorists misjudge how fast bicycles travel, pass, and then turn directly across the cyclist's path. Scan the side of the road for cyclists, and if it is not safe to pass before turning, slow down and move behind the cyclist before making the turn. Do not pass and cut.",
+    "explanation": "Avoid a right-hook collision: slow down and fall in behind when it is not safe to pass. If you have overtaken a cyclist approaching from behind who is close enough to pose an immediate hazard, yield before turning and proceed cautiously.",
     "incorrectChoiceExplanations": [
       null,
       "This is exactly the manoeuvre that causes right-hook collisions. Experienced cyclists travel at 25-35 km/h on the flat.",
@@ -690,11 +718,13 @@
     "difficulty": "medium",
     "tags": ["bicycles", "turning", "sharing the road"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 71" }
+      { "sourceId": "ns-handbook-tsa", "page": "p. 72" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 33(2)–(3)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-004",
@@ -709,7 +739,7 @@
       "Rely on your side mirror alone"
     ],
     "correctChoice": 0,
-    "explanation": "'Getting doored' is one of the common car-bike collisions. When exiting your car, look behind you for approaching cyclists, and do not open your door unless it is safe to do so. Check for traffic before opening your door.",
+    "explanation": "Before opening a door on either side, make sure the vehicle is stopped and check for any traffic you could obstruct or endanger, including people approaching from ahead or behind. Do not leave a traffic-side door open longer than necessary.",
     "incorrectChoiceExplanations": [
       null,
       "Speed of opening is exactly the problem — a fast-opening door gives a cyclist no time to react.",
@@ -719,11 +749,13 @@
     "difficulty": "easy",
     "tags": ["bicycles", "parking", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 62, 71" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 63, 72" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 109" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-005",
@@ -750,9 +782,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 67-68" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-share-006",
@@ -777,11 +810,12 @@
     "difficulty": "medium",
     "tags": ["commercial vehicles", "blind spots"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch5", "chapter": "Chapter 5", "page": "p. 138" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 70–73" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-007",
@@ -808,9 +842,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch4", "chapter": "Chapter 4", "page": "p. 129" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-share-008",
@@ -835,39 +870,42 @@
     "difficulty": "medium",
     "tags": ["bicycles", "turning", "intersections", "sharing the road"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 71" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 70–73" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-share-009",
     "type": "rules",
     "topic": "sharing-the-road",
     "subtopic": "passing distance",
-    "question": "You are passing a cyclist travelling in the same direction on a two-lane road. What does the Motor Vehicle Act require?",
+    "question": "When overtaking a cyclist who is not in a physically separated bike lane, what clearance must you leave?",
     "choices": [
-      "Leave at least one metre of open space between your vehicle and the cyclist; you may cross the centre line if it is safe to do so",
-      "Leave at least half a metre of space and stay in your lane",
-      "Pass as quickly as possible to minimize the time beside the cyclist",
-      "Only pass when the cyclist signals it is safe"
+      "At least one metre",
+      "Half a metre if you slow down",
+      "One metre only if the cyclist is in your lane",
+      "No minimum clearance if the cyclist is on the shoulder"
     ],
     "correctChoice": 0,
-    "explanation": "The Motor Vehicle Act requires a driver passing a cyclist travelling in the same direction to leave at least one metre of open space between the vehicle and the cyclist. If there is not enough room in your lane, you may cross the centre line to pass the bicycle, but only if you can do so safely.",
+    "explanation": "Keep at least one metre even when the cyclist is on the shoulder or in an unprotected bike lane. Cross the centre line only when the applicable overtaking conditions are met.",
     "incorrectChoiceExplanations": [
       null,
-      "Half a metre is not enough; the law requires at least one metre.",
-      "Speed does not replace the distance requirement; you must leave at least one metre regardless of how quickly you pass.",
-      "The driver has the duty to pass safely; the cyclist does not need to signal permission."
+      "Lower speed does not remove the clearance requirement.",
+      "It also applies on shoulders and in unprotected bike lanes.",
+      "A shoulder does not remove the one-metre requirement."
     ],
     "difficulty": "medium",
     "tags": ["bicycles", "passing", "sharing the road"],
     "sourceRefs": [
-      { "sourceId": "ns-mva", "section": "s.171B(1), s.171B(2)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 71–72" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 32–33" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

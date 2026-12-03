@@ -23,11 +23,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "stop", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-002",
@@ -35,7 +36,12 @@
     "topic": "signs-shapes",
     "subtopic": "shape recognition",
     "question": "Which shape normally identifies a yield sign?",
-    "choiceSignIds": ["shape-yield", "shape-stop", "shape-warning-sign", "shape-school-zone"],
+    "choiceSignIds": [
+      "shape-yield",
+      "shape-stop",
+      "shape-warning-sign",
+      "shape-school-zone"
+    ],
     "choices": [
       "An inverted triangular silhouette.",
       "An eight-sided silhouette.",
@@ -53,11 +59,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "yield", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-003",
@@ -83,11 +90,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "warning", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-004",
@@ -113,11 +121,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "guide", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-005",
@@ -143,11 +152,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "school zone", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-006",
@@ -173,11 +183,12 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "regulatory", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-18",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-shape-007",
@@ -203,10 +214,11 @@
     "difficulty": "easy",
     "tags": ["sign shapes", "yield", "recognition"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 80" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 84–89, 108" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

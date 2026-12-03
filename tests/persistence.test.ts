@@ -86,6 +86,14 @@ describe('mock session persistence', () => {
     expect(loadMockSession()).toBeNull();
   });
 
+  it('does not restore an exam from an earlier question bank', () => {
+    const session = createMockSession(examConfig, activeQuestions, 4);
+    lsWrite('ns-class7:mock-session:v1', JSON.stringify(session));
+    expect(loadMockSession()).toBeNull();
+    lsWrite('ns-class7:mock-session:v1', JSON.stringify({ contentVersion: 'previous', session }));
+    expect(loadMockSession()).toBeNull();
+  });
+
   it('returns null rather than throwing on a corrupt payload', () => {
     localStorage.setItem('ns-class7:mock-session:v1', '{not json');
     expect(loadMockSession()).toBeNull();

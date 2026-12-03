@@ -276,10 +276,10 @@ test.describe('sources and transparency', () => {
     await page.goto('/#/sources');
 
     await expect(page.getByRole('heading', { name: 'Sources and about' })).toBeVisible();
-    await expect(page.getByText(/Not proclaimed in force/i).first()).toBeVisible();
-    await expect(page.getByText(/NOT PROCLAIMED IN FORCE/).first()).toBeVisible();
+    await expect(page.getByText(/replaced the Motor Vehicle Act on October 19, 2026/i)).toBeVisible();
+    await expect(page.getByText(/Order in Council 2026-342/i)).toBeVisible();
     await expect(
-      page.getByText(/Every question is written against the Motor Vehicle Act/i),
+      page.getByText(/Questions still being checked are not shown/i),
     ).toBeVisible();
 
     const sourceLinks = page.locator('.tile[href]');

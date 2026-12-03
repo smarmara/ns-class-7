@@ -5,9 +5,8 @@ import type { Question } from '@/content/types';
 /**
  * Licensing content invariants.
  *
- * Chapter 1 of the Handbook predates the April 2015 amendment that added the
- * restricted individual stage and extended the learner's licence to two years.
- * These tests exist so the superseded figures cannot come back, and so
+ * The Traffic Safety Act, regulations and current handbook replace the old
+ * licensing references. These tests keep obsolete requirements out and ensure
  * stage-specific restrictions are never taught as if they applied everywhere.
  */
 
@@ -20,12 +19,12 @@ const byId = (id: string) => {
 const gdl = questions.filter((q) => q.topic === 'graduated-licensing');
 const answerOf = (q: Question) => q.choices[q.correctChoice]!;
 
-describe('the 2015 GDL amendment is reflected, not the superseded chapter text', () => {
+describe('current GDL rules are reflected, not the superseded handbook', () => {
   it('teaches a two-year learner licence, never the old one-year figure', () => {
     const q = byId('rules-gdl-004');
     expect(answerOf(q)).toMatch(/2 years|two years/i);
     expect(answerOf(q)).not.toMatch(/1 year|one year/i);
-    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-handbook-intro-amendments')).toBe(true);
+    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-reg-licensing-requirements-tsa')).toBe(true);
   });
 
   it('teaches three GDL stages including the restricted individual stage', () => {
@@ -33,11 +32,11 @@ describe('the 2015 GDL amendment is reflected, not the superseded chapter text',
     expect(answerOf(byId('rules-gdl-013'))).toMatch(/zero alcohol or drugs/i);
   });
 
-  it('cites the amendment wherever an amended rule is taught', () => {
-    for (const id of ['rules-gdl-004', 'rules-gdl-012', 'rules-gdl-013', 'rules-gdl-018']) {
+  it('cites current authority for the learner and restricted stages', () => {
+    for (const id of ['rules-gdl-004', 'rules-gdl-012', 'rules-gdl-013']) {
       expect(
-        byId(id).sourceRefs.some((r) => r.sourceId === 'ns-handbook-intro-amendments'),
-        `${id} teaches amended material and must cite the amendment`,
+        byId(id).sourceRefs.some((r) => r.sourceId === 'ns-handbook-tsa'),
+        `${id} must cite the current handbook`,
       ).toBe(true);
     }
   });
@@ -78,18 +77,18 @@ describe('restrictions stay tied to their licence stage', () => {
 });
 
 describe('supervising driver requirements are current and complete', () => {
-  it('requires two years of experience and exit from the GDL program', () => {
+  it('requires a fully licensed driver authorized to drive the particular vehicle', () => {
     const q = byId('rules-gdl-002');
-    expect(answerOf(q)).toMatch(/two years/i);
-    expect(answerOf(q)).toMatch(/no longer in the GDL/i);
+    expect(answerOf(q)).toMatch(/fully licensed.*authorize that vehicle/i);
+    expect(q.explanation).toMatch(/front passenger seat/i);
+    expect(q.explanation).toMatch(/novice driver cannot supervise/i);
   });
 
-  it('records the licence-class element in the explanation', () => {
-    expect(byId('rules-gdl-002').explanation).toMatch(/Class 1, 2, 3, 4 or 5/);
-  });
-
-  it('cites the Act for the two-year experience definition', () => {
-    expect(byId('rules-gdl-002').sourceRefs.some((r) => r.sourceId === 'ns-mva')).toBe(true);
+  it('cites the current supervising-driver requirements', () => {
+    expect(byId('rules-gdl-002').sourceRefs).toContainEqual({
+      sourceId: 'ns-reg-licence-tsa',
+      section: 's. 8',
+    });
   });
 
   it('uses the current "supervising driver" term rather than "experienced driver"', () => {
@@ -101,18 +100,18 @@ describe('supervising driver requirements are current and complete', () => {
   });
 });
 
-describe('progression rules are sourced to the Act, not only the old Handbook', () => {
-  it('cites the Motor Vehicle Act for the newly licensed stage duration', () => {
+describe('progression rules cite the current licensing requirements', () => {
+  it('cites the current licensing requirements for the newly licensed stage duration', () => {
     const q = byId('rules-gdl-019');
     expect(answerOf(q)).toMatch(/two years/i);
-    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-mva')).toBe(true);
+    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-reg-licensing-requirements-tsa')).toBe(true);
   });
 
   it('requires driver training and the restricted stage to exit the program', () => {
     const q = byId('rules-gdl-020');
     expect(answerOf(q)).toMatch(/driver training/i);
     expect(answerOf(q)).toMatch(/restricted/i);
-    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-mva')).toBe(true);
+    expect(q.sourceRefs.some((r) => r.sourceId === 'ns-reg-licensing-requirements-tsa')).toBe(true);
   });
 });
 
@@ -150,15 +149,12 @@ describe('the Class 7 practice period reflects current RMV guidance', () => {
     }
   });
 
-  it('cites current RMV guidance rather than the superseded Handbook page', () => {
+  it('cites the current regulation and handbook rather than superseded material', () => {
     const ids = waitingPeriod.sourceRefs.map((r) => r.sourceId);
-    expect(ids).toContain('ns-rmv-gdl-system');
-    expect(ids).toContain('ns-rmv-who-takes-exam');
-    // Handbook ch.1 states the old figures, so it must not back this question.
-    expect(ids).not.toContain('ns-handbook-ch1');
-    for (const ref of waitingPeriod.sourceRefs) {
-      const source = sourceManifest.sources.find((s) => s.id === ref.sourceId);
-      expect(source?.precedence, `${ref.sourceId} should be current RMV guidance`).toBe(3);
+    expect(ids).toContain('ns-reg-licensing-requirements-tsa');
+    expect(ids).toContain('ns-handbook-tsa');
+    for (const id of ids) {
+      expect(sourceManifest.sources.find((s) => s.id === id)?.status).toBe('current');
     }
   });
 
@@ -171,17 +167,14 @@ describe('the Class 7 practice period reflects current RMV guidance', () => {
 describe('demerit consequences stay stage-specific and current', () => {
   const learnerPoints = byId('rules-gdl-006');
 
-  it('gives the learner four-point consequence as an interview, not a suspension', () => {
-    // The current Registry point table puts 4 points in the Interview column
-    // for a learner and leaves the suspension cell empty; the old Handbook
-    // prose claimed a six-month suspension at four.
+  it('gives the learner four-point consequence as a six-month suspension', () => {
     expect(learnerPoints.question).toMatch(/class 7|learner/i);
-    expect(answerOf(learnerPoints)).toMatch(/interview/i);
-    expect(answerOf(learnerPoints)).not.toMatch(/suspend/i);
-  });
-
-  it('cites the current point system', () => {
-    expect(learnerPoints.sourceRefs.map((r) => r.sourceId)).toContain('ns-rmv-point-system');
+    expect(answerOf(learnerPoints)).toMatch(/six-month driving suspension/i);
+    expect(answerOf(learnerPoints)).not.toMatch(/interview/i);
+    expect(learnerPoints.sourceRefs).toContainEqual({
+      sourceId: 'ns-reg-licence-tsa',
+      section: 'ss. 20–21',
+    });
   });
 
   it('does not collapse every speeding offence into one point value', () => {

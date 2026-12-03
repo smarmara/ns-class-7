@@ -22,12 +22,12 @@
     "difficulty": "medium",
     "tags": ["parking", "crosswalks"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" },
-      { "sourceId": "ns-mva", "section": "s.143(1)(b)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-002",
@@ -55,9 +55,10 @@
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" },
       { "sourceId": "ns-mva", "section": "s.143(1)(d)" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-park-003",
@@ -82,12 +83,12 @@
     "difficulty": "medium",
     "tags": ["parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" },
-      { "sourceId": "ns-mva", "section": "s.143(1)(f), (g)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-004",
@@ -112,41 +113,43 @@
     "difficulty": "hard",
     "tags": ["parking", "railway"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" },
-      { "sourceId": "ns-mva", "section": "s.143(1)(m)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-005",
     "type": "rules",
     "topic": "parking-and-stopping",
     "subtopic": "curbside wheels",
-    "question": "When you park beside a curb, how close must your curbside wheels be to it?",
+    "question": "How close must the curbside wheels normally be when you parallel park beside a curb?",
     "choices": [
-      "Within 15 centimetres",
       "Within 30 centimetres",
+      "Within 15 centimetres",
       "Within 50 centimetres",
-      "There is no set distance"
+      "Within 1 metre"
     ],
     "correctChoice": 0,
-    "explanation": "Curbside wheels must be within 15 centimetres of the curb or edge of the road. Parking further out leaves your vehicle protruding into the travelled portion of the road.",
+    "explanation": "For an ordinary motor vehicle parked parallel, its curbside wheels must be within 30 centimetres of the curb or road edge, unless signage or markings indicate otherwise.",
     "incorrectChoiceExplanations": [
       null,
-      "30 centimetres is twice the permitted distance.",
-      "Half a metre would leave your vehicle well into the traffic lane.",
-      "The handbook sets a specific distance of 15 centimetres."
+      "You may park that close, but 15 cm is no longer the maximum.",
+      "That exceeds the 30 cm maximum.",
+      "That leaves the vehicle too far out from the curb."
     ],
     "difficulty": "medium",
     "tags": ["parking", "parallel parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 61-62" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–63" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "s. 145(1)" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-006",
@@ -171,11 +174,12 @@
     "difficulty": "medium",
     "tags": ["parking", "hills", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 64" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-007",
@@ -200,40 +204,42 @@
     "difficulty": "hard",
     "tags": ["parking", "hills"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 64" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-008",
     "type": "rules",
     "topic": "parking-and-stopping",
     "subtopic": "maximum time",
-    "question": "For how long may a vehicle be parked on a street or highway?",
+    "question": "A vehicle is left on someone else’s property without the owner’s consent. After how long is it deemed abandoned under the Traffic Safety Act?",
     "choices": [
-      "No longer than 24 hours",
-      "No longer than 48 hours",
-      "No longer than 12 hours",
-      "Indefinitely, if the vehicle is registered and insured"
+      "More than 24 hours",
+      "More than 2 hours",
+      "More than 48 hours",
+      "More than 7 days"
     ],
     "correctChoice": 0,
-    "explanation": "You may not park a vehicle on a street or highway for a period longer than 24 hours. Whenever your vehicle is left standing unattended, apply the parking brake and turn off the engine.",
+    "explanation": "The Act treats a vehicle left without consent in these circumstances as abandoned after more than 24 hours. This does not give permission to park there, or override signs, bylaws or other parking restrictions.",
     "incorrectChoiceExplanations": [
       null,
-      "48 hours is double the permitted period.",
-      "The handbook's limit is 24 hours, not 12.",
-      "Registration and insurance do not create a right to leave a vehicle on the road indefinitely."
+      "Two hours is not the abandonment threshold.",
+      "The vehicle can be deemed abandoned before 48 hours.",
+      "The threshold is more than 24 hours, not seven days."
     ],
     "difficulty": "medium",
     "tags": ["parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" }
+      { "sourceId": "ns-tsa-act-2025", "section": "ss. 174–176" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-009",
@@ -258,11 +264,12 @@
     "difficulty": "easy",
     "tags": ["parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-010",
@@ -287,12 +294,12 @@
     "difficulty": "easy",
     "tags": ["parking", "accessibility"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 61" },
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 83" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-park-011",
@@ -317,11 +324,12 @@
     "difficulty": "hard",
     "tags": ["parking", "angle parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 63" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 61–65" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-round-001",
@@ -346,12 +354,12 @@
     "difficulty": "easy",
     "tags": ["roundabouts", "right of way", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 64" },
-      { "sourceId": "ns-mva", "section": "s.135(1)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 65, 78–81" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-round-002",
@@ -376,12 +384,12 @@
     "difficulty": "easy",
     "tags": ["roundabouts"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 65" },
-      { "sourceId": "ns-mva", "section": "s.135(2)" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 65, 78–81" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-round-003",
@@ -408,9 +416,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 65" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-round-004",
@@ -437,9 +446,10 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 64" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-hwy-001",
@@ -464,11 +474,12 @@
     "difficulty": "medium",
     "tags": ["highways", "merging", "halifax"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "pp. 66-67" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–68" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-hwy-002",
@@ -493,11 +504,12 @@
     "difficulty": "medium",
     "tags": ["highways", "exiting"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 67" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–68" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-hwy-003",
@@ -524,38 +536,41 @@
     "sourceRefs": [
       { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 67" }
     ],
-    "legalStatus": "current",
+    "legalStatus": "under_review",
     "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "lawVersion": "mva",
+    "reviewReason": "Re-check the answer, choices and explanation against the Traffic Safety Act, current regulations and handbook before serving this historical entry."
   },
   {
     "id": "rules-hwy-004",
     "type": "rules",
     "topic": "highways-and-merging",
     "subtopic": "merge signs",
-    "question": "You see a merge sign where two lanes are about to join into one. Who is responsible for the merge?",
+    "question": "What should you do when a merge warning sign tells you two lanes are about to join?",
     "choices": [
-      "Drivers approaching from both lanes are equally responsible for merging smoothly and safely",
-      "The driver in the lane that continues has priority and need not adjust",
-      "The driver in the ending lane always has priority",
-      "The faster vehicle has priority"
+      "Check traffic, adjust your speed and spacing, and yield as required by the lane change and signs",
+      "Accelerate past anyone next to you",
+      "Ignore other traffic because the sign gives you priority",
+      "Come to a complete stop as soon as you see the sign"
     ],
     "correctChoice": 0,
-    "explanation": "The merge sign indicates an upcoming point where two separate traffic lanes are about to join and merge into one. Drivers approaching from both lanes are equally responsible for seeing that traffic merges smoothly and safely, and you should be ready to yield the right of way when necessary.",
+    "explanation": "Plan the merge early and check for a safe gap. The sign warns of merging traffic; it does not give automatic right of way.",
     "incorrectChoiceExplanations": [
       null,
-      "Both drivers share responsibility at a merge.",
-      "Neither lane has automatic priority at a merge.",
-      "Speed does not create priority."
+      "Acceleration does not by itself create a safe gap.",
+      "A warning sign does not grant priority.",
+      "A merge warning is not a stop sign."
     ],
     "difficulty": "medium",
     "tags": ["highways", "merging", "signs"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 83" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–68, 97–98" },
+      { "sourceId": "ns-reg-using-road-tsa", "section": "ss. 8, 11" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-hwy-005",
@@ -580,11 +595,12 @@
     "difficulty": "medium",
     "tags": ["work zones", "merging"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "p. 96" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–102" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-hwy-006",
@@ -609,11 +625,12 @@
     "difficulty": "medium",
     "tags": ["work zones", "speed"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch3", "chapter": "Chapter 3", "page": "pp. 95-96" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 101–102" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-hwy-007",
@@ -638,11 +655,12 @@
     "difficulty": "easy",
     "tags": ["highways", "fatigue"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 67" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–68" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "rules-back-001",
@@ -667,10 +685,11 @@
     "difficulty": "medium",
     "tags": ["backing", "parking"],
     "sourceRefs": [
-      { "sourceId": "ns-handbook-ch2", "chapter": "Chapter 2", "page": "p. 60" }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 57–60" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

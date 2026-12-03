@@ -5,6 +5,7 @@ import {
   allQuestions,
   contentLastVerified,
   examConfig,
+  getQuestion,
   getSignMeta,
   legalStatus,
   sourceManifest,
@@ -207,6 +208,7 @@ describe('legal status filtering', () => {
     const excluded = allQuestions.filter((q) => q.legalStatus !== 'current');
     for (const q of excluded) {
       expect(activeQuestions.some((a) => a.id === q.id), `${q.id} leaked into the pool`).toBe(false);
+      expect(getQuestion(q.id), `${q.id} leaked into the learner lookup`).toBeUndefined();
     }
   });
 
@@ -219,23 +221,25 @@ describe('legal status filtering', () => {
     }
   });
 
-  it('records the Traffic Safety Act as enacted but NOT in force', () => {
+  it('records the Traffic Safety Act as in force with proclamation evidence', () => {
     const tsa = legalStatus.lawVersions.find((v) => v.id === 'tsa-2025');
     expect(tsa).toBeDefined();
-    expect(tsa!.inForce).toBe(false);
-    expect(tsa!.inForceSince).toBeNull();
+    expect(tsa!.inForce).toBe(true);
+    expect(tsa!.inForceSince).toBe('2026-10-19');
     // The claim must carry its evidence and the source it came from.
-    expect(tsa!.evidence.sourceId).toBe('ns-tsa-proclamations');
-    expect(tsa!.evidence.observation).toMatch(/NOT PROCLAIMED IN FORCE/i);
+    expect(tsa!.evidence.sourceId).toBe('ns-tsa-commencement-2026');
+    expect(tsa!.evidence.observation).toMatch(/2026-342/);
   });
 
-  it('keeps the Motor Vehicle Act as the active law version', () => {
-    expect(legalStatus.activeLawVersion).toBe('mva');
+  it('keeps the repealed Motor Vehicle Act out of the active pool', () => {
+    expect(legalStatus.activeLawVersion).toBe('tsa-2025');
     const mva = legalStatus.lawVersions.find((v) => v.id === 'mva');
-    expect(mva!.inForce).toBe(true);
+    expect(mva!.inForce).toBe(false);
+    expect(activeQuestions.every((q) => q.lawVersion === 'tsa-2025')).toBe(true);
+    expect(sourcesInUse().every((source) => source.status === 'current')).toBe(true);
   });
 
-  it('would drop every question if the active law version were switched off', () => {
+  it('matches the law and status gates in the loader', () => {
     // Guards the filter itself: if the gate stopped working, this passes
     // trivially and the test above would not catch it.
     const gated = allQuestions.filter((q) => {
@@ -246,6 +250,23 @@ describe('legal status filtering', () => {
     });
     expect(gated.length).toBe(activeQuestions.length);
     expect(gated.length).toBeGreaterThan(0);
+  });
+});
+
+describe('Traffic Safety Act corrections', () => {
+  const answer = (id: string) => {
+    const q = getQuestion(id);
+    expect(q, id).toBeDefined();
+    return q!.choices[q!.correctChoice];
+  };
+
+  it('updates priority answers without changing their IDs', () => {
+    expect(answer('rules-park-005')).toBe('Within 30 centimetres');
+    expect(answer('rules-school-004')).toMatch(/remain|wait until the red lights stop/i);
+    expect(getQuestion('rules-school-004')?.explanation).toMatch(/opposite roadway/);
+    expect(answer('rules-safety-003')).toMatch(/4 to 8.*18 kg.*145 cm/);
+    expect(answer('rules-safety-004')).toBe('1.6 millimetres');
+    expect(answer('rules-safety-012')).toBe('Every two years');
   });
 });
 

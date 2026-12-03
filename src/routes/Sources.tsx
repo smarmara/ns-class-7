@@ -179,8 +179,7 @@ export function Sources() {
 
       <Card className="section-gap" title="The Traffic Safety Act transition">
         <p className="small">
-          Nova Scotia has enacted a Traffic Safety Act that will eventually replace the Motor
-          Vehicle Act. Royal Assent is not the same thing as coming into force.
+          Nova Scotia’s Traffic Safety Act replaced the Motor Vehicle Act on October 19, 2026.
         </p>
         <dl className="definition-list">
           <dt>Status as last checked</dt>
@@ -192,9 +191,10 @@ export function Sources() {
           <dd>{tsa?.evidence.observation}</dd>
           <dt>What this app does about it</dt>
           <dd>
-            Every question is written against the Motor Vehicle Act. Nothing is taught as current
-            law until the Proclamations of Nova Scotia Statutes page shows the relevant provisions
-            actually in force and a maintainer has reviewed the change.
+            Practice uses the reviewed question pool for the Traffic Safety Act. Questions still
+            being checked are not shown. This review does not cover every possible exam topic; use
+            the <a href="https://www.novascotia.ca/documents/drivers-handbook">official Driver’s Handbook</a>
+            {' '}as your primary study source.
           </dd>
         </dl>
       </Card>

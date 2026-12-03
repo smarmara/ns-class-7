@@ -72,6 +72,10 @@ function contentVersion(): string {
   for (const file of readdirSync(questionsDir).filter((f) => f.endsWith('.json')).sort()) {
     inputs.push({ name: `data/questions/${file}`, data: readFileSync(new URL(file, questionsDir)) });
   }
+  for (const file of ['class7.json', 'legal-status.json']) {
+    const name = `data/exam-config/${file}`;
+    inputs.push({ name, data: readFileSync(new URL(`./${name}`, import.meta.url)) });
+  }
   // The artwork registry (SVG artwork and the official-crop mapping).
   inputs.push({
     name: 'src/signs/registry.tsx',

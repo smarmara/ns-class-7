@@ -48,7 +48,7 @@ the app works fully without them.
 ## Why this exists
 
 Nova Scotia publishes everything you need to pass the Class 7 test — a Handbook,
-the Motor Vehicle Act, the regulations — but it is spread across PDFs and
+the Traffic Safety Act, the regulations — but it is spread across PDFs and
 legislation pages, and some of it disagrees with itself. The Handbook chapters
 still describe a two-stage graduated licensing programme; the amendment pages
 printed with the same Handbook replaced it with three stages in 2015.
@@ -106,12 +106,11 @@ read a diff, not permission for a crawler to rewrite what learners are taught.
 beat current RMV guidance and Handbook amendments, which beat the older Handbook
 chapter text. The app teaches the amendments.
 
-**Current law only.** Nova Scotia has enacted a Traffic Safety Act that will
-replace the Motor Vehicle Act, but as verified on 2026-08-31 the Legislature's
-Proclamations page still lists it as `NOT PROCLAIMED IN FORCE`. Royal Assent is
-not commencement. Content written against it is marked `future` and is not
-served; the validator fails the build if anything is marked current against a law
-that is not in force.
+**Current law only.** Nova Scotia’s Traffic Safety Act replaced the Motor Vehicle
+Act on October 19, 2026. The app serves only questions reviewed against the new
+Act, regulations or Driver’s Handbook. Historical items that still need review
+are retained in the bank but not served. See [Legal and sources](LEGAL_AND_SOURCES.md)
+for the official links and review policy.
 
 **Content validation.** `pnpm content:validate` fails on a question with no
 source, an unknown source id, a numeric fact with no locatable citation, a
@@ -332,6 +331,6 @@ This is an independent study tool for the Nova Scotia Class 7 learner's licence
 knowledge test. It is **not affiliated with or endorsed by the Government of Nova
 Scotia**, Access Nova Scotia, or the Registry of Motor Vehicles.
 
-It is a study aid, not legal advice. The Motor Vehicle Act and its regulations
+It is a study aid, not legal advice. The Traffic Safety Act and its regulations
 are the law. Always confirm current requirements, fees and test arrangements with
 the Registry of Motor Vehicles.

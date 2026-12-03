@@ -20,30 +20,22 @@ const adverse = questions.filter((q) => q.topic === 'adverse-conditions');
 const correctChoice = (q: Question) => q.choices[q.correctChoice]!;
 
 describe('headlight rules keep law and guidance apart', () => {
-  it('cites the Motor Vehicle Act for every legally-phrased headlight claim', () => {
-    // Verified against data/sources/snapshots/ns-mva.txt s.178 during the
-    // Priority 7 audit: the sunset/sunrise period, the 300 m visibility
-    // trigger, and the 150 m / 60 m dimming distances all come from the Act.
+  it('cites the current regulation for lighting duties', () => {
     for (const id of ['rules-adverse-001', 'rules-adverse-003', 'rules-adverse-021']) {
-      const q = byId(id);
-      expect(
-        q.sourceRefs.some((r) => r.sourceId === 'ns-mva'),
-        `${id} makes a legal claim and must cite the Act`,
-      ).toBe(true);
+      expect(byId(id).sourceRefs.some((r) => r.sourceId === 'ns-reg-using-road-tsa')).toBe(true);
     }
   });
 
-  it('keeps the 300 m lighting trigger distinct from the 150 m dimming distance', () => {
-    expect(correctChoice(byId('rules-adverse-021'))).toContain('300 metres');
+  it('distinguishes reduced visibility from high-beam dimming distances', () => {
+    const visibility = byId('rules-adverse-021');
+    expect(correctChoice(visibility)).toMatch(/reduces visibility/i);
+    expect(visibility.explanation).toMatch(/300 metres ahead; that is guidance/i);
     expect(correctChoice(byId('rules-adverse-003'))).toContain('150 metres');
-    // The dimming question must not be answerable with the lighting trigger.
     expect(correctChoice(byId('rules-adverse-003'))).not.toContain('300');
   });
 
   it('states the lighting requirement as a duty, not a suggestion', () => {
-    const explanation = byId('rules-adverse-021').explanation;
-    expect(explanation).toMatch(/legal requirement|required|must/i);
-    expect(explanation).not.toMatch(/\brecommended\b|\bsuggest/i);
+    expect(byId('rules-adverse-021').explanation).toMatch(/low beams and tail lamps are required/i);
   });
 });
 
@@ -91,13 +83,7 @@ describe('adverse-conditions questions are sourced and current', () => {
   });
 
   it('draws on Chapter 5 or another tracked authority, never nothing', () => {
-    const allowed = new Set([
-      'ns-handbook-ch4',
-      'ns-handbook-ch5',
-      'ns-mva',
-      'ns-handbook-ch2',
-      'ns-reg-studded-tires',
-    ]);
+    const allowed = new Set(['ns-handbook-tsa', 'ns-reg-using-road-tsa']);
     for (const q of adverse) {
       for (const ref of q.sourceRefs) expect(allowed.has(ref.sourceId), `${q.id} -> ${ref.sourceId}`).toBe(true);
     }

@@ -55,7 +55,7 @@ export const activeQuestions: readonly Question[] = Object.freeze(
 );
 
 export const questionsById: ReadonlyMap<string, Question> = new Map(
-  allQuestionsRaw.map((q) => [q.id, q]),
+  activeQuestions.map((q) => [q.id, q]),
 );
 
 export function getQuestion(id: string): Question | undefined {

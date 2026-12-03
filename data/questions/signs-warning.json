@@ -20,21 +20,14 @@
       "The five-sided fluorescent yellow-green sign is the school area sign."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "sign design",
-      "shapes"
-    ],
+    "tags": ["warning", "sign design", "shapes"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-002",
@@ -58,21 +51,14 @@
       "The skid marks under the car indicate loss of traction, not standing water."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "traction",
-      "conditions"
-    ],
+    "tags": ["warning", "traction", "conditions"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-003",
@@ -96,20 +82,14 @@
       "Railway crossings are marked with a crossbuck at the crossing itself."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "signals"
-    ],
+    "tags": ["warning", "signals"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-004",
@@ -133,58 +113,45 @@
       "Traffic signals ahead is a different warning sign showing a signal head."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "stop"
-    ],
+    "tags": ["warning", "stop"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-005",
     "type": "sign",
     "topic": "signs-warning",
     "subtopic": "merge",
-    "question": "You see this sign. What does it mean and who must adjust?",
+    "question": "What does this sign warn you about?",
     "signId": "merge",
     "choices": [
-      "Two lanes are about to join into one, and drivers in both lanes are equally responsible for merging safely",
-      "The lane you are in ends and you must stop",
-      "You have priority over the joining traffic",
-      "Traffic must merge only after the lanes have joined"
+      "Traffic lanes merge ahead",
+      "The highway ahead becomes a one-way street",
+      "All traffic must stop immediately",
+      "A railway crossing is ahead"
     ],
     "correctChoice": 0,
-    "explanation": "The merge sign indicates an upcoming point where two separate traffic lanes are about to join and merge into one. Drivers approaching from both lanes are equally responsible for seeing that traffic merges smoothly and safely. Be ready to yield the right of way when necessary.",
+    "explanation": "Be ready for merging traffic and adjust your speed and spacing. Follow signs and markings and yield as required; a warning sign does not itself give priority.",
     "incorrectChoiceExplanations": [
       null,
-      "A merge does not require you to stop; it requires you to adjust speed and position.",
-      "Neither lane has automatic priority at a merge.",
-      "Merging is done before the lanes physically join, not after."
+      "A merge is not a one-way restriction.",
+      "The sign gives advance warning, not a stop instruction.",
+      "Railway crossings use different signs."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "merging",
-      "highways"
-    ],
+    "tags": ["warning", "merging", "highways"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 83, 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 66–68, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-006",
@@ -208,20 +175,14 @@
       "Two-way traffic is shown by two opposing arrows."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "road width"
-    ],
+    "tags": ["warning", "road width"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-007",
@@ -245,21 +206,14 @@
       "Closures are signed with orange work-zone signs."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "intersections",
-      "rural"
-    ],
+    "tags": ["warning", "intersections", "rural"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-008",
@@ -283,20 +237,14 @@
       "Uneven surfaces are signed in work zones with an orange sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "hills"
-    ],
+    "tags": ["warning", "hills"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-009",
@@ -320,20 +268,14 @@
       "A one-way street is indicated by a black rectangular sign with an arrow."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "divided highway"
-    ],
+    "tags": ["warning", "divided highway"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-010",
@@ -357,20 +299,14 @@
       "Obstructions are marked with hazard markers or a keep-right sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "divided highway"
-    ],
+    "tags": ["warning", "divided highway"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 92"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-011",
@@ -394,26 +330,14 @@
       "It is a driving instruction, not survey data."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "curves",
-      "speed"
-    ],
+    "tags": ["warning", "curves", "speed"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 92"
-      },
-      {
-        "sourceId": "ns-handbook-ch2",
-        "chapter": "Chapter 2",
-        "page": "pp. 51-52"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-012",
@@ -437,20 +361,14 @@
       "Pedestrian crossings use a sign with a walking figure."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "curves"
-    ],
+    "tags": ["warning", "curves"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 92"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-013",
@@ -474,20 +392,14 @@
       "Driveways are not marked with chevrons."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "curves"
-    ],
+    "tags": ["warning", "curves"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-014",
@@ -511,20 +423,14 @@
       "A bridge opening for boats has its own sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "clearance"
-    ],
+    "tags": ["warning", "clearance"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-015",
@@ -548,21 +454,14 @@
       "The shoulder is not a traffic lane."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "merging",
-      "lane use"
-    ],
+    "tags": ["warning", "merging", "lane use"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 92, 98"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-016",
@@ -586,20 +485,14 @@
       "The sign warns of reduced width, not necessarily a single lane."
     ],
     "difficulty": "hard",
-    "tags": [
-      "warning",
-      "bridges"
-    ],
+    "tags": ["warning", "bridges"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 92"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-017",
@@ -623,20 +516,14 @@
       "The sign shows a raised hump, not a dip."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "road surface"
-    ],
+    "tags": ["warning", "road surface"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-018",
@@ -660,20 +547,14 @@
       "The sign is a warning about traffic movement, not a facility."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "trucks"
-    ],
+    "tags": ["warning", "trucks"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 83"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-019",
@@ -697,22 +578,14 @@
       "The hazard exists year round, and is greatest at dawn and dusk."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "animals",
-      "rural",
-      "night driving"
-    ],
+    "tags": ["warning", "animals", "rural", "night driving"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch5",
-        "chapter": "Chapter 5",
-        "page": "p. 146"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-020",
@@ -736,20 +609,14 @@
       "This is the opposite of a one-way indication."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "two-way traffic"
-    ],
+    "tags": ["warning", "two-way traffic"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 94"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-021",
@@ -773,20 +640,14 @@
       "A curve advisory speed is posted beneath a curve warning sign."
     ],
     "difficulty": "medium",
-    "tags": [
-      "warning",
-      "speed limits"
-    ],
+    "tags": ["warning", "speed limits"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 90"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-022",
@@ -815,20 +676,14 @@
       "The joining lines warn of a merge."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "sign recognition"
-    ],
+    "tags": ["warning", "sign recognition"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "pp. 83, 91-93"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-17",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-023",
@@ -852,20 +707,14 @@
       "That duty applies whenever an emergency vehicle approaches with its lights on, not because of this sign."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "emergency vehicles"
-    ],
+    "tags": ["warning", "emergency vehicles"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 91"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   },
   {
     "id": "signs-warn-024",
@@ -889,19 +738,13 @@
       "Bridges do freeze first, but that is a driving condition rather than what this sign shows."
     ],
     "difficulty": "easy",
-    "tags": [
-      "warning",
-      "bridges"
-    ],
+    "tags": ["warning", "bridges"],
     "sourceRefs": [
-      {
-        "sourceId": "ns-handbook-ch3",
-        "chapter": "Chapter 3",
-        "page": "p. 92"
-      }
+      { "sourceId": "ns-handbook-tsa", "page": "pp. 88, 97–98" }
     ],
     "legalStatus": "current",
-    "verifiedAt": "2026-08-19",
-    "lawVersion": "mva"
+    "verifiedAt": "2026-12-03",
+    "lawVersion": "tsa-2025",
+    "effectiveFrom": "2026-10-19"
   }
 ]

@@ -1,5 +1,6 @@
 import { del as idbDel, get as idbGet, set as idbSet } from 'idb-keyval';
 import type { MockSession } from '@/engine/exam/mockTest';
+import { contentVersion } from '@/version';
 
 /**
  * Raw device storage. No account, no server, no network.
@@ -84,16 +85,20 @@ export function clearMockSession(): void {
 /** Synchronous so an in-flight exam survives an abrupt reload. */
 export function saveMockSession(session: MockSession | null): void {
   if (session === null) lsRemove(MOCK_KEY);
-  else lsWrite(MOCK_KEY, JSON.stringify(session));
+  else lsWrite(MOCK_KEY, JSON.stringify({ contentVersion, session }));
 }
 
 export function loadMockSession(): MockSession | null {
   const raw = lsRead(MOCK_KEY);
   if (!raw) return null;
   try {
-    const parsed = JSON.parse(raw) as MockSession;
-    if (!Array.isArray(parsed.sections)) return null;
-    return parsed;
+    // Papers store authored choice indices. Never apply them to revised questions.
+    // Saved progress and completed exam summaries use a separate store.
+    const parsed = JSON.parse(raw) as { contentVersion?: unknown; session?: MockSession } | null;
+    if (parsed?.contentVersion !== contentVersion || !Array.isArray(parsed.session?.sections)) {
+      return null;
+    }
+    return parsed.session;
   } catch {
     return null;
   }
