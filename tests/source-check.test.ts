@@ -1,5 +1,23 @@
 import { describe, expect, it } from 'vitest';
-import { hashText, normaliseHtml } from '../scripts/sources-check';
+import { hashText, normaliseHtml, selectMonitoredSources } from '../scripts/sources-check';
+
+import manifest from '../data/sources/source-manifest.json';
+
+describe('monitor source selection', () => {
+  it('keeps current sources and regulatory watch pages, not retired citations', () => {
+    const selected = selectMonitoredSources(manifest.sources);
+    expect(selected.map(({ id }) => id)).toEqual(expect.arrayContaining([
+      'ns-handbook-tsa', 'ns-tsa-act-2025', 'ns-regs-by-act-index',
+    ]));
+    expect(selected.some(({ status }) => status === 'superseded')).toBe(false);
+  });
+
+  it('still permits explicit checks of archived citations', () => {
+    expect(selectMonitoredSources(manifest.sources, 'ns-mva')).toMatchObject([
+      { id: 'ns-mva', status: 'superseded' },
+    ]);
+  });
+});
 
 describe('HTML normalisation for change detection', () => {
   it('strips markup down to the text a reader would see', () => {

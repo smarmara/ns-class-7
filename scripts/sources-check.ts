@@ -1,7 +1,7 @@
 /**
  * Official source change detector.
  *
- * Fetches every source in the manifest, normalises it to comparable text,
+ * Fetches every non-superseded source in the manifest, normalises it to comparable text,
  * hashes it, and compares against the recorded hash AND against the stored
  * normalized-content snapshot (data/sources/snapshots/<source-id>.txt).
  *
@@ -118,6 +118,7 @@ async function fetchSource(source: ManifestSource): Promise<{
       'Accept-Language': 'en-CA,en;q=0.9',
     },
     redirect: 'follow',
+    signal: AbortSignal.timeout(30_000),
   });
 
   if (!response.ok) {
@@ -202,13 +203,25 @@ function outcomeLabel(outcome: Outcome, state: SnapshotState): string {
   return state.kind === 'baseline-catchup' ? 'unchanged (snapshot recorded)' : 'unchanged';
 }
 
+/** Archived sources are available for targeted checks, not regular monitoring. */
+export function selectMonitoredSources(
+  sources: ManifestSource[],
+  only?: string,
+): ManifestSource[] {
+  return sources.filter((source) =>
+    only ? source.id === only : source.status !== 'superseded',
+  );
+}
+
 /* -------------------------------------------------------------------- main */
 
 async function main() {
   const manifest = await readJson<SourceManifest>(MANIFEST_PATH);
   const questions = (await loadQuestions()) as unknown as Question[];
 
-  const sources = ONLY ? manifest.sources.filter((s) => s.id === ONLY) : manifest.sources;
+  // Keep archived citations and snapshots available for an explicit audit, but
+  // do not treat retired laws or removed handbook chapters as live alerts.
+  const sources = selectMonitoredSources(manifest.sources, ONLY);
   if (sources.length === 0) {
     console.error(ONLY ? `No source with id "${ONLY}".` : 'No sources in the manifest.');
     process.exit(1);

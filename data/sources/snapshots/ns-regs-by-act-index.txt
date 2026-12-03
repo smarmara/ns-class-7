@@ -1,38 +1,20 @@
-Office of the Registrar of Regulations - Nova Scotia Regulations by Act
-Residents
-Visitors
-Businesses
-Government
-News
-Search
-Nova Scotia > Justice > ORR
-> Regulations by Act
 Office of the Registrar of Regulations
-ORR Home
-&#x2BC8 About ORR
-Consolidated Regulations
-&#x2BC8 Regulations by Act
-&#x2BC8 Regulations by Department
-&#x2BC8 Order Regulations
-&#x2BC8 Search Regulations
-Royal Gazette Part I
-&#x2BC8 Issues
-&#x2BC8 Advertising
-&#x2BC8 Search RG1
-Royal Gazette Part II
-&#x2BC8 Issues
-&#x2BC8 Search RG2
-Other Publications
-Related Sites
-Contacts
+Home
+Regulations by Act (current)
+Regulations by Department
+RG Part 2
+RG Part 1
+Other
+Contact
 Regulations Listed by Act
+⯈ Disclaimer
+⯈ Order Regulations
 This page lists Acts in alphabetical order - linked to a list of active regulations under each Act. Only Acts that have regulations made under them are listed.
 The Nova Scotia regulation number ("N.S. Reg.") of the regulations, or of the most recent amendment to the regulations, is listed beneath the regulation title.
 We post notice of new regulations and amendments (including new N.S. Reg. numbers) as soon as possible after filing , but the text of the new or newly consolidated regulations is not available until after the new regulations or amendments are published in the Royal Gazette Part II . Please contact us by e-mail with any questions about specific regulations.
 Please note: we distribute Nova Scotia regulations only , not the Acts. Go to the Legislative Counsel website for the text of Acts (statutes) and bills.
 Skip to Act
 Accessibility Act
-Adoption Information Act
 Adoption Records Act
 Adult Capacity and Decision-making Act
 Adult Learning Act
@@ -210,7 +192,6 @@ Mines Act, An Act to Confer Certain Powers Upon the Lieutenant Governor and to A
 Missing Persons Act
 Mortgage Regulation Act
 Motor Carrier Act
-Motor Vehicle Act
 Municipal Elections Act
 Municipal Government Act
 Municipal Grants Act
@@ -318,9 +299,9 @@ Theatres and Amusements Act
 Time Definition Act
 Tobacco Access Act
 Trade Union Act
+Traffic Safety Act
 Trails Act
 Trust and Loan Companies Act
-Universities Accountability and Sustainability Act
 University Foundations Act
 Venture Corporations Act
 Veterinary Medical Act
@@ -340,10 +321,6 @@ Accessibility Act General Regulations
 N.S. Reg. 197/2019 amended to N.S. Reg. 128/2024
 Built Environment Accessibility Standard Regulations
 N.S. Reg. 48/2025
-Adoption Information Act
-(Opportunities and Social Development)
-Adoption Information Regulations
-N.S. Reg. 1/1997 amended to N.S. Reg. 52/2007
 Adoption Records Act
 (Opportunities and Social Development)
 Adoption Records Regulations
@@ -380,7 +357,6 @@ Lower Truro Marsh Body Land Use Regulations
 N.S. Reg. 219/2005
 Lower Truro Marshland Section Variation Order
 N.S. Reg. 191/2026
-New, effective August 21, 2026. Text is being prepared.
 Martock Marsh Body Land Use Regulations
 N.S. Reg. 18/2016
 Masstown Marsh Body Land Use Regulations
@@ -405,13 +381,12 @@ Wentworth Marsh Body Land Use Regulations
 N.S. Reg. 169/2026
 Agricultural Weed Control Act
 (Agriculture)
-Weed Control Regulations
-N.S. Reg. 57/1968 amended to N.S. Reg. 219/2003
+Agricultural Weed Control Regulations
+N.S. Reg. 211/2026
+Noxious Weeds Regulations
+N.S. Reg. 215/2026
 Agriculture and Marketing Act
 (Agriculture unless otherwise noted)
-Agreements of the Nova Scotia Agricultural College Regulations
-(Advanced Education)
-N.S. Reg. 48/1994
 Beef and Veal Carcass Grading Regulations
 N.S. Reg. 1/1967
 Commodity Group Confirmation of Designations and Levies Order
@@ -451,7 +426,7 @@ N.S. Reg. 205/2018 amended to N.S. Reg. 215/2025
 Agriculture Appeal and Review Board Act
 (Agriculture)
 Agriculture Appeal and Review Board Regulations
-N.S. Reg. 65/2026
+N.S. Reg. 65/2026 amended to N.S. Reg. 203/2026
 Alternative Penalty Act
 (Justice)
 Fine Option Program
@@ -612,14 +587,10 @@ Assessment Act Forms Regulations
 N.S. Reg. 227/2012
 Assessment Appeal Cost Recovery Regulations
 N.S. Reg. 78/2012
-Assessment Appeal Regions Regulations
-N.S. Reg. 49/1998
 Definition Regulations
 N.S. Reg. 57/1994 consolidated to N.S. Reg. 5/2000
 Natural Gas Transmission Pipeline Assessment Regulations
 N.S. Reg. 103/2002
-Quorum for a Regional Assessment Appeal Court Regulations
-N.S. Reg. 290/2011
 Residential and Resource Property Taxation Assessment Regulations
 N.S. Reg. 219/2004 amended to N.S. Reg. 5/2025
 Small-Scale Residential Tourist Accommodation Establishment Regulations
@@ -827,12 +798,14 @@ Body Armour Control Act
 (Justice)
 Body Armour Control Regulations
 N.S. Reg. 19/2019
+Body Armour Temporary Permits Regulations
+N.S. Reg. 212/2026
 Builders' Lien Act
 (Justice)
 Builders' Lien Regulations
 N.S. Reg. 72/2017
 Building Code Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Nova Scotia Building Code Regulations
 N.S. Reg. 198/2024 amended to N.S. Reg. 199/2024 and including N.S. Reg. 133/2025 to N.S. Reg 78/2026
 Effective April 1, 2027, these regulations are amended by N.S. Reg. 200/2024.
@@ -859,8 +832,7 @@ Canada-Nova Scotia Offshore Petroleum Resources Accord Implementation and Offsho
 Canada-Nova Scotia Offshore Area Occupational Health and Safety Regulations
 N.S. Reg. 167/2021
 Canada-Nova Scotia Offshore Area Petroleum Operations Framework Regulations
-N.S. Reg. 28/2025
-Effective September 17, 2026, these regulations are amended by N.S. Reg. 194/2026.
+N.S. Reg. 28/2025 amended to N.S. Reg. 194/2026
 Canada-Nova Scotia Offshore Petroleum Administrative Monetary Penalties Regulations
 N.S. Reg. 34/2016 amended to N.S. Reg. 29/2025
 Canada-Nova Scotia Offshore Petroleum Cost Recovery Regulations
@@ -947,7 +919,7 @@ Community Easements Act
 Community Easements Regulations
 N.S. Reg. 248/2013 amended to N.S. Reg. 210/2023
 Community Economic Development Fund Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Community Economic Development Fund Regulations
 N.S. Reg. 332/2015 amended to N.S. Reg. 17/2023
 Community Interest Companies Act
@@ -1006,7 +978,7 @@ Continuing Care Assistants Registry Act
 Continuing Care Assistants Registry Regulations
 N.S. Reg. 15/2022
 Co-operative Associations Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Co-operative Associations Regulations
 N.S. Reg. 155/1978 amended to N.S. Reg. 87/2015
 Corporation Capital Tax Act
@@ -1267,8 +1239,7 @@ Emergency "911" Act
 Emergency "911" Act Definitions Regulations
 N.S. Reg. 125/2001
 Emergency 911 Cost Recovery Fee Regulations
-N.S. Reg. 8/2001 amended to N.S. Reg. 107/2019
-Effective October 1, 2026, these regulations are amended by N.S. Reg. 107/2026.
+N.S. Reg. 8/2001 amended to N.S. Reg. 107/2026
 Emergency Management Act
 (Emergency Management)
 Civil Emergency Planning Regulations
@@ -1288,11 +1259,7 @@ Employment Support and Income Assistance Act
 Assistance Appeal Regulations
 N.S. Reg. 90/2001 amended to N.S. Reg. 7/2005
 Employment Support and Income Assistance Regulations
-N.S. Reg. 195/2019 amended to N.S. Reg. 248/2024
-Effective August 25, 2026, these regulations are amended by N.S. Reg. 193/2026.
-Click here for a PDF of N.S. Reg. 193/2026 , filed with the Office of the Registrar of Regulations.
-Effective September 3, 2026, these regulations are amended by N.S. Reg. 200/2026.
-Click here for a PDF of N.S. Reg. 200/2026 , filed with the Office of the Registrar of Regulations.
+N.S. Reg. 195/2019 amended to N.S. Reg. 200/2026
 Endangered Species Act
 (Natural Resources)
 Categorized List of Species at Risk
@@ -1631,8 +1598,8 @@ Freedom of Information and Protection of Privacy Act
 (Justice)
 Freedom of Information and Protection of Privacy Regulations
 N.S. Reg. 105/1994 amended to N.S. Reg. 185/2015
-Regulations Amending the Schedule to the Act Listing Public Bodies
-N.S. Reg. 205/2009
+Effective April 1, 2027, these regulations are replaced by N.S. Reg. 254/2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 254/2026 , filed with the Office of the Registrar of Regulations.
 French-language Services Act
 (Acadian Affairs and Francophonie)
 French-language Services Regulations
@@ -1680,8 +1647,6 @@ Calculation of Income Regulations
 N.S. Reg. 172/2008
 Halifax-Dartmouth Bridges Act
 (Public Works)
-Halifax-Dartmouth Bridge Commission Bylaw No. 2007-1
-N.S. Reg. 302/2009
 Halifax-Dartmouth Bridges Regulations
 N.S. Reg. 116/2026
 Halifax Regional Municipality Charter
@@ -1692,6 +1657,8 @@ Definition of Eligible Industrial Property Regulations
 N.S. Reg. 11/2015
 Development Approval Cost Freeze Expiration Date Regulations
 N.S. Reg. 173/2025
+Effective November 5, 2026, these regulations are amended by N.S. Reg. 264/2026.
+Click here for a PDF of N.S. Reg. 264/2026 , filed with the Office of the Registrar of Regulations.
 Engagement Programs Content Regulations
 N.S. Reg. 137/2019
 Fall River Childcare Facility Area Order
@@ -1705,7 +1672,7 @@ Interim Planning Area Orders
 Nova Centre Subgrade Portion
 N.S. Reg. 310/2013
 Minimum Planning Requirements Regulations
-N.S. Reg. 138/2019 amended to N.S. Reg. 196/2025
+N.S. Reg. 138/2019 amended to N.S. Reg. 256/2026
 Order Criteria and Factors Regulations
 N.S. Reg. 172/2026
 Planning Appeals Non-Substantive Matters Regulations
@@ -1804,17 +1771,19 @@ N.S. Reg. 43/2013 amended to N.S. Reg. 54/2026
 Outside Member Transition Regulations
 N.S. Reg. 134/2014
 Housing in the Halifax Regional Municipality Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Municipal Planning Strategy and Land Use By-law Amendment Orders
 Bedford West 1 and 12 Special Planning Area Municipal Planning Strategy and Land Use By-law Amendment Order
 N.S. Reg. 126/2023
 N.S. Reg. 204/2023
 N.S. Reg. 111/2024
-Click here for a scanned PDF of N.S. Reg. 204/2023 , filed with the Office of the Registrar of Regulations.
+Click here for a PDF of N.S. Reg. 204/2023 , filed with the Office of the Registrar of Regulations.
 Bedford West 10 Special Planning Area Municipal Planning Strategy and Land Use By-law Amendment Order
 N.S. Reg. 203/2023
 Indigo Shores Special Planning Area Municipal Planning Strategy and Land Use By-law Amendment Order
 N.S. Reg. 99/2022
+Opportunity Site B Fall River Road Special Planning Area Municipal Planning Strategy and Land Use By-law Amendment Order
+N.S. Reg. 247/2026
 Port Wallace Special Planning Area Municipal Planning Strategy and Land Use By-law Amendment Order
 N.S. Reg. 115/2022
 N.S. Reg. 22/2023
@@ -1859,7 +1828,7 @@ N.S. Reg. 238/2022
 Westphal Urban Reserve Lands Special Planning Area Order
 N.S. Reg. 156/2024
 Housing Supply and Services Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Fees Regulations
 N.S. Reg. 61/2023
 Mortgage Insurance Regulations
@@ -1890,14 +1859,16 @@ Digital Animation Tax Credit Regulations
 N.S. Reg. 269/2015 amended to 41/2025
 Digital Media Tax Credit Regulations
 N.S. Reg. 441/2007 amended to N.S. Reg. 40/2025
+Fertility and Surrogacy Tax Credit Regulations
+N.S. Reg. 260/2026
+New, effective January 1, 2027. Text is being prepared.
+Click here for a PDF of N.S. Reg. 260/2026 , filed with the Office of the Registrar of Regulations.
 Film Industry Tax Credit Regulations
 N.S. Reg. 15/1996 amended to N.S. Reg. 249/2011
 Financial Institutions Capital Tax Regulations
 N.S. Reg. 135/2021
 Food Bank Tax Credit for Farmers Regulations
 N.S. Reg. 255/2016
-Home Ownership Savings Plan Tax Credit Regulations
-N.S. Reg. 117/1990 amended to N.S. Reg. 186/1994
 Innovation Equity Tax Credit Regulations
 N.S. Reg. 253/2022
 ISO9000 Income Tax Credit Regulations
@@ -1922,8 +1893,6 @@ Personal Income Tax Indexation Regulations
 N.S. Reg. 184/2024
 Prospectus Tax Credit Regulations
 N.S. Reg. 14/1996
-Sport and Recreation Activity Designation Regulations
-N.S. Reg. 168/2005
 Tax Refund for Seniors Receiving the Guaranteed Income Supplement Regulations
 N.S. Reg. 263/2011
 Tax Refund for Skilled Trades and Occupations Regulations
@@ -1933,7 +1902,7 @@ N.S. Reg. 173/2020 amended to N.S. Reg. 197/2023
 Volunteer Fire Fighter Tax Credit Regulations
 N.S. Reg. 63/2008 amended to N.S. Reg. 27/2022
 Industrial Loan Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Industry Designation
 N.S. Reg. 22/1989
 Insurance Act
@@ -1943,7 +1912,9 @@ N.S. Reg. 20/2013
 Automobile Accident Minor Injury Regulations
 N.S. Reg. 94/2010 amended to N.S. Reg. 22/2013
 Automobile Insurance Contract Mandatory Conditions Regulations
-N.S. Reg. 181/2003 amended to N.S. Reg. 177/2026
+N.S. Reg. 181/2003 amended to N.S. Reg. 208/2026
+Effective January 1, 2027, these regulations are amended by N.S. Reg. 209/2026.
+Click here for a PDF of N.S. Reg. 209/2026 , filed with the Office of the Registrar of Regulations.
 Automobile Insurance Fault Determination Regulations
 N.S. Reg. 106/2012 amended to N.S. Reg. 227/2018
 Automobile Insurance Rate Regulations
@@ -2011,7 +1982,7 @@ N.S. Reg. 126/2018
 Intimate Images and Cyber-protection Records Regulations
 N.S. Reg. 101/2018
 Invest Nova Scotia Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Business Development Incentives Regulations
 N.S. Reg. 321/2015
 Involuntary Psychiatric Treatment Act
@@ -2020,9 +1991,6 @@ Involuntary Psychiatric Treatment Regulations
 N.S. Reg. 235/2007 amended to N.S. Reg. 161/2024
 Judicature Act
 (Justice)
-Determination of the manner of publishing of the revised Civil Procedure Rules
-N.S. Reg. 420/2008
-There is no consolidated version of this regulation. Click here to view a scanned PDF copy of this regulation.
 Value of Chattels Exempt from Seizure Regulations
 N.S. Reg. 112/1985
 Juries Act
@@ -2212,13 +2180,11 @@ N.S. Reg. 125/2020
 Compliance Officers Regulations
 N.S. Reg. 123/2020 amended to 145/2024
 Forms Regulations
-N.S. Reg. 132/2020 amended to N.S. Reg. 169/2025
-Effective December 1, 2026, these regulations are amended by N.S. Reg. 201/2026.
+N.S. Reg. 132/2020 amended to N.S. Reg. 201/2026
 General Disclosure Regulations
 N.S. Reg. 124/2020 amended to N.S. Reg. 215/2022
 Mortgage Lender, Brokerage, Broker and Administrator Licensing Regulations
-N.S. Reg. 121/2020 amended to N.S. Reg. 147/2024
-Effective December 1, 2026, these regulations are amended by N.S. Reg. 202/2026.
+N.S. Reg. 121/2020 amended to N.S. Reg. 202/2026
 Mortgage Regulation Act Exemption Regulations
 N.S. Reg. 120/2020 amended to N.S. Reg. 272/2025
 Mortgage Regulation Act General Regulations
@@ -2249,220 +2215,6 @@ Governor in Council Public Passenger Motor Carrier Act Regulations
 N.S. Reg. 284/1992 amended to N.S. Reg. 335/2022
 Motor Carrier Fees Regulations
 N.S. Reg. 153/2002 amended to N.S. Reg. 178/2016
-Motor Vehicle Act
-(Public Works)
-Acadian Flag Number Plates Regulations
-N.S. Reg. 325/2011
-Agricultural Equipment Registration Exemption and Number Plates Regulations
-N.S. Reg. 47/73 and N.S. Reg. 52/1978
-Alcohol Ignition Interlock Program Regulations
-N.S. Reg. 298/2008 amended to N.S. Reg. 185/2020
-Alcohol Rehabilitation Programs Regulations
-N.S. Reg. 99/2001 amended to N.S. Reg. 231/2018
-Blood Drug Concentration Regulations
-N.S. Reg. 230/2018
-Buy Local Number Plates Regulations
-N.S. Reg. 292/2013
-Carriage of Freight by Vehicle Regulations
-N.S. Reg. 24/1995
-Classes of Vehicles to be Inspected at Official Testing Stations Regulations
-N.S. Reg. 206/2009 amended to N.S. Reg. 243/2011
-Classification of Ambulances Regulations
-N.S. Reg. 225/1990
-Classification of Drivers' Licenses Regulations
-N.S. Reg. 174/1982 amended to N.S. Reg. 163/2024
-Commercial Carrier Safety Fitness Rating and Compliance Regulations
-N.S. Reg. 84/2005 amended to N.S. Reg. 332/2022
-Commercial Vehicle Drivers' Hours of Service Regulations
-N.S. Reg. 330/2022
-Commercial Vehicle Maintenance Standards
-N.S. Reg. 296/1990 amended to N.S. Reg. 147/2000
-Commercial Vehicle Permit and Registration Regulations
-N.S. Reg. 111/1987
-Commercial Vehicle Transfer of Registration Regulations
-N.S. Reg. 191/1986
-Commercial Vehicle Trip Inspection Regulations
-N.S. Reg. 26/2018 amended to N.S. Reg. 331/2022
-Conservation Number Plates Regulations
-N.S. Reg. 54/2003
-Dealers' Licenses Regulations
-N.S. Reg. 11/1995
-Designation of Temporary Work Areas Regulations
-N.S. Reg. 285/2008 amended to N.S. Reg. 120/2010
-Display of Handicapped Persons' Vehicle Identification Permits Regulations
-N.S. Reg. 70/1980
-Documents and Services Fees
-N.S. Reg. 126/2015
-Driver Training Schools Regulations
-N.S. Reg. 212/2004 amended to N.S. Reg. 154/2021
-Equipment Approval Regulations
-N.S. Reg. 45/1973 amended to N.S. Reg. 52/1984
-Establishment of Registration Year (CAVR) Regulations
-N.S. Reg. 63/1997
-Exemption from Examination and Licensing Regulations
-N.S. Reg. 145/2010
-Exemption from Registration of Certain Vehicles of the Department of Transportation and Infrastructure Renewal Regulations
-N.S. Reg. 82/1976
-Exemption from Registration of Department of National Defence Vehicles Regulations
-N.S. Reg. 40/1968
-Exemption from Registration of Motor Vehicles Operating on the Islands of Ironbound, Pictou, Big and Little Tancook Regulations
-N.S. Reg. 36/1966
-Exemption from Registration of Vehicles for Autoport Limited Regulations
-N.S. Reg. 70/2021
-Exemption from registration &mdash; see also:
-- Agricultural Equipment Registration Exemption and Number Plates Regulations
-- Volunteer Fire-fighters and Ground Search and Rescue Workers Registration Fee Exemption Regulations
-Expiry Date of Licenses Regulations
-N.S. Reg. 92/1996
-Extension of Certificates, Licenses and Permits Regulations
-N.S. Reg. 93/2008
-Gaelic Symbol Number Plates Regulations
-N.S. Reg. 85/2018
-Handicapped Parking - Reciprocating States:
-- State of Florida: N.S. Reg. 61/1988
-- States of Illinois, Maine, Minnesota, Ohio and Oregon, and Commonwealths of Kentucky and Puerto Rico: N.S. Reg. 212/1989
-Health Authority Parking Lots Pilot Project Regulations
-N.S. Reg. 129/2025
-Helmet Regulations
-N.S. Reg. 99/2003 amended to N.S. Reg. 166/2021
-Highway Racing Definitions Regulations
-N.S. Reg. 284/2008
-Honorary Consul Number Plates Regulations
-N.S. Reg. 117/2020
-Identification and Proof of Registration Regulations
-N.S. Reg. 47/1974 amended to N.S. Reg. 237/2011
-Identification Permits for Vehicles Transporting Mobility Handicapped Persons Regulations
-N.S. Reg. 237/1986 amended to N.S. Reg. 187/2020
-Interim Recognition of Canadian Jurisdiction Vehicle Registration Regulations
-N.S. Reg. 109/2025
-Judgments - Reciprocating States:
-- Ontario: N.S. Reg. 26/1962
-- B.C., Alta., Sask., Man., Que. and N.B.: N.S. Reg. 67/1971
-- Newfoundland: N.S. Reg. 87/1979
-Median Crossing Regulations
-N.S. Reg. 233/2009 amended to N.S. Reg. 46/2021
-Mi'kmaq Number Plates Regulations
-N.S. Reg. 98/2018
-Motor-Driven Cycle and Motorcycle Lighting Equipment Exemptions
-N.S. Reg. 66/74 and N.S. Reg. 88/1979
-Motor-driven Cycles Regulations
-N.S. Reg. 63/1974 amended to N.S. Reg. 187/1986
-Motor Vehicle Appeal Board Procedures Regulations
-N.S. Reg. 181/2012 amended to N.S. Reg. 149/2017
-Multi-Classification Vehicles Regulations
-N.S. Reg. 41/1966
-Nighttime Driving Exemption Regulations
-N.S. Reg. 100/1999 amended to N.S. Reg. 128/2015
-Non-Resident Registration Regulations
-N.S. Reg. 72/1974 amended to N.S. Reg. 129/2015
-Number Plates for Commercial Vehicles Registered under the International Registration Plan Regulations
-N.S. Reg. 194/2004
-Number Plates for Farmers and Fishermen Regulations
-N.S. Reg. 203/2012
-Number Plates for Firefighters Regulations
-N.S. Reg. 49/1991
-Number Plates for Licensed Radio Amateurs Regulations
-N.S. Reg. 21/1959 amended to N.S. Reg. 21/1960
-Number Plates for Semi-trailers Registered with a Permanent Identification Regulations
-N.S. Reg. 40/1993
-Number Plates Regulations
-N.S. Reg. 173/1995 amended to N.S. Reg. 123/2005
-Number plates &mdash; see also:
-- Acadian Flag Number Plates Regulations
-- Conservation Number Plates Regulations
-- Personalized Number Plates Regulations
-- Veterans' Number Plates Regulations
-Owner's Permit and License Fees for Foreign Government Employees and Vehicles Regulations
-N.S. Reg. 208/2006
-Parking Regulations:
-Bedford By-pass and Highway 101
-N.S. Reg. 44/1978
-Pedicab Helmet and Equipment Regulations
-N.S. Reg. 184/2006
-Pedicab Operation Regulations
-N.S. Reg. 183/2006
-Personalized Number Plates Regulations
-N.S. Reg. 124/2005
-Prorated Registration Fees for Inter-jurisdictional Commercial Trucks Regulations
-N.S. Reg. 61/1997 amended to N.S. Reg. 130/2015
-Prorated Vehicle Registration Plan
-N.S. Reg. 184/1981
-Provincially Approved Screening Devices Regulations
-N.S. Reg. 126/1999 amended to N.S. Reg. 233/2018
-Refund of Registration Fees Regulations
-N.S. Reg. 211/1994 amended to N.S. Reg. 131/2015
-Registration Fees for Campers Regulations
-N.S. Reg. 62/1977 amended to N.S. Reg. 132/2015
-Registration Fees for Commercial Motor Vehicles Regulations
-N.S. Reg. 57/1989 amended to N.S. Reg. 133/2015
-Registration Fees for Farmers and Fishermen Regulations
-N.S. Reg. 204/2012 amended to N.S. Reg. 134/2015
-Registration Fees for Passenger Motor Vehicles Regulations
-N.S. Reg. 3/1992 amended to N.S. Reg. 135/2015
-Registration Fees for Public Passenger Vehicles Operated by a Public Utility Regulations
-N.S. Reg. 189/1986
-Registration Fees for Students and New Residents Regulations
-N.S. Reg. 136/1972
-Registration Fees for Trailers Regulations
-N.S. Reg. 38/2002 amended to N.S. Reg. 136/2015
-Registration Fees for Vehicles of Non-Profit, Charitable or Religious Organizations Regulations
-N.S. Reg. 84/2002
-Registration of Antique Vehicles Regulations
-N.S. Reg. 36/1973
-Registration of Armed Forces Vehicles Regulations
-N.S. Reg. 103/1971 amended to N.S. Reg. 24/2005
-Registration of Converted Passenger Vehicles as Commercial Vehicles Regulations
-N.S. Reg. 25/1942
-Registration of Mobility Handicapped Persons' Vehicles Regulations
-N.S. Reg. 238/1986
-Registration of Motorcycles Regulations
-N.S. Reg. 121/2005
-Registration of Passenger Vehicles used for Driver Instruction in High School Regulations
-N.S. Reg. 190/1986
-Restricted Permits and Special Permits Fees Regulations
-N.S. Reg. 35/1972 amended to N.S. Reg. 137/2015
-Restricted Vehicles - Identification and Registration Regulations
-N.S. Reg. 224/1990 amended to N.S. Reg. 122/2002
-Road Lists Regulations
-N.S. Reg. 201/2011
-School Areas Regulations
-N.S. Reg. 164/2012
-Seat Belt and Child Restraint System Regulations
-N.S. Reg. 221/2005 amended to N.S. Reg. 188/2020
-Securing Loads on Vehicles Regulations
-N.S. Reg. 226/2006
-Segway Pilot Project Regulations
-N.S. Reg. 21/2014
-Slow-moving Vehicle Identification Regulations
-N.S. Reg. 41/1977
-Standards of Vehicle Equipment Regulations
-N.S. Reg. 51/1985 amended to N.S. Reg. 165/1997
-Studded Tires Regulations
-N.S. Reg. 45/1979 amended to N.S. Reg. 73/2014
-Temporary Registration Permits Regulations
-N.S. Reg. 417/2007
-Three-Wheeled Vehicles Pilot Project Regulations
-N.S. Reg. 90/2024
-Traffic Signs Regulations
-N.S. Reg. 165/2012 amended to N.S. Reg. 178/2023
-Trailer Couplings and Other Safety Devices Regulations
-N.S. Reg. 86/1973
-Vehicle Inspection Regulations
-N.S. Reg. 214/2006 amended to N.S. Reg. 180/2020
-Vehicle Warning Lights Regulations
-N.S. Reg. 20/2007 amended to N.S. Reg. 233/2011
-Veterans' Number Plates Regulations
-N.S. Reg. 163/2002 amended to N.S. Reg. 194/2024
-Volunteer Fire-fighter and Ground Search and Rescue Workers Registration Fee Exemption Regulations
-N.S. Reg. 130/1999 amended to N.S. Reg. 37/2021
-Weights and Dimensions of Vehicles Regulations
-N.S. Reg. 137/2001 amended to N.S. Reg. 32/2020
-Windshield Stickers Regulations
-N.S. Reg. 6/1977
-Winter Parking Ban Regulations
-N.S. Reg. 257/2025
-Yield to Transit Buses Regulations
-N.S. Reg. 163/2011
 Municipal Elections Act
 (Municipal Affairs)
 Municipal Elections Act Forms
@@ -2489,9 +2241,6 @@ New Glasgow, Town of to Pictou, Municipality of the County of, N.S. Reg. 117/202
 Boundaries - Determination of boundaries between:
 (no text unless otherwise noted)
 Annapolis Royal, Town of and County of Annapolis, N.S. Reg. 81/2019 / TEXT
-Bridgetown, Town of and County of Annapolis, N.S. Reg. 81/2006 / TEXT
-Bridgetown, Town of and County of Annapolis, N.S. Reg. 4/2011 / TEXT
-Bridgetown, Town of and County of Annapolis, N.S. Reg. 81/2012 / TEXT
 Cape Breton County and Victoria County; Cape Breton Regional Municipality and Municipality of County of Victoria, N.S. Reg. 18/2001
 Cumberland County and Town of Amherst, N.S. Reg. 58/2002
 Cumberland County and Town of Springhill, N.S. Reg. 32/2000
@@ -2611,16 +2360,6 @@ Municipal Grants Act
 (Municipal Affairs)
 Municipal Grants General Regulations
 N.S. Reg. 72/2024
-Standard Expenditure per Dwelling Unit (2007-2008) Regulations
-N.S. Reg. 243/2007
-Standard Expenditure per Dwelling Unit (2008-2009) Regulations
-N.S. Reg. 305/2008
-Standard Expenditure per Dwelling Unit (2009-2010) Regulations
-N.S. Reg. 70/2009
-Standard Expenditure per Dwelling Unit (2010-2011) Regulations
-N.S. Reg. 70/2010
-Standard Expenditure per Dwelling Unit (2011-2012) Regulations
-N.S. Reg. 166/2011
 Municipal Hospitals Loan Act
 (Health and Wellness)
 Municipal Hospitals Loan Regulations
@@ -2634,7 +2373,7 @@ N.S. Reg. 144/2017
 Cattle Producers Marketing Regulations
 N.S. Reg. 124/2016
 Chicken Farmers of Nova Scotia Regulations
-N.S. Reg. 109/2020 amended to N.S. Reg. 38/2026
+N.S. Reg. 109/2020 amended to N.S. Reg. 216/2026
 Chicken Marketing Plan
 N.S. Reg. 241/1982 amended to N.S. Reg. 157/2004
 Delegation of General Powers to the Hatching Egg Farmers of Nova Scotia Regulations
@@ -2835,8 +2574,8 @@ N.S. Reg. 286/2009 amended to N.S. Reg. 33/2025
 Petroleum Products Pricing Information Regulations
 N.S. Reg. 144/2005
 Prescribed Petroleum Products Prices
-N.S. Reg. 198/2026
-Effective September 4, 2026, replaces N.S. Reg. 197/2026.
+N.S. Reg. 272/2026
+Effective November 27, 2026, replaces N.S. Reg. 271/2026.
 There is no consolidated version of this regulation. Click here for a PDF of these regulations as filed with the Office of the Registrar of Regulations.
 Petroleum Resources Act
 (Energy)
@@ -3249,8 +2988,6 @@ Parkway Development Standards Regulations
 N.S. Reg. 123/1984
 Spring Weight Restriction Regulations
 N.S. Reg 31/2018 as amended to N.S. Reg. 81/2026
-Spring Weight Restriction Regulations Effective Date Order
-N.S. Reg. 103/2026
 Truck Prohibition Order: Donaldson Bridge
 N.S. Reg. 223/2025
 Public Interest Disclosure of Wrongdoing Act
@@ -3328,6 +3065,8 @@ N.S. Reg. 34/1954
 Electric Utilities - Uniform System of Accounts
 N.S. Reg. 26/1953 amended to N.S. Reg. 46/1959
 (no text)
+Financing Orders and Securitized Bonds Regulations
+N.S. Reg. 250/2026
 Guidelines for completing report forms
 N.S. Reg. 190/1974
 (no text)
@@ -3415,6 +3154,9 @@ Nursing and Midwifery Regulations
 N.S. Reg. 155/2026
 Occupational Therapy Regulations
 N.S. Reg. 43/2025
+Optometry Regulations
+N.S. Reg. 263/2026
+New, effective January 5, 2027. Text is being prepared.
 Paramedicine Regulations
 N.S. Reg. 107/2024
 Pharmacy Regulations
@@ -3467,7 +3209,7 @@ N.S. Reg. 188/2004
 Revenue Act
 (Finance and Treasury Board)
 Revenue Act Regulations
-N.S. Reg. 63/1996 amended to N.S. Reg. 110/2026
+N.S. Reg. 63/1996 amended to N.S. Reg. 213/2026
 Sales Tax Act Regulations
 (listed under the Sales Tax Act )
 Road Trails Act
@@ -3808,7 +3550,9 @@ N.S. Reg. 118/2006 amended to N.S. Reg. 77/2010
 Regulations Prescribing Forms
 N.S. Reg. 230/1990
 Summary Offence Tickets Regulations
-N.S. Reg. 281/2011 amended to N.S. Reg. 178/2026
+N.S. Reg. 281/2011 amended to N.S. Reg. 252/2026
+Effective December 1, 2026, these regulations are amended by N.S. Reg. 273/2026.
+Click here for a PDF of N.S. Reg. 273/2026 , filed with the Office of the Registrar of Regulations.
 Surplus Crown Property Disposal Act
 (Public Works)
 Surplus Crown Property Disposal Regulations
@@ -3830,8 +3574,7 @@ Teachers' Pension Act
 Nova Scotia Teachers' Early Retirement Program (1994-98) Regulations
 N.S. Reg. 115/1994 amended to N.S. Reg. 60/2002
 Teachers' Pension Plan Regulations
-N.S. Reg. 88/1999 amended to N.S. Reg. 142/2025
-Effective August 1, 2026, these regulations are amended by N.S. Reg. 189/2026.
+N.S. Reg. 88/1999 amended to N.S. Reg. 189/2026
 Teachers' Professional Agreement and Classroom Improvements (2017) Act
 (Education and Early Childhood Development)
 Teachers' Service Payouts Regulations
@@ -3875,6 +3618,114 @@ Sectors in the Construction Industry Regulations
 N.S. Reg. 160/1990
 Trade Union Act General Regulations
 N.S. Reg. 62/2019
+Traffic Safety Act
+(Public Works)
+Accessible-parking Permits Regulations
+N.S. Reg. 232/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 232/2026 , filed with the Office of the Registrar of Regulations.
+Alcohol Ignition Interlock Program Regulations
+N.S. Reg. 233/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 233/2026 , filed with the Office of the Registrar of Regulations.
+Carriage of Freight by Commercial Vehicle Regulations
+N.S. Reg. 228/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 228/2026 , filed with the Office of the Registrar of Regulations.
+Collision Reporting Regulations
+N.S. Reg. 234/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 234/2026 , filed with the Office of the Registrar of Regulations.
+Commercial Carrier Safety Fitness Rating and Compliance Regulations
+N.S. Reg. 229/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 229/2026 , filed with the Office of the Registrar of Regulations.
+Commercial Vehicles, Commercial Drivers and Carriers Regulations
+N.S. Reg. 235/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 235/2026 , filed with the Office of the Registrar of Regulations.
+Driver Licensing Requirements Regulations
+N.S. Reg. 236/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 236/2026 , filed with the Office of the Registrar of Regulations.
+Driver s Licence Regulations
+N.S. Reg. 226/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 226/2026 , filed with the Office of the Registrar of Regulations.
+Identification Card Regulations
+N.S. Reg. 237/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 237/2026 , filed with the Office of the Registrar of Regulations.
+Impoundment Regulations
+N.S. Reg. 222/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 222/2026 , filed with the Office of the Registrar of Regulations.
+Licensing of Regulated Vehicle Activities Regulations
+N.S. Reg. 238/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 238/2026 , filed with the Office of the Registrar of Regulations.
+Motor Vehicle Insurance Regulations
+N.S. Reg. 239/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 239/2026 , filed with the Office of the Registrar of Regulations.
+Offences, Penalties and Mandatory Suspension Periods Regulations
+N.S. Reg. 223/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 223/2026 , filed with the Office of the Registrar of Regulations.
+Powers and Duties of Peace Officers Regulations
+N.S. Reg. 224/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 224/2026 , filed with the Office of the Registrar of Regulations.
+Powers and Duties of Traffic Authorities Regulations
+N.S. Reg. 225/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 225/2026 , filed with the Office of the Registrar of Regulations.
+Reviews, Appeals and Show Cause Hearings Regulations
+N.S. Reg. 240/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 240/2026 , filed with the Office of the Registrar of Regulations.
+Road Lists Regulations
+N.S. Reg. 201/2011
+Securing Loads on Vehicles Regulations
+N.S. Reg. 227/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 227/2026 , filed with the Office of the Registrar of Regulations.
+Traffic Control Devices Regulations
+N.S. Reg. 241/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 241/2026 , filed with the Office of the Registrar of Regulations.
+Traffic Safety Act Documents, Records and Information Sharing Regulations
+N.S. Reg. 242/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 242/2026 , filed with the Office of the Registrar of Regulations.
+Traffic Safety Act Fees Regulations
+N.S. Reg. 243/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 243/2026 , filed with the Office of the Registrar of Regulations.
+Traffic Safety Act Interpretation Regulations
+N.S. Reg. 221/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 221/2026 , filed with the Office of the Registrar of Regulations.
+Traffic Safety Act Transition Regulations
+N.S. Reg. 231/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 231/2026 , filed with the Office of the Registrar of Regulations.
+Using the Road Regulations
+N.S. Reg. 230/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 230/2026 , filed with the Office of the Registrar of Regulations.
+Vehicle Documents Regulations
+N.S. Reg. 244/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 244/2026 , filed with the Office of the Registrar of Regulations.
+Vehicle Equipment, Safety and Inspection Regulations
+N.S. Reg. 245/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 245/2026 , filed with the Office of the Registrar of Regulations.
+Weights and Dimensions of Vehicles Regulations
+N.S. Reg. 246/2026
+New, effective October 19, 2026. Text is being prepared.
+Click here for a PDF of N.S. Reg. 246/2026 , filed with the Office of the Registrar of Regulations.
 Trails Act
 (Natural Resources)
 Trail Designation - Liverpool to Summerville
@@ -3885,15 +3736,12 @@ Trust and Loan Companies Act
 (Finance and Treasury Board)
 Trust and Loan Companies Regulations
 N.S. Reg. 18/1992 amended to N.S. Reg. 390/2008
-Universities Accountability and Sustainability Act
-Designation of the Nova Scotia College of Art and Design
-N.S. Reg. 152/2005
 University Foundations Act
 (Advanced Education)
 University Foundations Regulations
 N.S. Reg. 63/1993 amended to N.S. Reg. 80/2020
 Venture Corporations Act
-(Growth and Development)
+(Growth, Development and Defence Industries)
 Venture Corporations Regulations
 Schedule "A" (N.S. Reg. 39/1981
 Schedule "B" (N.S. Reg. 59/1981
@@ -3995,7 +3843,7 @@ Gabarus Wilderness Area Designation of Additional Lands
 N.S. Reg. 402/2015
 Gully Lake Wilderness Area Designation
 N.S. Reg. 91/2005 consolidated to N.S. Reg. 240/2023
-Guysborough Headlands Brook Wilderness Area Designation
+Guysborough Headlands Wilderness Area Designation
 N.S. Reg. 235/2023
 Holden Lake Wilderness Area Designation
 N.S. Reg. 155/2019
@@ -4145,8 +3993,6 @@ N.S. Reg. 268/1990
 Majors Point Beach, Belliveau Cove, Digby County
 N.S. Reg. 86/1991
 (no text)
-Moose Management Zones 2, 3 and 4
-N.S. Reg. 193/2024
 Chaswood and Middle Musquodoboit, Halifax County
 N.S. Reg. 153/1990
 (no text)
@@ -4295,50 +4141,21 @@ Designations of Courts and Judges
 N.S. Reg. 93/2003
 Youth Justice Regulations
 N.S. Reg. 191/2003 amended to N.S. Reg. 104/2008
-Government
-Government of Nova Scotia
-Departments/Agencies
-MLA list
-Legislature
-Legislation
-Regulations
-Lieutenant Governor
-Ombudsman
-Human Rights Commission
-Register to Vote
-Services
-For Individuals
-For Businesses
-Online Services
-Services en fran ais
-HealthLink 811
-Road Conditions - 511
-Highway Webcams
-Tenders
-Nova Scotia Life
-About Nova Scotia
-Nova Scotia Travel
-Live in Nova Scotia
-Archives
-Museums
-Festivals/Events
-Provincial Libraries
-Stay Informed
-News Releases
-RSS
-Legislative TV
-Publications and Reports
-Contact
-Contact Us
-Contact Prevention
-Phone Numbers
-Connect
-Twitter
-Facebook
-YouTube
-More Social Media
-Privacy
-Terms
-Cookies
+Disclaimer
+These consolidations are unofficial and are for reference only. For the official version of the regulations, consult the original documents on file with the Office of the Registrar of Regulations, or refer to the Royal Gazette Part II. Regulations are amended frequently. Please check the list of Regulations by Act to see if any amendments have been filed with our office that are not yet included in the consolidated regulations.
+Although every effort has been made to ensure the accuracy of these electronic versions, the Office of the Registrar of Regulations assumes no responsibility for any discrepancies that may have resulted from reformatting. These electronic versions are copyright © Province of Nova Scotia, all rights reserved. They are for your personal use and may not be copied for the purposes of resale in this or any other form.
+Ordering Reglations
+Copies of Nova Scotia regulations are available from our Office as follows:
+Doucment Type Format Fee (plus tax)
+Original Document Photocopy $0.36 /page
+Fax $0.67 /page
+Certification (of above) add $2.61
+Consolidation Photocopy $0.40 /page
+Fax $0.72 /page
+Electronic (by email) $0.27 /page
+Please note: A $5.83 minimum charge applies to all fees. Fees are as prescribed in the Regulations under the Regulations Act . Not all regulations are available in electronic form.
+For better service, if you do not know the regulation title please refer to the list of regulations by Act or by Department to determine which set of regulations you require, then contact us to order copies (specify original or consolidated), request more information or to simply offer your comments. Please remember to include your name, address, phone and/or fax number with your order.
+Privacy &nbsp&nbsp&nbsp
+Terms &nbsp&nbsp&nbsp
 Crown copyright
-, Province of Nova Scotia.
+, Province of Nova Scotia. &nbsp&nbsp&nbsp

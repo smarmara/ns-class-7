@@ -1,7 +1,7 @@
-Service Nova Scotia - Registry of Motor Vehicles - The Point System
+Service Nova Scotia - The Point System
 Government Home >
 Service NS Home >
-Registry of Motor Vehicles - The Point System
+The Point System
 Fran&ccedil;ais
 Service NS Home
 Registry of Motor Vehicles
@@ -22,102 +22,24 @@ Services en fran&ccedil;ais
 Forms and Applications
 Office Locations
 Contact Us
-Registry of Motor Vehicles - The Point System
-The Motor Vehicle Act requires that points be assigned to a driver's record as the result of convictions for certain offences under the Act. The points remain on the driver's record for two years following the date of the conviction for which they were assigned. After two years they are removed.
-An exception to this, would be when the driver's licence or the privilege of obtaining a driver's licence has been suspended for six (6) months. Upon restoration of the privilege to drive, the points that suspended the driver are erased from the record, but the convictions remain on the record for five (5) years.
+The Point System
+The Traffic Safety Act requires that points be assigned to a driver's record as the result of convictions for certain offences under the Act or its Regulations. The points remain on the driver's record for 2 years following the date of the conviction for which they were assigned. After 2 years they are removed.
+An exception to this, would be if your driving privilege is suspended because of a point accumulation, the points will be removed from the record upon reinstatement, but the convictions remain on the record for 5 years.
 Points will be assigned to your record even if you did not have a licence at the time of the offence.
-Point System Table: The following table shows the number of points assigned for convictions under various sections of the Motor Vehicle Act.
-Conviction
-Section(s) Violated
-# of Points
-Careless and imprudent driving
-100
-6
-Speeding or dangerous driving
-101
-6
-Failing to stop at an accident or to perform any duty
-97
-6
-Speeding in school bus
-103(6)
-6
-Racing
-163
-6
-B.A.C exceeds .00
-100A(1) - (Graduated) (Newly License Driver)
-6
-Failure to comply with demand
-100A(4) - (Graduated) (Newly License Driver)
-6
-Passing school bus or failure to obey a crossing guard
-103(3), 125A
-6
-Improper passing
-114,115(1)(a)
-4
-Speeding in excess of prima facie speed limit (the
-speed limit you would expect to be in effect)
-102
-4
-Speeding in excess of posted limit
-103(1)
-4
-Using cell phone/comm device (text) while operating vehicle
-100(d)1
-4
-Speeding in excess of posted limit by between 1 and 15 kilometers
-per hour, inclusive
-106A(a)
-2
-Speeding in excess of posted limit by between 16 and 30 kilometers
-per hour, inclusive
-106A(b)
-3
-Speeding in excess of posted limit by 31 kilometers per hour
-and over
-106A(c)
-4
-Failure to yield to pedestrian
-125(1), (2)
-4
-Failure to obey a traffic control person
-107B
-4
-Failing to obey traffic signs or signals or yield right of
-way
-83(2),93(2),
-122,132,133,134
-2
-Driving to left of centre line
-110, 115(1)(b), 115(1)(c), 115(2)
-2
-Operating motor vehicle without adequate brakes
-181
-2
-Offences involving the use of a motor vehicle under the following
-sections:
-70, 70A, 70B, 75(5), 107, 111, 112, 117, 118,
-119, 120, 123, 164, 165, 169(2), 175(2), 175(3), 175(4), 178, 185
-2
+Demerit points can range from 2 to 6 points depending on the convicted offence. Information related to the number of points assigned for convictions under various sections of the Traffic Safety Act and the Offences, Penalties and Mandatory Suspension Periods Regulations.
 This table shows how the assignment of points would affect you:
-Interview* 6-month suspension
-Learner's licence
+Driver Improvement Program or Interview and Re-exam 6-month suspension
+Learner's Licence (Class 7)
 4 points
-Newly Licensed Driver**
-4 6
-All Others
-6 10
-* NOTE: An interview with a Driver Enhancement Officer will include a complete driver's re-examination.
-** NOTE: You are a newly licensed driver if you have:
-1) held a class 7 or 8 driver's licence prior to October 1, 1994 for four (4) years commencing with the date the person qualifies for another class of driver's licence.
-2) received a class 7 or 8 driver's licence on or after October 1, 1994, you enter the Graduated Driver Licence system. When an applicant upgrades to a class five (5) licence, this newly licensed status will be for a minimum period of two (2) years. Should the driver's licence be suspended for an accumulation of points, no insurance, failure to pay a judgement, discretionary suspension under the Motor Vehicle Act or any suspension/revocation under alcohol offences, once the driver's licence is restored, the person must complete two more years in the Newly licensed category under the Graduated Driver's Licence Stage..
-Following a period of suspension resulting from accumulation of points, the driver will be issued a probationary licence for a period of one year. If, during the term of the probationary licence, three of more points are assigned against the driver's record, the licence will be suspended for another period of six months
-The Registrar may deduct up to four points from the record of a driver who has successfully completed a self-improvement defensive driving course within the preceding year. The points deducted are those that were first entered and are still existing on the driver's record. (Note: This does not apply to persons under the Graduated Licensing System.)
-Conditional Driver's licence
-If a driver's licence (other than learner's licence) has been suspended for the first time in the last five (5) years, because of point accumulation, the driver may apply to be considered for a conditional driver's licence. If such a licence is issued, any points recorded during the conditional licence period will be cause for further suspension.
-An application for a Conditional Drivers licence must be accompanied by a fee of $33.10, plus a restoration fee of $99.60, for a total of $132.70.
+Newly Licensed Driver&rsquo;s Licence (Class 5N or 6N)
+4 points 6 points
+All other licences
+6 points 10 points
+Following a period of suspension resulting from accumulation of points, the driver will be issued a probationary licence for a period of one year. If, during the term of the probationary licence, 3 or more points are assigned against the driver's record, the licence will be suspended for another period of 6 months.
+The Registrar may deduct up to 4 points from the record of a driver who has successfully completed a recognized Driver Improvement program within the preceding year. The points deducted are those that were first entered and are still existing on the driver's record. This does not apply to persons holding a Class 5N, 6N, 7 or 8 licence.
+Conditional driver's licence
+If a driver's licence (other than a learner's licence) has been suspended for the first time in the last 5 years, because of point accumulation, the driver may apply to be considered for a conditional driver's licence. If such a licence is issued, any points recorded during the conditional licence period may be cause for further suspension or cancellation of the conditional licence.
+An Application for a Conditional Driver's Licence (PDF) must be accompanied by a fee of $33.10, plus a restoration fee of $99.60, for a total of $132.70.
 Driver's Licence Information Index
 Back to Top of Page
 Contact Us |

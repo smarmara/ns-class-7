@@ -2,6 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import type { Page } from '@playwright/test';
+import { isServable } from '../src/content/question-availability';
+import type { LegalStatusConfig, Question } from '../src/content/types';
 
 /**
  * Deterministic mock-test helpers.
@@ -23,11 +25,15 @@ export interface BankQuestion {
 }
 
 export function loadBank(): BankQuestion[] {
-  const dir = resolve(dirname(fileURLToPath(import.meta.url)), '../data/questions');
+  const dataDir = resolve(dirname(fileURLToPath(import.meta.url)), '../data');
+  const config = JSON.parse(
+    readFileSync(resolve(dataDir, 'exam-config/legal-status.json'), 'utf8'),
+  ) as LegalStatusConfig;
+  const dir = resolve(dataDir, 'questions');
   const questions: BankQuestion[] = [];
   for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
-    const parsed = JSON.parse(readFileSync(resolve(dir, file), 'utf8')) as BankQuestion[];
-    questions.push(...parsed);
+    const parsed = JSON.parse(readFileSync(resolve(dir, file), 'utf8')) as Question[];
+    questions.push(...parsed.filter((question) => isServable(question, config)));
   }
   return questions;
 }

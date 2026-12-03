@@ -25,7 +25,7 @@
       "precedence": 3,
       "status": "current",
       "retrievedAt": "2026-08-17",
-      "verifiedAt": "2026-08-17",
+      "verifiedAt": "2026-12-03",
       "sections": [
         "What you're tested on",
         "If you don't pass the Knowledge Test",
@@ -33,9 +33,9 @@
         "How long it takes",
         "Cost"
       ],
-      "notes": "Authority for the exam configuration in data/exam-config/class7.json: two 20-question multiple-choice sections (Rules of the Road, Road Sign Recognition), 16/20 to pass each, 30 minutes per part, sections retaken independently.",
-      "contentHash": "b662437ea1335c92e4680b5bf2460dd83123a4f85629a1a6f3538041ac9f16cc",
-      "previousHash": null,
+      "notes": "Official Class 7 test format and service information. The page now links to the Traffic Safety Act rather than the former Motor Vehicle Act.",
+      "contentHash": "9753ce8d77d8449b69ee488a1984d73df4fe31165bd29e6b35739a75b846b869",
+      "previousHash": "b662437ea1335c92e4680b5bf2460dd83123a4f85629a1a6f3538041ac9f16cc",
       "http": {
         "lastModified": "Tue, 08 Sep 2026 17:49:54 GMT",
         "etag": null
@@ -509,10 +509,10 @@
       "precedence": 9,
       "status": "monitoring",
       "retrievedAt": "2026-08-31",
-      "verifiedAt": "2026-09-08",
-      "notes": "Watched so that a NEW regulation appearing under the Motor Vehicle Act (or the Traffic Safety Act) is noticed. Not itself a basis for any question. Triage 2026-08-31: index updated with N.S. Reg. 190/2026-194/2026 (Marshland variation order, offshore petroleum, employment support and income assistance). The Motor Vehicle Act section was diffed line by line against the stored snapshot and is byte-identical, so no regulation this app depends on was added, removed or amended. No question affected. Re-verified 2026-09-08: index entries updated for the Costs and Fees Act (N.S. Reg. 181/2026 consolidated), Endangered Species Act (200/2026), IWK Health Centre bylaws (182/2026), Non-resident Deed Transfer Tax (185/2026) and Prescribed Petroleum Products Prices (198/2026). The Motor Vehicle Act section was compared line by line against the stored snapshot using the project's own normaliser and is byte-identical across all 214 lines: Traffic Signs 165/2012 am. 178/2023, Classification of Drivers' Licenses 174/1982 am. 163/2024, School Areas 164/2012, Seat Belt and Child Restraint 221/2005 am. 188/2020, Studded Tires 45/1979 am. 73/2014, Yield to Transit Buses 163/2011 — all unchanged. No question was modified. Re-checked later the same day after a further update: the only difference against the snapshot was two added lines, both under the Mortgage Regulation Act (Forms Regulations amended by N.S. Reg. 201/2026, and Mortgage Lender, Brokerage, Broker and Administrator Licensing Regulations by 202/2026, both effective 1 December 2026). No lines were removed. The Motor Vehicle Act section was compared again and is still byte-identical across all 214 lines.",
-      "contentHash": "68617ad8259a6187fc66fc189ab67c086b831a8bd89c70225c57a0c228eafd1a",
-      "previousHash": "2099f30013ae369147abd51f1d90f6c0ed159a422b9b91aec0a2fe7bbdaecd46",
+      "verifiedAt": "2026-12-03",
+      "notes": "Watch the registrar’s Traffic Safety Act listing for new and amended regulations. Changes to the broader index can be unrelated.",
+      "contentHash": "3a056657950118d8c769105527e8b5c19a10da6971f0bcf999de04152a7e03c0",
+      "previousHash": "68617ad8259a6187fc66fc189ab67c086b831a8bd89c70225c57a0c228eafd1a",
       "http": {
         "lastModified": "Tue, 08 Sep 2026 16:41:23 GMT",
         "etag": "\"a01e3ae2b03fdd1:0\""
@@ -528,10 +528,10 @@
       "precedence": 9,
       "status": "monitoring",
       "retrievedAt": "2026-08-17",
-      "verifiedAt": "2026-08-17",
-      "notes": "As retrieved 2026-08-17 this page states the Traffic Safety Act 'passed in the Nova Scotia Legislature in October 2025 and will come into effect in 2026' and instructs readers to 'Continue to follow the Motor Vehicle Act until then'. Nothing here may be taught as current law.",
-      "contentHash": "4979adb9337f2dd2bb46e989854f788bc0d8ce75f1a4868a58fc235031b2f6a4",
-      "previousHash": null,
+      "verifiedAt": "2026-12-03",
+      "notes": "Official transition guidance, updated to describe the rules in effect from October 19, 2026. Use statute and regulations for the operative wording.",
+      "contentHash": "808a17af026bcd949441ce4eabf3db753df4b1abda795930ce84429d018893b6",
+      "previousHash": "4979adb9337f2dd2bb46e989854f788bc0d8ce75f1a4868a58fc235031b2f6a4",
       "http": {
         "lastModified": "Thu, 30 Jul 2026 13:42:10 GMT",
         "etag": null
@@ -545,10 +545,10 @@
       "jurisdiction": "NS",
       "authority": "Nova Scotia Legislature",
       "precedence": 9,
-      "status": "future",
+      "status": "superseded",
       "retrievedAt": "2026-08-17",
       "verifiedAt": "2026-09-08",
-      "notes": "Enacted as S.N.S. 2025, c. 20. Royal Assent alone does not bring it into force. Re-verified 2026-09-02: the nslegislature.ca site footer gained an 'Observances' navigation item across the whole site; this was the only difference in the normalized content. The live page still lists Traffic Safety Act 2025, c. 20 and 2018, c. 29 as NOT PROCLAIMED IN FORCE, so data/exam-config/legal-status.json is unchanged and no question was touched. Re-verified 2026-09-08: the 'Observances' footer item accepted on 2026-09-02 has been removed again, so this page has reverted to exactly its earlier content — the new hash is byte-identical to the one recorded before that change. Site chrome only; no legislative content moved.",
+      "notes": "Historical bill record. The published annual Act (S.N.S. 2025, c. 20) and proclamation now replace it as the operative sources.",
       "contentHash": "a25569f80f8e74d1a73207ae5ff9180a898546eacf4001752c00b4c904b2d348",
       "previousHash": "8b0bd56e1a93819b730216b9dfbf2b5d2f4092dfbd4e9466343514fb8ed34cc2",
       "http": {
@@ -566,11 +566,11 @@
       "precedence": 9,
       "status": "monitoring",
       "retrievedAt": "2026-08-17",
-      "verifiedAt": "2026-09-08",
-      "notes": "THE commencement gate. As retrieved 2026-08-17 this page lists 'Traffic Safety Act 2025, c. 20 -- NOT PROCLAIMED IN FORCE' (and likewise the earlier Traffic Safety Act 2018, c. 29). data/exam-config/legal-status.json mirrors this and is what the app and validator read. When this page changes, `pnpm sources:check` flags it and a maintainer must review before any `future` content is promoted. Re-verified 2026-09-02: the nslegislature.ca site footer gained an 'Observances' navigation item across the whole site; this was the only difference in the normalized content. The live page still lists Traffic Safety Act 2025, c. 20 and 2018, c. 29 as NOT PROCLAIMED IN FORCE, so data/exam-config/legal-status.json is unchanged and no question was touched. Re-verified 2026-09-08: the 'Observances' footer item accepted on 2026-09-02 has been removed again, so this page has reverted to exactly its earlier content — the new hash is byte-identical to the one recorded before that change. The live page was read directly to confirm the gate rather than inferring it from the diff: Traffic Safety Act 2025, c. 20 and 2018, c. 29 both still read NOT PROCLAIMED IN FORCE, so data/exam-config/legal-status.json is unchanged.",
+      "verifiedAt": "2026-12-03",
+      "notes": "The Legislature’s proclamations index records the October 19, 2026 commencement of S.N.S. 2025, c. 20. See also N.S. Reg. 220/2026 for the order itself.",
       "watchFor": "Traffic Safety Act",
-      "contentHash": "1b028bbce54aaa0720641d5bb971a0face0529b17103c481344e0ec307582c0d",
-      "previousHash": "ed4cbd8e696ba20b42ea9569e5af007c3b8f2effe62e56398fea8a070fd9fd91",
+      "contentHash": "231579416472da035d1173091bacccb64760f1ed3ab9d3ee3b2b2f08fdfd8153",
+      "previousHash": "1b028bbce54aaa0720641d5bb971a0face0529b17103c481344e0ec307582c0d",
       "http": {
         "lastModified": null,
         "etag": null
@@ -588,8 +588,8 @@
       "retrievedAt": "2026-08-21",
       "verifiedAt": "2026-09-08",
       "notes": "Newly filed regulations appear here before consolidated regulation pages are rebuilt, so this is watched as an early-warning feed for changes that have not yet reached the pages above. Triage 2026-08-21: Issue No. 17 (N.S. Reg. 179/2026-187/2026) added. Reviewed against the issue PDF - the regulations are made under the Municipal Government, Costs and Fees, Health Authorities, Income Tax, Petroleum Products Pricing, Land Registration and Non-resident Deed Transfer Tax Acts. Nothing under the Motor Vehicle Act or the Traffic Safety Act, so no question is affected. Re-verified 2026-09-08: Issue No. 18 (4 September 2026) added, carrying N.S. Reg. 188/2026-194/2026. Read the issue: 188 and 190 are Prescribed Petroleum Products Prices, 189 Teachers' Pension Act, 191 Agricultural Marshland Conservation Act, 192 Municipal Government Act, 193 Employment Support and Income Assistance Act, 194 Canada-Nova Scotia Offshore Petroleum. No Motor Vehicle Act regulation, and no mention anywhere in the issue of driver licensing, traffic signs, school areas, seat belts, studded tires or transit buses. No question was modified.",
-      "contentHash": "43cbc3398483d40c24555b9d4be79646eec47fde115c3e9b202b8a0276a7f914",
-      "previousHash": "15eb2f073f304dc5b226a7d8f71fba7af31fe748a24b6f11a265092eb758800f",
+      "contentHash": "dd0d14174a8a5346bc1bb4dc36eea6ce6e2e624e4cd0254a3e6ccffad48c3608",
+      "previousHash": "43cbc3398483d40c24555b9d4be79646eec47fde115c3e9b202b8a0276a7f914",
       "http": {
         "lastModified": "Fri, 04 Sep 2026 12:08:37 GMT",
         "etag": "\"35b9b61d663cdd1:0\""
@@ -609,8 +609,8 @@
         "Learner's Licence phase"
       ],
       "notes": "Current operational GDL guidance. Authority for the Class 7 minimum practice period of 12 months, reduced to 9 months with a recognized driver education or training program. Supersedes the 6/3-month rule printed in Driver's Handbook Chapter 1, which changed on 1 April 2016.",
-      "contentHash": "9d66a2f0b124b0d4d39944fe74cf32c36aeb2722f1e69fb30a87a147bb8e4b99",
-      "previousHash": null,
+      "contentHash": "64d952bbb4bf4a2ab0ee6dd96bc12f74aef5b5f215f077fdd04ce620ff852fcc",
+      "previousHash": "9d66a2f0b124b0d4d39944fe74cf32c36aeb2722f1e69fb30a87a147bb8e4b99",
       "http": {
         "lastModified": null,
         "etag": null
@@ -632,8 +632,8 @@
         "Driver education/training reduction"
       ],
       "notes": "Current road-test eligibility guidance. States the 12-month wait runs from the date the Learner's Licence was issued, reduced to 9 months on completing a driver education/training course approved by the Registrar of Motor Vehicles.",
-      "contentHash": "2f46ad88ce8e0513a460a15cdc0791bd02be9cd6b6dcb7e78548fb20c16ca5b1",
-      "previousHash": null,
+      "contentHash": "9caf676161ef9d207b5257c3a05505cc978f08931ea03a52defde6baa58064f3",
+      "previousHash": "2f46ad88ce8e0513a460a15cdc0791bd02be9cd6b6dcb7e78548fb20c16ca5b1",
       "http": {
         "lastModified": null,
         "etag": null
@@ -655,8 +655,8 @@
         "Point accumulation consequences"
       ],
       "notes": "Current demerit-point schedule and the point thresholds that trigger an interview or a six-month suspension for learner, newly licensed and other drivers.",
-      "contentHash": "77ac53a49fd1207358132f35038b1b8f3d1ea69af893fd22294d168d1cb970d6",
-      "previousHash": null,
+      "contentHash": "0bf03eae53e4206d71d99e9055690612ee939d761560b99118b16eea993c9691",
+      "previousHash": "77ac53a49fd1207358132f35038b1b8f3d1ea69af893fd22294d168d1cb970d6",
       "http": {
         "lastModified": null,
         "etag": null
@@ -676,7 +676,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "a8a4d12b15ee8adfc544ec1270662aa9ad190a4ccec88e2b953cd3becb919c92",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -695,7 +695,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "e8f8e3cbc43453bae7bee91def9f0a6403ff82ffd70e978c83b54eb82bae1046",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -714,7 +714,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "55df2d849fb5f5831eef1589ae859ecd5c198dc9b72f2103198e862c0e12de23",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -733,7 +733,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "0dc03310e22139150588d74f51b1ce6da211e879fbcf692b2c2fc17a23a7abf5",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -752,7 +752,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "b67e5e671bb93adc5e36ca4c308652ffb5137c2f726b8ff8994edff323a2484a",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -771,7 +771,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "09bebf0d5ddb27b02913f983e0584da39e0adef1f1fd6867aba26dd50384c09c",
       "previousHash": null,
       "http": {
         "lastModified": null,
@@ -790,7 +790,7 @@
       "retrievedAt": "2026-12-03",
       "verifiedAt": "2026-12-03",
       "effectiveFrom": "2026-10-19",
-      "contentHash": null,
+      "contentHash": "31885bf9b5770454e429d959205ea7c3f80a44d9216eb8d1f21d611105a3b1c0",
       "previousHash": null,
       "http": {
         "lastModified": null,

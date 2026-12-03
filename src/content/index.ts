@@ -9,6 +9,7 @@ import type {
 import examConfigJson from '@data/exam-config/class7.json';
 import legalStatusJson from '@data/exam-config/legal-status.json';
 import manifestJson from '@data/sources/source-manifest.json';
+import { isServable } from './question-availability';
 
 export * from './types';
 export * from './signs';
@@ -31,6 +32,8 @@ const allQuestionsRaw: Question[] = Object.keys(modules)
   .sort()
   .flatMap((path) => modules[path]!.default);
 
+export const allQuestions: readonly Question[] = Object.freeze(allQuestionsRaw);
+
 /**
  * The pool the learner is ever shown.
  *
@@ -39,19 +42,8 @@ const allQuestionsRaw: Question[] = Object.keys(modules)
  * `under_review` questions stay in the bank for the audit trail but never
  * reach a practice session or a mock test.
  */
-function isServable(q: Question): boolean {
-  if (q.legalStatus !== 'current') return false;
-  const version = q.lawVersion ?? legalStatus.activeLawVersion;
-  const lv = legalStatus.lawVersions.find((v) => v.id === version);
-  if (!lv || !lv.inForce) return false;
-  if (q.effectiveTo && new Date(q.effectiveTo) < new Date()) return false;
-  return true;
-}
-
-export const allQuestions: readonly Question[] = Object.freeze(allQuestionsRaw);
-
 export const activeQuestions: readonly Question[] = Object.freeze(
-  allQuestionsRaw.filter(isServable),
+  allQuestionsRaw.filter((q) => isServable(q, legalStatus)),
 );
 
 export const questionsById: ReadonlyMap<string, Question> = new Map(

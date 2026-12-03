@@ -55,11 +55,15 @@ full bank or an exhaustive inventory of the official test.
 
 ### Legislative status monitoring
 
+The routine monitor checks live and upcoming sources. Superseded citations and
+snapshots are kept for audit history, but are only fetched with an explicit
+`pnpm sources:check --only=<source-id>`.
+
 | Source | Use |
 | --- | --- |
 | [Proclamations of Nova Scotia Statutes](https://www.nslegislature.ca/legislation/proclamations-nova-scotia-statutes) | **The commencement gate.** See also Order in Council 2026-342, N.S. Reg. 220/2026, confirming the October 19, 2026 commencement |
 | [Changes to traffic safety legislation](https://novascotia.ca/changes-to-traffic-safety-legislation/) | Department of Public Works guidance on the transition |
-| [Bill 130 — Traffic Safety Act](https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1/bill-130) | The enacted text (S.N.S. 2025, c. 20) |
+| [Traffic Safety Act (S.N.S. 2025, c. 20)](https://www.nslegislature.ca/sites/default/files/legc/PDFs/annual%20statutes/2025%20Fall/c020.pdf) | The published Act, replacing the Bill 130 tracking page as a monitored source |
 | [Royal Gazette Part II](https://novascotia.ca/just/regulations/rg2issues.htm) | Early-warning feed: newly filed regulations appear here before consolidated pages are rebuilt |
 
 ---
